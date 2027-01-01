@@ -1,0 +1,216 @@
+{
+ "training": {
+  "datasets": 9,
+  "validation_points": 1293,
+  "arrays": 90,
+  "checks": [
+   {
+    "run": "S02",
+    "phase": "L6",
+    "n": 107,
+    "minimum_step": 6300,
+    "minimum": 0.025416409192498823,
+    "endpoint": 6300
+   },
+   {
+    "run": "S02",
+    "phase": "IC",
+    "n": 107,
+    "minimum_step": 6300,
+    "minimum": 0.04853604966125704,
+    "endpoint": 6300
+   },
+   {
+    "run": "S02",
+    "phase": "LI",
+    "n": 116,
+    "minimum_step": 12480,
+    "minimum": 0.027342810229749465,
+    "endpoint": 12600
+   },
+   {
+    "run": "S02",
+    "phase": "LC",
+    "n": 101,
+    "minimum_step": 8280,
+    "minimum": 0.023909480113541343,
+    "endpoint": 8400
+   },
+   {
+    "run": "S03",
+    "phase": "L6",
+    "n": 107,
+    "minimum_step": 6300,
+    "minimum": 0.025275655383981167,
+    "endpoint": 6300
+   },
+   {
+    "run": "S03",
+    "phase": "IC",
+    "n": 107,
+    "minimum_step": 6300,
+    "minimum": 0.047312804549904566,
+    "endpoint": 6300
+   },
+   {
+    "run": "S03",
+    "phase": "LI",
+    "n": 116,
+    "minimum_step": 12600,
+    "minimum": 0.02683450854708222,
+    "endpoint": 12600
+   },
+   {
+    "run": "S03",
+    "phase": "LC",
+    "n": 101,
+    "minimum_step": 8120,
+    "minimum": 0.023563252211970195,
+    "endpoint": 8400
+   },
+   {
+    "run": "S04",
+    "phase": "L6",
+    "n": 107,
+    "minimum_step": 6300,
+    "minimum": 0.02524117101641142,
+    "endpoint": 6300
+   },
+   {
+    "run": "S04",
+    "phase": "IC",
+    "n": 107,
+    "minimum_step": 6300,
+    "minimum": 0.048512478566579004,
+    "endpoint": 6300
+   },
+   {
+    "run": "S04",
+    "phase": "LI",
+    "n": 116,
+    "minimum_step": 12480,
+    "minimum": 0.028024688963523964,
+    "endpoint": 12600
+   },
+   {
+    "run": "S04",
+    "phase": "LC",
+    "n": 101,
+    "minimum_step": 8040,
+    "minimum": 0.02466751702373226,
+    "endpoint": 8400
+   }
+  ],
+  "test_max_abs": 3.8163916471489756e-17
+ },
+ "gradient": {
+  "datasets": 6,
+  "validation_points": 1221,
+  "arrays": 30,
+  "checks": [
+   {
+    "run": "S02",
+    "phase": "GC1",
+    "n": 137,
+    "minimum_step": 6300,
+    "minimum": 0.16477286849988382,
+    "endpoint": 6300
+   },
+   {
+    "run": "S02",
+    "phase": "GCE",
+    "n": 135,
+    "minimum_step": 13800,
+    "minimum": 0.04178061822320626,
+    "endpoint": 13800
+   },
+   {
+    "run": "S02",
+    "phase": "GCP",
+    "n": 135,
+    "minimum_step": 19500,
+    "minimum": 0.02341493967475441,
+    "endpoint": 19500
+   },
+   {
+    "run": "S03",
+    "phase": "GC1",
+    "n": 137,
+    "minimum_step": 6300,
+    "minimum": 0.16575557019140813,
+    "endpoint": 6300
+   },
+   {
+    "run": "S03",
+    "phase": "GCE",
+    "n": 135,
+    "minimum_step": 13800,
+    "minimum": 0.04172447139130343,
+    "endpoint": 13800
+   },
+   {
+    "run": "S03",
+    "phase": "GCP",
+    "n": 135,
+    "minimum_step": 19500,
+    "minimum": 0.023018514405540386,
+    "endpoint": 19500
+   },
+   {
+    "run": "S04",
+    "phase": "GC1",
+    "n": 137,
+    "minimum_step": 6300,
+    "minimum": 0.16170566919157334,
+    "endpoint": 6300
+   },
+   {
+    "run": "S04",
+    "phase": "GCE",
+    "n": 135,
+    "minimum_step": 13800,
+    "minimum": 0.04170756721597812,
+    "endpoint": 13800
+   },
+   {
+    "run": "S04",
+    "phase": "GCP",
+    "n": 135,
+    "minimum_step": 19500,
+    "minimum": 0.023294155759167094,
+    "endpoint": 19500
+   }
+  ]
+ },
+ "continuation": {
+  "datasets": 6,
+  "validation_points": 24,
+  "arrays": 30,
+  "checks": [
+   {
+    "run": "S02",
+    "phase": "FC",
+    "n": 8,
+    "minimum_step": 16,
+    "minimum": 0.025104911640560397,
+    "endpoint": 64
+   },
+   {
+    "run": "S03",
+    "phase": "FC",
+    "n": 8,
+    "minimum_step": 16,
+    "minimum": 0.024717521065821604,
+    "endpoint": 64
+   },
+   {
+    "run": "S04",
+    "phase": "FC",
+    "n": 8,
+    "minimum_step": 16,
+    "minimum": 0.025106063286641344,
+    "endpoint": 64
+   }
+  ]
+ }
+}

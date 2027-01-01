@@ -1,0 +1,72 @@
+{
+ "norm": 393.8601208600737,
+ "err_ref": 0.25054931750477666,
+ "actual": [
+  1,
+  11
+ ],
+ "actual_bits": "c1e2c1fbe9e25fbd10c1b0afe0097e7e791d2f380a49e5ce6f42e2f2f7996b8a",
+ "cubic": {
+  "delta": 1.475155847174359e-05,
+  "fp": [
+   0,
+   0
+  ],
+  "fn": [
+   0,
+   0
+  ]
+ },
+ "seventh": {
+  "delta": 5.382837107245766e-19,
+  "fp": [
+   0,
+   0
+  ],
+  "fn": [
+   0,
+   0
+  ]
+ },
+ "r0": {
+  "delta": 8.178660752608206e-07,
+  "motion": 0.0021531462414315977,
+  "fp": [
+   0,
+   0
+  ],
+  "fn": [
+   0,
+   0
+  ]
+ },
+ "r2": {
+  "delta": 8.177569300791806e-07,
+  "motion": 0.002152949475861994,
+  "fp": [
+   0,
+   0
+  ],
+  "fn": [
+   0,
+   0
+  ]
+ },
+ "identity": {
+  "kernel": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "worker": "5abb667e2bef09c12d18ff3d407c4592dc52218e0f244f6ff6c737c3130e5cab",
+  "evaluator": "23977a739a707f92aa74d7bf031178d6a96a78d2f8ae5daf55fd81c86566af19",
+  "pack": "67a46de5ae19251fe8193f711d07c708ae7a43a89f83eb466fd495b2ac101ffc",
+  "driver": "eedbc332c9c6f9d7b85e686568f9f76755c80c2a1c9eac1bf628eaee6a71afb7",
+  "design": "bd1f2a71460e92d471c10dcbd62ffcb14f5d87f9b94e05a95d361e5c7f75d9e6",
+  "parent": "N1LE",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.4.0",
+  "method": "isolated numpy -> recorded digest -> nonlinear CPU scoring",
+  "compiled": "857dd7390999031099c69d0bb22abef39fc8e7707430c6fb2ce96bf370666ea9"
+ },
+ "ref": "58a1585a651eb1696265911b38874915691de9436a73cb8992ad616a000b9a2d",
+ "commit": "74d17e98adb4f391a681b6763c82ef35b53d574ace4c2ac5bd54718619c80dad",
+ "scoring": "2026-12-31T07:38:03.545810+00:00",
+ "block": 30
+}

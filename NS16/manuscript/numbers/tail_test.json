@@ -1,0 +1,63 @@
+{
+ "maxima": {
+  "C": {
+   "relative_drift": 9.946048795553242e-09,
+   "I3": 0.02276321261422561,
+   "I5": 1.0427687393495225e-05,
+   "I7": 1.249182183477178e-08,
+   "I_alt3": 0.02276321261534346,
+   "I_alt5": 1.0427695578245915e-05,
+   "I_alt7": 1.2499204147030683e-08
+  },
+  "T": {
+   "relative_drift": 0.00010024996549601782,
+   "I3": 1.0,
+   "I5": 0.02885786111008238,
+   "I7": 0.0001199027091306127,
+   "I_alt3": 1.0,
+   "I_alt5": 0.028857878866871516,
+   "I_alt7": 0.00011911312677885244
+  },
+  "CT": {
+   "relative_drift": 1.0194994259191362e-08,
+   "I3": 0.022767288525793794,
+   "I5": 1.4522740441062146e-05,
+   "I7": 1.2588405764432091e-08,
+   "I_alt3": 0.022767288532737344,
+   "I_alt5": 1.4522746388822382e-05,
+   "I_alt7": 1.2635153366945258e-08
+  }
+ },
+ "traces": {
+  "S02A": {
+   "x.npy": "9e4717ad8be47fa0c60fc236d28585ab11255712c1d3bde665f23fbc2036f159",
+   "compiled.npz": "3da279e69c48e5d29914ef8f3b347d1257333aab09d36a2df6e1a062dc448d56",
+   "shift.npy": "c79a099c4ad220e50781f97d65528ffdc02b477575f3f5d4252804ac7af5814e"
+  },
+  "S02J": {
+   "x.npy": "9e4717ad8be47fa0c60fc236d28585ab11255712c1d3bde665f23fbc2036f159",
+   "compiled.npz": "0e985bc8e6bc3129f0314fef2786deb5a34ce347468935f224348d3d94f5d358",
+   "shift.npy": "c5d7ef7fc9677c85ddd8e0a08a6996dca0dc7ee7a121c366fbe73001c78fad4e"
+  },
+  "S03A": {
+   "x.npy": "becc584e49cdece6cf72fc66c73c88aae0ca503e9c147c02e42b6c1001b19b7f",
+   "compiled.npz": "97ae3b830111de5743b023fa9af5f7b76ae55f32fb3eaa125ac0f23f0723037a",
+   "shift.npy": "aa78005f0eca0951a69d8e31b3f5a5aeb5ae2254ead5b99b87eb87ec22ac5cbb"
+  },
+  "S03J": {
+   "x.npy": "becc584e49cdece6cf72fc66c73c88aae0ca503e9c147c02e42b6c1001b19b7f",
+   "compiled.npz": "d99fda07067b37dbcef8c62cd22036ad07c64181bfbc49c0cde9b690a7d39eb4",
+   "shift.npy": "d36afeef7862ce408b4a1bbe925733a6c816ca59d467c7a02b0e9621c3f69236"
+  },
+  "S04A": {
+   "x.npy": "a4dadb2a4d54755783fe445b8bb2361c246ef493ec1d7c08e2575d6a30fa160f",
+   "compiled.npz": "fd3bee9c34cc93c6d0a5b77db7472bfc7dc1ec591eaa1658a7a3aec26bfd7b47",
+   "shift.npy": "8998501e5a99988be46e0cba418a930bd3a92d9553beb584dde70c6122aede0c"
+  },
+  "S04J": {
+   "x.npy": "a4dadb2a4d54755783fe445b8bb2361c246ef493ec1d7c08e2575d6a30fa160f",
+   "compiled.npz": "5d4666cce4c53fb9e5566e5603b7e46ecb5ca4cd9c0dc2ed1dd81054bdd99b96",
+   "shift.npy": "0dfcd930ee8117586cda5dc9d2e38ab296538d2243111af22d9f83d3713cc7d8"
+  }
+ }
+}

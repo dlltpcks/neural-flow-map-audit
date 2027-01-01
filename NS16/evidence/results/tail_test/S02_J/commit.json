@@ -1,0 +1,24 @@
+{
+ "utc": "2026-12-31T08:03:12.759769+00:00",
+ "source": "b403142a3b5c7af478c7863970da558a0d7b5d4d9bbdb8075fe90f9e74e9801b",
+ "name": "J",
+ "tag": "S02",
+ "seed": 4876102000,
+ "fields": 2048,
+ "weights": "b4bb6a4b078fbad8b5d6e71e2f9c056e1ebab61bc1329dd28221101814e8647c",
+ "files": {
+  "x.npy": "9e4717ad8be47fa0c60fc236d28585ab11255712c1d3bde665f23fbc2036f159",
+  "compiled.npz": "0e985bc8e6bc3129f0314fef2786deb5a34ce347468935f224348d3d94f5d358",
+  "shift.npy": "c5d7ef7fc9677c85ddd8e0a08a6996dca0dc7ee7a121c366fbe73001c78fad4e"
+ },
+ "plan": "f49696b10820663436e1f907256799360424893eef14008e8f9dc0f40349f8da",
+ "code": {
+  "orders": "55040bafec9ddde71905340d0dbde9a6f60b9e97e3274e12fcfa45cd4f23a1d8",
+  "flows": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "margins": "1c7a7b6e659db3db4ad5e384c7e34cd066ceb35bbc8d0fc4e3cfcdb981a11beb",
+  "tail_test": "5f3c84f01629d7a95c91fc8f867c992e4af6d8dc81fd31a37c94fd4669967dcc",
+  "tailworker": "f0cd6a1f54f6f33a8b0b772c7746b783284957bf9f948c3b7dd9028ac0359637",
+  "standalone": "23977a739a707f92aa74d7bf031178d6a96a78d2f8ae5daf55fd81c86566af19",
+  "compile_and_test": "67a46de5ae19251fe8193f711d07c708ae7a43a89f83eb466fd495b2ac101ffc"
+ }
+}

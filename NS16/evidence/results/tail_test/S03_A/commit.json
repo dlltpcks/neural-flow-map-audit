@@ -1,0 +1,24 @@
+{
+ "utc": "2026-12-31T08:03:31.579509+00:00",
+ "source": "d4486a2b3ff6483b3fe5573ce3671fd5f9362b7400f900e8c765837ea3267b24",
+ "name": "A",
+ "tag": "S03",
+ "seed": 4876103000,
+ "fields": 2048,
+ "weights": "865ccabd312ac989cd146c8a2ea32338da39fb0efa2263ce31541c4cb6fd1614",
+ "files": {
+  "x.npy": "becc584e49cdece6cf72fc66c73c88aae0ca503e9c147c02e42b6c1001b19b7f",
+  "compiled.npz": "97ae3b830111de5743b023fa9af5f7b76ae55f32fb3eaa125ac0f23f0723037a",
+  "shift.npy": "aa78005f0eca0951a69d8e31b3f5a5aeb5ae2254ead5b99b87eb87ec22ac5cbb"
+ },
+ "plan": "f49696b10820663436e1f907256799360424893eef14008e8f9dc0f40349f8da",
+ "code": {
+  "orders": "55040bafec9ddde71905340d0dbde9a6f60b9e97e3274e12fcfa45cd4f23a1d8",
+  "flows": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "margins": "1c7a7b6e659db3db4ad5e384c7e34cd066ceb35bbc8d0fc4e3cfcdb981a11beb",
+  "tail_test": "5f3c84f01629d7a95c91fc8f867c992e4af6d8dc81fd31a37c94fd4669967dcc",
+  "tailworker": "f0cd6a1f54f6f33a8b0b772c7746b783284957bf9f948c3b7dd9028ac0359637",
+  "standalone": "23977a739a707f92aa74d7bf031178d6a96a78d2f8ae5daf55fd81c86566af19",
+  "compile_and_test": "67a46de5ae19251fe8193f711d07c708ae7a43a89f83eb466fd495b2ac101ffc"
+ }
+}

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: software
+title: "Dissipation errors in neural flow maps at matched accuracy"
+version: "1.0.0"
+authors:
+  - family-names: Lee
+    given-names: Sechan
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0007-1048-0035"
+message: >-
+  Credit Sechan Lee as project lead. Identify the research report or the
+  software and evidence you used, the version and the specific revision.
+  The project involved extensive AI use. See RESEARCH.md for roles and
+  verification limits, and LICENSES.md for terms by file type.
+abstract: >-
+  A computational research record of one-step predictors of truncated
+  two-dimensional Navier-Stokes flow. Three pairs of networks have similar
+  average errors but predict energy gains on different fields. The materials
+  include a report, weights, a polynomial evaluator, intervention records
+  and checks of saved results. No peer review or independent replication
+  is documented.
+keywords:
+  - Navier-Stokes equations
+  - energy dissipation
+  - enstrophy
+  - neural flow maps
+  - mechanistic interpretability
+  - reproducibility

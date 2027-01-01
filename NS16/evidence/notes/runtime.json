@@ -1,0 +1,31 @@
+{
+ "os": "Linux-6.8.0-155-generic-x86_64-with-glibc2.35",
+ "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:25:55) [GCC 14.3.0]",
+ "device": "NVIDIA GeForce RTX 3090",
+ "memory": "24576 MiB",
+ "driver": "620.73.04",
+ "cuda": "12.4",
+ "cudnn": 90100,
+ "packages": {
+  "numpy": "2.4.0",
+  "torch": "2.5.1+cu124",
+  "typst": "0.15.2",
+  "pillow": "12.1.0",
+  "pymupdf": "2.3",
+  "nvidia-cublas-cu12": "12.4.5.8",
+  "nvidia-cudnn-cu12": "9.1.0.70",
+  "nvidia-cufft-cu12": "11.2.1.3",
+  "nvidia-cuda-runtime-cu12": "12.4.127",
+  "triton": "3.1.0"
+ },
+ "env": {
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "OMP_NUM_THREADS": "2",
+  "NUMEXPR_NUM_THREADS": "1"
+ },
+ "precision": "TF32 off. Reported inference in binary64 except where stated. Training uses the mixed arithmetic defined in code.",
+ "scheduling": "Multiple processes shared one server. Timings are not benchmark numbers.",
+ "isolated": "CPU-only NumPy worker in an isolated Python process. See stream.py for its explicit environment."
+}

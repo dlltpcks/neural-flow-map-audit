@@ -1,0 +1,231 @@
+Package SHA256 checks passed for 138 files.
+Verified additional archive NS16_rotations.zip
+Verified additional archive NS16_earlier.zip
+Verified additional archive NS16_scale.zip
+Verified additional archive NS16_inverse.zip
+Running screen /dev/shm/ns16_manuscript_1231_f471_return/review_verified/NS16_rotations.zip /dev/shm/ns16_manuscript_1231_f471_return/port_edits/results
+S02 16 34.6
+S02 32 69.0
+S02 48 103.8
+S02 64 138.4
+S02 80 172.8
+S02 96 207.1
+S02 112 241.5
+S02 128 277.8
+S02 matches 22
+S03 16 36.1
+S03 32 71.1
+S03 48 106.2
+S03 64 141.2
+S03 80 176.3
+S03 96 209.9
+S03 112 238.7
+S03 128 267.2
+S03 matches 22
+S04 16 30.1
+S04 32 64.7
+S04 48 96.3
+S04 64 125.4
+S04 80 154.1
+S04 96 182.7
+S04 112 211.4
+S04 128 240.0
+S04 matches 22
+Running surgery /dev/shm/ns16_manuscript_1231_f471_return/review_verified/NS16_rotations.zip /dev/shm/ns16_manuscript_1231_f471_return/port_edits/results
+S02_N1L6 chain success 0 agree 4 max loss 2.8023527942622195e-09 Q 1.3373979563563232e-11 sec 7.1
+S02_N1L6 abs success 3 agree 4 max loss 5.612078690653277e-09 Q 4.8115836787825263e-11 sec 12.7
+S02_N1L6 far success 4 agree 4 max loss 2.4179156454806616e-09 Q 1.3934983245145936e-11 sec 18.7
+S02_N1L6 common success 0 agree 4 max loss 2.0564119296295758e-09 Q 1.4430234438359402e-11 sec 24.9
+S02_N1L6 near success 0 agree 4 max loss 2.6320716717265213e-09 Q 1.3166989861874333e-11 sec 31.0
+S02_N1LE chain success 0 agree 4 max loss 5.829742688590045e-09 Q 4.966502190177425e-06 sec 6.9
+S02_N1LE abs success 4 agree 4 max loss 6.033330501864498e-09 Q 1.7999685891825593e-05 sec 12.4
+S02_N1LE far success 4 agree 4 max loss 3.4041599539236245e-09 Q 5.291528673181072e-06 sec 18.2
+S02_N1LE common success 0 agree 4 max loss 2.5665316538692196e-09 Q 5.228913982913049e-06 sec 24.1
+S02_N1LE near success 4 agree 4 max loss 3.70910102631683e-09 Q 5.209170865912971e-06 sec 30.3
+S02_N1LC chain success 0 agree 4 max loss 5.467374553091986e-09 Q 1.3009395784931033e-06 sec 6.8
+S02_N1LC abs success 4 agree 4 max loss 2.569735091384473e-09 Q 5.059018859306481e-06 sec 12.5
+S02_N1GCP chain success 0 agree 4 max loss 4.409639542402033e-09 Q 2.9481139202632124e-06 sec 6.9
+S02_N1GCP abs success 4 agree 4 max loss 4.864426972339686e-09 Q 1.160244495621471e-05 sec 12.5
+S02_N1GCP far success 4 agree 4 max loss 2.641202923037156e-09 Q 3.2845309409155385e-06 sec 18.4
+S02_N1GCP common success 0 agree 4 max loss 2.337496085580426e-09 Q 2.9865755720394114e-06 sec 24.3
+S02_N1GCP near success 0 agree 4 max loss 2.633110507410663e-09 Q 3.258346666515802e-06 sec 30.2
+S02_N3FC chain success 0 agree 4 max loss 3.0011324536616257e-09 Q 1.245624753933863e-11 sec 6.9
+S02_N3FC abs success 4 agree 4 max loss 4.763097249949055e-09 Q 4.634558791081689e-11 sec 12.4
+S02_N3FC far success 4 agree 4 max loss 2.333007342869564e-09 Q 1.4049373411670817e-11 sec 18.2
+S02_N3FC common success 0 agree 4 max loss 3.444891483184165e-09 Q 1.2883720893231965e-11 sec 24.2
+S02_N3FC near success 4 agree 4 max loss 2.66210808952394e-09 Q 1.383892195453993e-11 sec 30.1
+S03_N1L6 chain success 0 agree 4 max loss 2.111257058068361e-09 Q 1.393218170138705e-11 sec 6.8
+S03_N1L6 abs success 0 agree 4 max loss 5.71147751315948e-09 Q 4.802279407449868e-11 sec 12.4
+S03_N1L6 far success 4 agree 4 max loss 2.360212469909584e-09 Q 1.5295451130488045e-11 sec 18.4
+S03_N1L6 common success 0 agree 4 max loss 2.212430127990217e-09 Q 1.4533277072347013e-11 sec 24.2
+S03_N1L6 near success 0 agree 4 max loss 2.3322248576818083e-09 Q 1.4724051410964474e-11 sec 30.3
+S03_N1LE chain success 0 agree 4 max loss 5.3571218572301404e-09 Q 5.853576797498179e-06 sec 7.4
+S03_N1LE abs success 4 agree 4 max loss 2.944091526124737e-09 Q 2.189791339367586e-05 sec 14.0
+S03_N1LE far success 4 agree 4 max loss 2.132886089967201e-09 Q 6.268552327679033e-06 sec 21.1
+S03_N1LE common success 0 agree 4 max loss 2.3680506444634375e-09 Q 6.345521842183073e-06 sec 28.2
+S03_N1LE near success 4 agree 4 max loss 2.514579655610305e-09 Q 6.233230140508816e-06 sec 35.2
+S03_N1LC chain success 0 agree 4 max loss 4.008561926838183e-09 Q 1.2368750604506456e-06 sec 8.1
+S03_N1LC abs success 4 agree 4 max loss 5.1204492867995555e-09 Q 4.701629496428655e-06 sec 14.8
+S03_N1GCP chain success 0 agree 4 max loss 3.0595000977129416e-09 Q 2.8875770492788184e-06 sec 8.1
+S03_N1GCP abs success 4 agree 4 max loss 4.0309070525879065e-09 Q 1.1082616181451674e-05 sec 14.7
+S03_N1GCP far success 4 agree 4 max loss 3.825876948582163e-09 Q 2.899817177114037e-06 sec 21.7
+S03_N1GCP common success 0 agree 4 max loss 3.898317113559813e-09 Q 2.9292414374322093e-06 sec 28.8
+S03_N1GCP near success 4 agree 4 max loss 5.222842824892382e-09 Q 2.9568980527228754e-06 sec 35.7
+S03_N3FC chain success 0 agree 4 max loss 4.3582057962510135e-09 Q 1.830884835116127e-11 sec 8.2
+S03_N3FC abs success 4 agree 4 max loss 4.131866404577522e-09 Q 6.672763511051868e-11 sec 14.8
+S03_N3FC far success 4 agree 4 max loss 2.579298552518594e-09 Q 1.7958927033624578e-11 sec 21.8
+S03_N3FC common success 1 agree 4 max loss 2.215224670365501e-09 Q 2.011903750311363e-11 sec 28.9
+S03_N3FC near success 3 agree 4 max loss 3.504162737755223e-09 Q 1.7790724261184555e-11 sec 36.0
+S04_N1L6 chain success 0 agree 4 max loss 2.901058393511846e-09 Q 1.3373994090581363e-11 sec 8.2
+S04_N1L6 abs success 0 agree 4 max loss 2.2482233852372246e-09 Q 4.832002252703984e-11 sec 14.9
+S04_N1L6 far success 4 agree 4 max loss 2.339618720981207e-09 Q 1.4124953404811884e-11 sec 22.0
+S04_N1L6 common success 0 agree 4 max loss 2.2442444569392705e-09 Q 1.341083833400329e-11 sec 29.0
+S04_N1L6 near success 0 agree 4 max loss 2.5406921011494887e-09 Q 1.468102156760891e-11 sec 36.2
+S04_N1LE chain success 0 agree 4 max loss 4.008030352053993e-09 Q 3.5034557559698046e-06 sec 8.1
+S04_N1LE abs success 4 agree 4 max loss 4.728184954672088e-09 Q 1.3139201321444183e-05 sec 14.8
+S04_N1LE far success 4 agree 4 max loss 2.376422614247531e-09 Q 3.551634709501295e-06 sec 21.8
+S04_N1LE common success 0 agree 4 max loss 2.8269235841094087e-09 Q 3.5196597354656908e-06 sec 28.8
+S04_N1LE near success 4 agree 4 max loss 2.596121984055344e-09 Q 3.684543606484129e-06 sec 35.9
+S04_N1LC chain success 0 agree 4 max loss 5.420794702004628e-09 Q 1.4478607389687889e-06 sec 8.2
+S04_N1LC abs success 4 agree 4 max loss 4.179511847723916e-09 Q 5.520912361009533e-06 sec 14.7
+S04_N1GCP chain success 0 agree 4 max loss 2.3974227048029206e-09 Q 3.0002000285778287e-06 sec 8.0
+S04_N1GCP abs success 4 agree 4 max loss 4.208885684420238e-09 Q 1.188984282922932e-05 sec 14.7
+S04_N1GCP far success 4 agree 4 max loss 3.922140390244522e-09 Q 3.2838996498738427e-06 sec 21.8
+S04_N1GCP common success 0 agree 4 max loss 3.57082829971489e-09 Q 2.907230737869575e-06 sec 29.1
+S04_N1GCP near success 0 agree 4 max loss 2.6918909323825346e-09 Q 3.0403322302066343e-06 sec 36.1
+S04_N3FC chain success 0 agree 4 max loss 3.681728255600092e-09 Q 1.4142666496081323e-11 sec 8.3
+S04_N3FC abs success 4 agree 4 max loss 4.582681345510764e-09 Q 5.382714640318715e-11 sec 14.9
+S04_N3FC far success 4 agree 4 max loss 2.471250759583654e-09 Q 1.5147294761524624e-11 sec 22.1
+S04_N3FC common success 0 agree 4 max loss 3.0517355309456207e-09 Q 1.4832616773279782e-11 sec 29.2
+S04_N3FC near success 0 agree 4 max loss 2.399778264994268e-09 Q 1.547901957331994e-11 sec 36.3
+Running regenerate /dev/shm/ns16_manuscript_1231_f471_return/review_verified/NS16_rotations.zip /dev/shm/ns16_manuscript_1231_f471_return/port_edits/results
+S02_N1L6 P 0.02103670600490073 setup 12.8
+S02_N1L6 chain success 0 agree 4 max loss 2.7592319540303833e-09 wdiff 1.565352712495286e-07 sec 86.4
+S02_N1L6 abs success 3 agree 4 max loss 5.468614783232795e-09 wdiff 4.655987384868384e-08 sec 200.6
+S02_N1L6 near success 0 agree 4 max loss 2.1934231098086343e-09 wdiff 1.5402700985419624e-07 sec 290.7
+S02_N1L6 far success 4 agree 4 max loss 2.0895607466542288e-09 wdiff 1.4735461538308255e-07 sec 379.3
+S02_N1L6 common success 0 agree 4 max loss 2.5621811339249234e-09 wdiff 1.5240524630994377e-07 sec 458.1
+S02_N1LE P 0.020807173872492948 setup 12.7
+S02_N1LE chain success 0 agree 4 max loss 5.791508828068004e-09 wdiff 1.5352292304633215e-07 sec 95.5
+S02_N1LE abs success 4 agree 4 max loss 5.901845789857418e-09 wdiff 4.359132181768013e-08 sec 216.5
+S02_N1LE near success 4 agree 4 max loss 3.6262461922120792e-09 wdiff 1.4800717752059205e-07 sec 295.2
+S02_N1LE far success 4 agree 4 max loss 2.52450982340946e-09 wdiff 1.4331437332669323e-07 sec 371.8
+S02_N1LE common success 0 agree 4 max loss 2.6037753064755975e-09 wdiff 1.466123313750384e-07 sec 448.5
+S02_N1LC P 0.019477048605042874 setup 12.9
+S02_N1LC chain success 0 agree 4 max loss 5.505142564032894e-09 wdiff 1.5065564104369972e-07 sec 95.0
+S02_N1LC abs success 4 agree 4 max loss 2.6639113137605364e-09 wdiff 3.993789689163596e-08 sec 230.8
+S02_N1GCP P 0.019336224415917234 setup 12.9
+S02_N1GCP chain success 0 agree 4 max loss 4.385757534919321e-09 wdiff 1.3992454959770918e-07 sec 93.6
+S02_N1GCP abs success 4 agree 4 max loss 4.706115719343984e-09 wdiff 3.675107857223455e-08 sec 216.8
+S02_N1GCP near success 0 agree 4 max loss 2.4730542058648552e-09 wdiff 1.364311780514872e-07 sec 293.6
+S02_N1GCP far success 4 agree 4 max loss 2.668834708785539e-09 wdiff 1.3669486966504e-07 sec 371.4
+S02_N1GCP common success 0 agree 4 max loss 2.504304985606609e-09 wdiff 1.450705348879093e-07 sec 450.1
+S02_N3FC P 0.020437521784581473 setup 13.4
+S02_N3FC chain success 0 agree 4 max loss 2.955303335383519e-09 wdiff 1.5197763850537487e-07 sec 109.5
+S02_N3FC abs success 4 agree 4 max loss 4.505720574421446e-09 wdiff 4.0180651693718666e-08 sec 255.5
+S02_N3FC near success 4 agree 4 max loss 2.5876356612997142e-09 wdiff 1.4379972255175477e-07 sec 347.5
+S02_N3FC far success 4 agree 4 max loss 2.4759805317131622e-09 wdiff 1.4156635951856092e-07 sec 437.6
+S02_N3FC common success 0 agree 4 max loss 2.418732103492971e-09 wdiff 1.436168863077885e-07 sec 515.5
+S03_N1L6 P 0.021025075954841124 setup 13.3
+S03_N1L6 chain success 0 agree 4 max loss 2.404935584010559e-09 wdiff 1.6081618089990325e-07 sec 93.7
+S03_N1L6 abs success 0 agree 4 max loss 5.850359308112729e-09 wdiff 6.50136769318008e-08 sec 222.8
+S03_N1L6 near success 0 agree 4 max loss 3.00577007728009e-09 wdiff 1.5153876681049336e-07 sec 315.9
+S03_N1L6 far success 4 agree 4 max loss 2.5368749323462225e-09 wdiff 1.4607013274272014e-07 sec 409.2
+S03_N1L6 common success 0 agree 4 max loss 2.4147608357338868e-09 wdiff 1.5120908398151253e-07 sec 502.9
+S03_N1LE P 0.020915191161380704 setup 15.5
+S03_N1LE chain success 0 agree 4 max loss 5.251533652383955e-09 wdiff 1.466945242159422e-07 sec 113.5
+S03_N1LE abs success 4 agree 4 max loss 2.976038748769838e-09 wdiff 4.004877204167253e-08 sec 265.0
+S03_N1LE near success 4 agree 4 max loss 2.794555697960277e-09 wdiff 1.3931317752747302e-07 sec 358.2
+S03_N1LE far success 4 agree 4 max loss 2.31780317161423e-09 wdiff 1.3509382763705095e-07 sec 438.9
+S03_N1LE common success 0 agree 4 max loss 2.354451744679409e-09 wdiff 1.3218624786306502e-07 sec 506.7
+S03_N1LC P 0.019340895011736157 setup 11.5
+S03_N1LC chain success 0 agree 4 max loss 4.205279013902441e-09 wdiff 1.4986216327950314e-07 sec 80.9
+S03_N1LC abs success 4 agree 4 max loss 5.1884452290096306e-09 wdiff 4.1830936624378854e-08 sec 162.0
+S03_N1GCP P 0.019062304624406258 setup 9.9
+S03_N1GCP chain success 0 agree 4 max loss 3.2770354208011554e-09 wdiff 1.2608005796563463e-07 sec 63.7
+S03_N1GCP abs success 4 agree 4 max loss 6.022528475924105e-09 wdiff 3.842888573872048e-08 sec 147.5
+S03_N1GCP near success 4 agree 4 max loss 5.465661923054199e-09 wdiff 1.203801767958119e-07 sec 201.8
+S03_N1GCP far success 4 agree 4 max loss 3.249216562473123e-09 wdiff 1.2231161301289914e-07 sec 238.6
+S03_N1GCP common success 0 agree 4 max loss 2.749683591929397e-09 wdiff 1.241895387638744e-07 sec 271.7
+S03_N3FC P 0.020309757001552093 setup 6.8
+S03_N3FC chain success 0 agree 4 max loss 4.122034047426837e-09 wdiff 1.437952330763526e-07 sec 40.7
+S03_N3FC abs success 4 agree 4 max loss 3.981849183709585e-09 wdiff 4.156422985780677e-08 sec 90.8
+S03_N3FC near success 3 agree 4 max loss 3.523304981101205e-09 wdiff 1.4622514959301477e-07 sec 127.6
+S03_N3FC far success 4 agree 4 max loss 2.7871859265005128e-09 wdiff 1.382447198693788e-07 sec 174.3
+S03_N3FC common success 1 agree 4 max loss 2.388854558610376e-09 wdiff 1.3782914054700407e-07 sec 221.0
+S04_N1L6 P 0.02090177713054527 setup 8.3
+S04_N1L6 chain success 0 agree 4 max loss 2.3939636939473985e-09 wdiff 1.54422264515042e-07 sec 54.7
+S04_N1L6 abs success 0 agree 4 max loss 2.4075932358869068e-09 wdiff 4.308654825062301e-08 sec 121.5
+S04_N1L6 near success 0 agree 4 max loss 2.1417281281799205e-09 wdiff 1.5506285726832387e-07 sec 168.1
+S04_N1L6 far success 4 agree 4 max loss 2.473933613522661e-09 wdiff 1.4965371051993344e-07 sec 214.6
+S04_N1L6 common success 0 agree 4 max loss 2.182229286162851e-09 wdiff 1.536626604418921e-07 sec 261.3
+S04_N1LE P 0.020651030482395936 setup 5.4
+S04_N1LE chain success 0 agree 4 max loss 4.26734603209411e-09 wdiff 1.4863796650718577e-07 sec 35.2
+S04_N1LE abs success 4 agree 4 max loss 4.5602768228292234e-09 wdiff 4.171046349229187e-08 sec 79.7
+S04_N1LE near success 4 agree 4 max loss 2.243486951769569e-09 wdiff 1.4822588073060296e-07 sec 108.1
+S04_N1LE far success 4 agree 4 max loss 2.231485218828766e-09 wdiff 1.5070136146476916e-07 sec 134.3
+S04_N1LE common success 0 agree 4 max loss 2.4256554542745334e-09 wdiff 1.489360242981411e-07 sec 162.9
+S04_N1LC P 0.02015759180214901 setup 5.3
+S04_N1LC chain success 0 agree 4 max loss 5.42123168578712e-09 wdiff 1.488602105348805e-07 sec 34.3
+S04_N1LC abs success 4 agree 4 max loss 4.7086703425236465e-09 wdiff 4.187629795067815e-08 sec 76.5
+S04_N1GCP P 0.019191113816609325 setup 5.3
+S04_N1GCP chain success 0 agree 4 max loss 3.2839848618237966e-09 wdiff 1.4102970887657247e-07 sec 32.9
+S04_N1GCP abs success 4 agree 4 max loss 4.322841862247628e-09 wdiff 3.6079257528185845e-08 sec 76.5
+S04_N1GCP near success 0 agree 4 max loss 3.641399848319793e-09 wdiff 1.4046376976610743e-07 sec 105.0
+S04_N1GCP far success 4 agree 4 max loss 3.29297811241247e-09 wdiff 1.3536007525438895e-07 sec 133.6
+S04_N1GCP common success 0 agree 4 max loss 3.4466494103213563e-09 wdiff 1.4113326976492922e-07 sec 161.9
+S04_N3FC P 0.020495428729667583 setup 5.4
+S04_N3FC chain success 0 agree 4 max loss 3.829704109392651e-09 wdiff 1.5000571400974802e-07 sec 35.1
+S04_N3FC abs success 4 agree 4 max loss 5.169582983910459e-09 wdiff 4.134938735483729e-08 sec 77.8
+S04_N3FC near success 0 agree 4 max loss 2.9678444146696847e-09 wdiff 1.462120680132087e-07 sec 104.8
+S04_N3FC far success 4 agree 4 max loss 2.871803461701461e-09 wdiff 1.517894313729627e-07 sec 134.4
+S04_N3FC common success 0 agree 4 max loss 2.7307502925566496e-09 wdiff 1.4874197946611545e-07 sec 164.1
+Running collateral /dev/shm/ns16_manuscript_1231_f471_return/review_verified/NS16_rotations.zip /dev/shm/ns16_manuscript_1231_f471_return/port_edits/results
+S02_N1L6 5 max I7 1.738690808381431e-07
+S02_N1LE 5 max I7 2.1705670041264423e-07
+S02_N1LC 2 max I7 2.2779355181805618e-07
+S02_N1GCP 5 max I7 2.294785354978294e-07
+S02_N3FC 5 max I7 2.2039501274460573e-07
+S03_N1L6 5 max I7 1.4717994844318333e-07
+S03_N1LE 5 max I7 1.9351974227079973e-07
+S03_N1LC 2 max I7 1.8596977261149546e-07
+S03_N1GCP 5 max I7 1.9933838832673956e-07
+S03_N3FC 5 max I7 2.0060538190089841e-07
+S04_N1L6 5 max I7 1.3949716767666677e-07
+S04_N1LE 5 max I7 1.8471578058805773e-07
+S04_N1LC 2 max I7 1.9245143515444166e-07
+S04_N1GCP 5 max I7 2.0933725005388935e-07
+S04_N3FC 5 max I7 1.8804272132359092e-07
+Running heads /dev/shm/ns16_manuscript_1231_f471_return/review_verified/NS16_rotations.zip /dev/shm/ns16_manuscript_1231_f471_return/port_edits/results
+swap S02 {'test': [0.02505392742008904, 0.02477044039342391, 0.02501914788534129, 0.02476284149493518], 'hidden': 1.791066259128776e-10, 'head': 0.006409125007223645, 'before': 0.00023381220177364558, 'after': 1.4467081769603683e-09, 'residual_readout': 0.1708783482778216} max_gap 2.6763591343126336e-11
+S02 N1L6 total 20 max_gap 2.6763591343126336e-11
+S02 N1LE total 40 max_gap 2.6763591343126336e-11
+S02 N1LC total 48 max_gap 2.6763591343126336e-11
+S02 N1GCP total 68 max_gap 2.6763591343126336e-11
+S02 N3FC total 88 max_gap 2.6763591343126336e-11
+swap S03 {'test': [0.02525741369071675, 0.024750920096347672, 0.025220302751291328, 0.02474015389016899], 'hidden': 2.0090789412987616e-10, 'head': 0.009026691906210612, 'before': 0.0002342873859570176, 'after': 1.4401569440795619e-09, 'residual_readout': 0.132378500620886} max_gap 1.043357067409545e-11
+S03 N1L6 total 20 max_gap 1.043357067409545e-11
+S03 N1LE total 40 max_gap 1.043357067409545e-11
+S03 N1LC total 48 max_gap 1.043357067409545e-11
+S03 N1GCP total 68 max_gap 1.043357067409545e-11
+S03 N3FC total 88 max_gap 1.043357067409545e-11
+swap S04 {'test': [0.025172088244001373, 0.02505226177657381, 0.025126841939728643, 0.025040299601260432], 'hidden': 2.1131234246034714e-10, 'head': 0.002839539702911338, 'before': 0.00016988264243424987, 'after': 1.2109070112017202e-09, 'residual_readout': 0.2920511886876819} max_gap 2.2858714920914736e-11
+S04 N1L6 total 20 max_gap 2.2858714920914736e-11
+S04 N1LE total 40 max_gap 2.2858714920914736e-11
+S04 N1LC total 48 max_gap 2.2858714920914736e-11
+S04 N1GCP total 68 max_gap 2.2858714920914736e-11
+S04 N3FC total 88 max_gap 2.2858714920914736e-11
+264 checks 120 pass 120 sufficient 120
+Running read_effects /dev/shm/ns16_manuscript_1231_f471_return/port_edits/results /dev/shm/ns16_manuscript_1231_f471_return/port_edits/numbers
+None 264 I 1 0.017096 2.2948e-07 miss 6 0 1 0 protected 4 P% 0.01553 loss% 0.07281
+chain 60 I 1 0.017006 2.2948e-07 miss 0 0 0 0 protected 3 P% 0.003093 loss% 0.07031
+abs 60 I 1 0.017096 6.1709e-08 miss 1 0 0 0 protected 1 P% 0.01553 loss% 0.25943
+near 48 I 1 0.016828 2.1706e-07 miss 2 0 1 0 protected 3 P% 0.002508 loss% 0.07209
+far 48 I 1 0.016698 2.1761e-07 miss 0 0 0 0 protected 4 P% 0.002656 loss% 0.0729
+common 48 I 1 0.016831 2.251e-07 miss 3 0 0 0 protected 4 P% 0.003586 loss% 0.07304
+Running read_heads /dev/shm/ns16_manuscript_1231_f471_return/port_edits/results /dev/shm/ns16_manuscript_1231_f471_return/port_edits/numbers
+{"cross": {"J": 0.025161143118269055, "J64head": 0.024857874088781796, "J64hidden": 0.025122097525453753, "J64": 0.02484776499545487, "hidden": 1.971089541677003e-10, "head": 0.006091785538781865, "before": 0.00021266074338830435, "after": 1.3659240440805502e-09, "residual_readout": 0.1984360125287965}, "head": {"A": {"n": 60, "within": 60, "sufficient": 60, "max_q": 4.8320022530902134e-11, "max_on": 2.6530265841238665e-15, "max_off": 4.8320022642886615e-11, "min_off": 1.1687883409035653e-11, "mean_head": 7.093656986250255e-10}, "B": {"n": 24, "within": 0, "sufficient": 0, "max_q": 5.520912361010019e-06, "max_on": 2.6387972483218884e-15, "max_off": 5.520912361010024e-06, "min_off": 1.1850580627069303e-06, "mean_head": 0.00010103885198209543}, "G": {"n": 60, "within": 0, "sufficient": 0, "max_q": 1.1889842829229035e-05, "max_on": 2.738253098938383e-15, "max_off": 1.1889842829228958e-05, "min_off": 2.6249934978242243e-06, "mean_head": 0.00014845316290746567}, "J": {"n": 60, "within": 0, "sufficient": 0, "max_q": 2.189791339367685e-05, "max_on": 2.6298505358475717e-15, "max_off": 2.189791339367713e-05, "min_off": 3.3991554960817322e-06, "mean_head": 0.00021266074338830565}, "J64": {"n": 60, "within": 60, "sufficient": 60, "max_q": 6.672763639095736e-11, "max_on": 2.6203735020388838e-15, "max_off": 6.672763644738667e-11, "min_off": 1.0210397679004623e-11, "mean_head": 1.3659240427643292e-09}}}
+Running finalcheck /dev/shm/ns16_manuscript_1231_f471_return/port_edits/results /dev/shm/ns16_manuscript_1231_f471_return/port_edits/numbers --only edits
+edit comparison {'n': 264, 'sums': {'word_hit': 123, 'full_hit': 47, 'basic': 264, 'individual_sign_changes': 0, 'miss3': 6, 'miss7': 0, 'anchored3': 1, 'anchored7': 0}, 'max': {'max_loss': 6.022528475924105e-09, 'max_Q': 2.7988851973311996e-15, 'max_full': 2.189791341147863e-05, 'I3': 0.017721232163472368, 'weight_diff': 1.6081618089990325e-07, 'margin_diff': 8.815170815523743e-12, 'Pshift': 0.00015529680855475014, 'worst': 0.08178393327289857, 'kept': 4, 'held_I2': 1.0000000008414227, 'held_I3': 0.017096043514716327, 'held_I7': 2.294785354978294e-07}, 'avg_loss_median': 0.0007281001269491595, 'minI2': 0.9993908847249988}
+Completed edits with comparison records in /dev/shm/ns16_manuscript_1231_f471_return/port_edits
+Thu Dec 31 08:40:14 UTC 2026

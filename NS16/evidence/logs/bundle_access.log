@@ -1,0 +1,14 @@
+Package SHA256 checks passed for 176 files.
+Verified additional archive NS16_rotations.zip
+Traceback (most recent call last):
+  File "/dev/shm/ns16_manuscript_1231_f471_return/dry4/run.py", line 163, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/dev/shm/ns16_manuscript_1231_f471_return/dry4/run.py", line 157, in main
+    e=archive_paths(a.archives.resolve())
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/ns16_manuscript_1231_f471_return/dry4/run.py", line 31, in archive_paths
+    assert path.is_file()and path.stat().st_size==f[0]and digest(path)==f[1],k
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: NS16_earlier.zip
+Thu Dec 31 07:15:42 UTC 2026

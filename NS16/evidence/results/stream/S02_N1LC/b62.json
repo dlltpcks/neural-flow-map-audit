@@ -1,0 +1,48 @@
+{
+ "norm": 396.8385539948792,
+ "err_ref": 0.2233062479312515,
+ "actual": [
+  1,
+  10
+ ],
+ "actual_bits": "30f2da183b2660256c3062e8e4b8f9bac677c4c1abd30d4f79f59f9871c247f0",
+ "cubic": {
+  "delta": 1.4638670005472345e-05,
+  "fp": [
+   0,
+   0
+  ],
+  "fn": [
+   0,
+   0
+  ]
+ },
+ "seventh": {
+  "delta": 5.422043234988927e-19,
+  "fp": [
+   0,
+   0
+  ],
+  "fn": [
+   0,
+   0
+  ]
+ },
+ "identity": {
+  "kernel": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "worker": "5abb667e2bef09c12d18ff3d407c4592dc52218e0f244f6ff6c737c3130e5cab",
+  "evaluator": "23977a739a707f92aa74d7bf031178d6a96a78d2f8ae5daf55fd81c86566af19",
+  "pack": "67a46de5ae19251fe8193f711d07c708ae7a43a89f83eb466fd495b2ac101ffc",
+  "driver": "eedbc332c9c6f9d7b85e686568f9f76755c80c2a1c9eac1bf628eaee6a71afb7",
+  "design": "bd1f2a71460e92d471c10dcbd62ffcb14f5d87f9b94e05a95d361e5c7f75d9e6",
+  "parent": "N1LC",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.4.0",
+  "method": "isolated numpy -> recorded digest -> nonlinear CPU scoring",
+  "compiled": "7b564a3649db245e04a46d638559ed5d3daca347e0aa24d85d3c19a00b6eb8c5"
+ },
+ "ref": "883b2a6cabc59bce1512e6b14652c425c1cfc601b6a9c5e349bb2ca40110cfcb",
+ "commit": "77ad046704c310d777243a775c2ccf2ecbb80e1b0c47b5c3d4dd34fbab1bbbbc",
+ "scoring": "2026-12-31T05:56:26.200905+00:00",
+ "block": 62
+}

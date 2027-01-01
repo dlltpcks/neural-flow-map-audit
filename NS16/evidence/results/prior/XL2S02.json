@@ -1,0 +1,50 @@
+{
+ "run": "XL2S02",
+ "tag": "S02",
+ "kind": "XL2",
+ "test_same": [
+  true,
+  true
+ ],
+ "train_same": null,
+ "score": {
+  "P": 0.5011576147617438,
+  "counts": [
+   2017,
+   1720
+  ],
+  "C2": 0.11522246201840437,
+  "E2": 0.22171130808520337,
+  "bad2": [
+   1457,
+   1117
+  ],
+  "C3": 0.009615708045417889,
+  "E3": 0.01850256600639627,
+  "bad3": [
+   22,
+   13
+  ],
+  "C7": 5.462365588375851e-07,
+  "E7": 1.0510695559039252e-06,
+  "bad7": [
+   0,
+   0
+  ]
+ },
+ "errors": {
+  "P": 1.1102230246251565e-16
+ },
+ "stamp": {
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "python": "3.12.12",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.4.0",
+  "kernel": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "driver": "2ef5741e78c6d8f1472f5fdea0bf5721ce7fc5c099c33cc75a6edaea55ec102b",
+  "design": "bd1f2a71460e92d471c10dcbd62ffcb14f5d87f9b94e05a95d361e5c7f75d9e6"
+ },
+ "source": "8e8828de5ee3d3c6cf7178ddbec989f7d71fb2628180aebcb9e3f53c19d2b661",
+ "arrays": "743fd9988d51daed9cba106f39dadb3606b300cbae93d53d3b2e55243c3756e4"
+}

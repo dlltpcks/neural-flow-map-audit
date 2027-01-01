@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="362" viewBox="0 0 940 362">
+<text x="0.000" y="19.000" fill="#102D42" font-size="18" font-weight="700" font-family="DejaVu Sans" text-anchor="start">a    Prediction error ratio    J / A</text>
+<text x="479.000" y="19.000" fill="#102D42" font-size="18" font-weight="700" font-family="DejaVu Sans" text-anchor="start">b    Excess energy increases    J − A</text>
+<text x="0.000" y="47.000" fill="#395369" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Relative norm of one-step errors</text>
+<text x="479.000" y="47.000" fill="#395369" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Extra cases per million input fields</text>
+<line x1="68.000" y1="78.000" x2="68.000" y2="274.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="68.000" y="299.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">0.996</text>
+<line x1="188.667" y1="78.000" x2="188.667" y2="274.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="188.667" y="299.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">0.998</text>
+<line x1="309.333" y1="78.000" x2="309.333" y2="274.000" stroke-width="1.7" stroke="#677F92" stroke-dasharray="none"/>
+<text x="309.333" y="299.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">1.000</text>
+<line x1="430.000" y1="78.000" x2="430.000" y2="274.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="430.000" y="299.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">1.002</text>
+<line x1="542.000" y1="78.000" x2="542.000" y2="274.000" stroke-width="1.7" stroke="#677F92" stroke-dasharray="none"/>
+<text x="542.000" y="299.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<line x1="644.778" y1="78.000" x2="644.778" y2="274.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="644.778" y="299.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">50</text>
+<line x1="747.556" y1="78.000" x2="747.556" y2="274.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="747.556" y="299.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">100</text>
+<line x1="850.333" y1="78.000" x2="850.333" y2="274.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="850.333" y="299.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">150</text>
+<line x1="141.773" y1="108.000" x2="190.604" y2="108.000" stroke-width="3" stroke="#102D42" stroke-dasharray="none"/>
+<line x1="141.773" y1="102.000" x2="141.773" y2="114.000" stroke-width="1.7" stroke="#102D42" stroke-dasharray="none"/>
+<line x1="190.604" y1="102.000" x2="190.604" y2="114.000" stroke-width="1.7" stroke="#102D42" stroke-dasharray="none"/>
+<circle cx="166.180" cy="108.000" r="7" fill="#102D42" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="0.000" y="114.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">S02</text>
+<line x1="741.954" y1="108.000" x2="883.098" y2="108.000" stroke-width="3" stroke="#B44821" stroke-dasharray="none"/>
+<line x1="741.954" y1="102.000" x2="741.954" y2="114.000" stroke-width="1.7" stroke="#B44821" stroke-dasharray="none"/>
+<line x1="883.098" y1="102.000" x2="883.098" y2="114.000" stroke-width="1.7" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="812.526" cy="108.000" r="7" fill="#B44821" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="479.000" y="114.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">S02</text>
+<line x1="173.493" y1="176.000" x2="219.473" y2="176.000" stroke-width="3" stroke="#102D42" stroke-dasharray="none"/>
+<line x1="173.493" y1="170.000" x2="173.493" y2="182.000" stroke-width="1.7" stroke="#102D42" stroke-dasharray="none"/>
+<line x1="219.473" y1="170.000" x2="219.473" y2="182.000" stroke-width="1.7" stroke="#102D42" stroke-dasharray="none"/>
+<circle cx="196.250" cy="176.000" r="7" fill="#102D42" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="0.000" y="182.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">S03</text>
+<line x1="734.112" y1="176.000" x2="859.574" y2="176.000" stroke-width="3" stroke="#B44821" stroke-dasharray="none"/>
+<line x1="734.112" y1="170.000" x2="734.112" y2="182.000" stroke-width="1.7" stroke="#B44821" stroke-dasharray="none"/>
+<line x1="859.574" y1="170.000" x2="859.574" y2="182.000" stroke-width="1.7" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="796.843" cy="176.000" r="7" fill="#B44821" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="479.000" y="182.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">S03</text>
+<line x1="337.003" y1="244.000" x2="378.573" y2="244.000" stroke-width="3" stroke="#102D42" stroke-dasharray="none"/>
+<line x1="337.003" y1="238.000" x2="337.003" y2="250.000" stroke-width="1.7" stroke="#102D42" stroke-dasharray="none"/>
+<line x1="378.573" y1="238.000" x2="378.573" y2="250.000" stroke-width="1.7" stroke="#102D42" stroke-dasharray="none"/>
+<circle cx="358.129" cy="244.000" r="7" fill="#102D42" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="0.000" y="250.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">S04</text>
+<line x1="643.937" y1="244.000" x2="749.795" y2="244.000" stroke-width="3" stroke="#B44821" stroke-dasharray="none"/>
+<line x1="643.937" y1="238.000" x2="643.937" y2="250.000" stroke-width="1.7" stroke="#B44821" stroke-dasharray="none"/>
+<line x1="749.795" y1="238.000" x2="749.795" y2="250.000" stroke-width="1.7" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="694.906" cy="244.000" r="7" fill="#B44821" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="479.000" y="250.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">S04</text>
+<line x1="0.000" y1="322.000" x2="940.000" y2="322.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="0.000" y="349.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Lower error for J</text>
+<text x="448.000" y="349.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="end">Higher error for J</text>
+<text x="479.000" y="349.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Equal counts</text>
+<text x="940.000" y="349.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="end">More gains for J</text>
+</svg>

@@ -1,0 +1,172 @@
+{
+ "earlier": {
+  "A_Evidence.zip": {
+   "sha256": "ca799486df8bce1c89e3c6de1a0d83f4d4e660b8fe98c5b13ef09f1db2f031d4",
+   "bytes": 9119004
+  },
+  "NS16_replay.zip": {
+   "sha256": "6bc1b4a8543c4ab35bddeb93cdde6bc8e8df843eb8d0d1b904553569e2fdeac0",
+   "bytes": 32572374
+  },
+  "A_Peak.pdf": {
+   "sha256": "0f342033886eb9f4eb0add72d5087af6b1043e0b00da04091f323d3f5a46686b",
+   "bytes": 147807
+  },
+  "A_Transfer.pdf": {
+   "sha256": "8e1521e96b7b94984bcbc896a7646a452c1326aaa7c6c496cb59de7ebddabe45",
+   "bytes": 109915
+  },
+  "Manuscript.pdf": {
+   "sha256": "2e11fdc337468fe892593c5d3c25d0d4aaa0562203f6fe3a9ff977a5e7692146",
+   "bytes": 584232
+  },
+  "Supplement.pdf": {
+   "sha256": "4e4fc9b50b0943f323e6149d6369fb16fb1ce59bd8282952c0f3b9331bfd4a16",
+   "bytes": 649559
+  }
+ },
+ "archive_members": 2181,
+ "archived_tables": {
+  "tables/archiveControls.json": "6a93d9f45903e668535707cbbe14c2d5cdd6100370fb79ffa4aea52ad25438f8",
+  "tables/archiveEvery.json": "359983591c5ed476528229d47f45a0be7b900bc08a8d604e976780c6a3247d39",
+  "tables/archiveMain.json": "c5ce2e4ba88ee8ca97353b7f8a0dc2e87476d1cb80ebdf2f099be0aa3e1385a1",
+  "tables/archiveMasks.json": "16298c0de5e0b326b80166c631d7567708da5e0ff3b59cc20a6922cc5735ead0",
+  "tables/archiveOutside.json": "5b5ba91a5effbb458cffa7d97c9413eb3f921301c35e9f2581553cdf7ec22ac4",
+  "tables/archiveQuiet.json": "456def20e5fdf5210122b55d3788fe21c5ac21f9c554fed5ef5b015e7484ce7f",
+  "tables/archiveRank.json": "6023868699ca2bf3d2c52b4baf37887178bf6598e5a96773dd6ded2f09a6c10a",
+  "tables/archiveRegroup.json": "32b3dfefcfbe257c2f31382da532d0749807e1bb483d97c4c2121fbd6bddd5a4",
+  "tables/archiveWeak.json": "8d83d50dfcef4c006070e48bf695ce5cf27dd5cac3eae1ad62f7867d4978d359"
+ },
+ "paired": [
+  {
+   "run": "S02",
+   "checkpoint": "N1L6",
+   "source": "f46b1c6c9c07e9a89d75884512e137da5d370211a7589a07dbc366e48347798d",
+   "packed": "16f6414f58a67e6c0c9a160ac0728e5c7a3d31965b1ed3fea010343193c8fb3c",
+   "tensors": 10,
+   "normalization": 118.54647859432883
+  },
+  {
+   "run": "S02",
+   "checkpoint": "N1LE",
+   "source": "1f82d53b2e15732a9dde8c643f9002135d73dda0c2fdec2166237880b5fa8b13",
+   "packed": "b4bb6a4b078fbad8b5d6e71e2f9c056e1ebab61bc1329dd28221101814e8647c",
+   "tensors": 10,
+   "normalization": 118.54647859432883
+  },
+  {
+   "run": "S02",
+   "checkpoint": "N1LC",
+   "source": "9386994f916ec3aad29069f16db2220dab72dcb5d245983901ab7341f3949a16",
+   "packed": "931a7919c1e5439b6e614d57bfc2e6a7630f11388a78f4e59e38b46856186303",
+   "tensors": 10,
+   "normalization": 118.54647859432883
+  },
+  {
+   "run": "S02",
+   "checkpoint": "N1GCP",
+   "source": "4a45f5b557e76ce45477c0c924f012c132cf353272eb46e9972a3a446eed6896",
+   "packed": "bbd6bbf6b931dddb37524c61d157a3bef64febac7004a54bfe92e805648fc0d0",
+   "tensors": 10,
+   "normalization": 118.54647859432883
+  },
+  {
+   "run": "S02",
+   "checkpoint": "N3FC",
+   "source": "cdcccff3b337155134ade5f8c9a19b8e465fb207c41bad9ebbab0594514ec2e7",
+   "packed": "9d2511dd194d386870316681e39b5cce7cd437630fd8ef723d9162283794b2a1",
+   "tensors": 10,
+   "normalization": 118.54647859432883
+  },
+  {
+   "run": "S03",
+   "checkpoint": "N1L6",
+   "source": "cd321921f380005059fdbea49997e7d4652ec12dbaf985d0c7e81b2794177e8a",
+   "packed": "865ccabd312ac989cd146c8a2ea32338da39fb0efa2263ce31541c4cb6fd1614",
+   "tensors": 10,
+   "normalization": 118.49555302808069
+  },
+  {
+   "run": "S03",
+   "checkpoint": "N1LE",
+   "source": "87ec1c2a491b861aafae2c69f03420e6be5307ca98fa7d028c7d5a3fd67992ba",
+   "packed": "1d4c0e5405b1fc01665a58ca86e772fcf926270cf4a74e562d308c76839e0f8d",
+   "tensors": 10,
+   "normalization": 118.49555302808069
+  },
+  {
+   "run": "S03",
+   "checkpoint": "N1LC",
+   "source": "bb788d7f6bc84d85201941fb2fb264cad6e730fac84364c02a920669146cfd8e",
+   "packed": "a8e73ba922622d3bc42876e1f5107b728b15c81241a657744a2fa2be0a8a6fc4",
+   "tensors": 10,
+   "normalization": 118.49555302808069
+  },
+  {
+   "run": "S03",
+   "checkpoint": "N1GCP",
+   "source": "48c3edfdbccb897ee8dfc23122f3b27272c84bea4af7225ad9f985b70f599c37",
+   "packed": "3fcb459b5bae6f17b2b4d4682260cb4a7a2833c8257de1eb7cd1c3e74eca9996",
+   "tensors": 10,
+   "normalization": 118.49555302808069
+  },
+  {
+   "run": "S03",
+   "checkpoint": "N3FC",
+   "source": "eeb2c9e3dbc6ae203f886f9bf0dcffdf4c98ab03aa366c6400ec79d588b460f4",
+   "packed": "841dcc9018a7423e4826b7fb4c8b317fd08f83502704c512cbf97fc484ef77f7",
+   "tensors": 10,
+   "normalization": 118.49555302808069
+  },
+  {
+   "run": "S04",
+   "checkpoint": "N1L6",
+   "source": "af2c86103727c186c337eb01209910a61c544f6dc2839f46012b1b9e4005391e",
+   "packed": "6d5ff84aa148940cb619fb578b1a3f5ebce48b5dfb6eaeb6c2142791fcaabd5c",
+   "tensors": 10,
+   "normalization": 118.32132023169115
+  },
+  {
+   "run": "S04",
+   "checkpoint": "N1LE",
+   "source": "01e2effb971bce6e6872e49b3164956fab35be2fa609117205e66009fa9cbb4a",
+   "packed": "44d4d989f574314edce935b72e31ba521ca92acc56af6b794ccc54a083b09513",
+   "tensors": 10,
+   "normalization": 118.32132023169115
+  },
+  {
+   "run": "S04",
+   "checkpoint": "N1LC",
+   "source": "bdf56d1d4b08c0e86adfeace89e65a5bf6c4be83c382d6ddc1d8f0f49d37fe27",
+   "packed": "f3cd8bf75af1043fbf0d035d3c654c42fdcf187b611e8f5a5b9a165127ee072f",
+   "tensors": 10,
+   "normalization": 118.32132023169115
+  },
+  {
+   "run": "S04",
+   "checkpoint": "N1GCP",
+   "source": "16aa6f36ae48d69c2fed54747905e6d667ca4ad7c1a6cc826b0bc9cd7491852f",
+   "packed": "6e5a75f5ab3430095e35d8fb50cb47e375dc2e0aef0dc611218e740c6f62ce0a",
+   "tensors": 10,
+   "normalization": 118.32132023169115
+  },
+  {
+   "run": "S04",
+   "checkpoint": "N3FC",
+   "source": "60566011141c9c120e1a5045270daf28c15ef031eac118259b1aca5910fac4e0",
+   "packed": "3d51fd9f9b76dec2a5e30a66555b3e6409ac547db6ecd39eeb6519c4c40dee64",
+   "tensors": 10,
+   "normalization": 118.32132023169115
+  }
+ ],
+ "plans": {
+  "replication_plan": {
+   "recorded": "Thu Dec 31 04:25:46 UTC 2026",
+   "sha256": "4182e9b55f139001983f70227414b3dd7c8eb288716c71a94bdcba8c3f5dcbe3"
+  },
+  "margin_plan": {
+   "recorded": "Thu Dec 31 06:25:59 UTC 2026",
+   "sha256": "60bea0765205449cfa22bcee7837350155a4942894d538fa93f99a4b57585aba"
+  }
+ }
+}

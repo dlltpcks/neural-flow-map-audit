@@ -1,0 +1,16 @@
+  File "/dev/shm/ns16_manuscript_1231_f471_return/audit2/code/read_tail_precision.py", line 16, in report
+    assert data['commit']==sha(orig/'commit.json') and data['n']==c['fields']==2048
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+Running tail_precision /dev/shm/ns16_manuscript_1231_f471_return/proofTail/tail/results /dev/shm/ns16_manuscript_1231_f471_return/tail_linked/results
+S02_A 22.9 {'x.npy': True, 'compiled.npz': True, 'shift.npy': True} I [1.0, 0.027483202428983507, 2.6624169208510492e-05] drift [1.3595917628510196e-05, 1.3488476463933136e-05]
+S02_J 45.7 {'x.npy': True, 'compiled.npz': True, 'shift.npy': True} I [1.0, 0.025345678826521806, 1.0671367708323029e-05] drift [0.00011940790093838401, 0.00011861739326435579]
+S03_A 68.4 {'x.npy': True, 'compiled.npz': True, 'shift.npy': True} I [1.0, 0.028857901796351927, 2.7671869840521317e-05] drift [1.312799611578179e-05, 1.29987299239945e-05]
+S03_J 91.1 {'x.npy': True, 'compiled.npz': True, 'shift.npy': True} I [1.0, 0.02502196080429926, 9.9838812763763e-06] drift [0.00010296765221045321, 0.00010236027891255912]
+S04_A 113.9 {'x.npy': True, 'compiled.npz': True, 'shift.npy': True} I [1.0, 0.027460669200880423, 2.8268595059370395e-05] drift [1.34224118721417e-05, 1.330018109427454e-05]
+S04_J 136.7 {'x.npy': True, 'compiled.npz': True, 'shift.npy': True} I [1.0, 0.02319144380411921, 1.0904052363613558e-05] drift [9.972859919762011e-05, 9.916888100579806e-05]
+Running read_tail_precision /dev/shm/ns16_manuscript_1231_f471_return/proofTail/tail/results /dev/shm/ns16_manuscript_1231_f471_return/tail_linked/results /dev/shm/ns16_manuscript_1231_f471_return/tail_linked/numbers
+Maximum ratios using the extended forward path {'I3': 1.0, 'I5': 0.028857901796351927, 'I7': 2.8268595059370395e-05, 'drift': 0.00011940790093838401, 'drift_alternate': 0.00011861739326435579, 'peak': 1.4527897135544927}
+Recomputed tail precision using the new timestamped predictions. All values agree.
+Thu Dec 31 08:49:08 UTC 2026

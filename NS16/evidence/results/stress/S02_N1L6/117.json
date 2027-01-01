@@ -1,0 +1,59 @@
+{
+ "block": 117,
+ "seed": 2701021028,
+ "sha": "e2d4cbeb2ebb537e586bb59aced94101706e89dbc4310f782e1bea9d9e4a8ebf",
+ "actual": [
+  [
+   0,
+   5
+  ]
+ ],
+ "pair": [
+  [
+   0,
+   4
+  ]
+ ],
+ "fp": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ]
+ ],
+ "fn": [
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   0
+  ]
+ ],
+ "union": 5,
+ "ref": [
+  0,
+  0
+ ],
+ "sums": null,
+ "identity": {
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "python": "3.12.12",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.4.0",
+  "kernel": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "driver": "71ea4d5f8c353aeecd40c358ad702b93a7cc73787a37379a76e3aff42f202f57",
+  "design": "bd1f2a71460e92d471c10dcbd62ffcb14f5d87f9b94e05a95d361e5c7f75d9e6"
+ },
+ "case": [
+  "stress",
+  "S02",
+  "N1L6",
+  117
+ ]
+}

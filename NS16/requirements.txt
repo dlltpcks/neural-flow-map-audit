@@ -1,0 +1,9 @@
+# Reference stack used for the original study. Python 3.12.12.
+# Pin kept for historical replay. PyPI marks NumPy 2.4.0 as yanked.
+# For the example and saved-results audit, NumPy 2.2.4 was also tested
+# with Python 3.12.2 on Windows. See README.md for exact vs numerical checks.
+numpy==2.4.0
+# Additional versions on the reference host, install as needed for the chosen path.
+# torch==2.5.1+cu124  (PyTorch CUDA 12.4 build for Linux, NVIDIA GPU)
+# typst==0.15.2       (PDF only)
+# Pillow==12.1.0      (optional Korean rendering only)

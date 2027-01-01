@@ -1,0 +1,434 @@
+{
+  "fno": {
+    "url": "https://arxiv.org/abs/2010.08895",
+    "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+    "authors": "Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, Burigede Liu, Kaushik Bhattacharya, Andrew Stuart, Anima Anandkumar",
+    "year": "2020",
+    "venue": "arXiv:2010.08895",
+    "number": 1,
+    "checked": "author record and abstract"
+  },
+  "diss": {
+    "url": "https://arxiv.org/abs/2106.06898",
+    "title": "Learning Dissipative Dynamics in Chaotic Systems",
+    "authors": "Zongyi Li, Miguel Liu-Schiaffini, Nikola Kovachki, Burigede Liu, Kamyar Azizzadenesheli, Kaushik Bhattacharya, Andrew Stuart, Anima Anandkumar",
+    "year": "2021",
+    "venue": "arXiv:2106.06898",
+    "number": 2,
+    "checked": "author record and abstract"
+  },
+  "ho": {
+    "url": "https://arxiv.org/abs/2606.28122",
+    "title": "Higher-Order Fourier Neural Operator: Explicit Mode Mixer for Nonlinear PDEs",
+    "authors": "Alex Colagrande, Paul Caillon, Eva Feillet, Alexandre Allauzen",
+    "year": "2026",
+    "venue": "arXiv:2606.28122",
+    "number": 3,
+    "checked": "paper passages and abstract"
+  },
+  "fluid": {
+    "url": "https://arxiv.org/abs/2404.12918",
+    "title": "Interpreting neural operators: how nonlinear waves propagate in non-reciprocal solids",
+    "authors": "Jonathan Colen, Alexis Poncet, Denis Bartolo, Vincenzo Vitelli",
+    "year": "2024",
+    "venue": "arXiv:2404.12918",
+    "number": 4,
+    "checked": "paper passages and abstract"
+  },
+  "stability": {
+    "url": "https://arxiv.org/abs/2604.19465",
+    "title": "A neural operator framework for data-driven discovery of stability and receptivity in physical systems",
+    "authors": "Chengyun Wang, Liwei Chen, Nils Thuerey",
+    "year": "2026",
+    "venue": "arXiv:2604.19465",
+    "number": 5,
+    "checked": "paper passages and abstract"
+  },
+  "spectral": {
+    "url": "https://arxiv.org/abs/2606.02427",
+    "title": "Spectral Audit of In-Context Operator Networks",
+    "authors": "Zhiwei Gao, Liu Yang, George Em Karniadakis",
+    "year": "2026",
+    "venue": "arXiv:2606.02427",
+    "number": 6,
+    "checked": "paper passages and abstract"
+  },
+  "num": {
+    "url": "https://arxiv.org/abs/2610.09255",
+    "title": "The Symbol of the Surrogate: Measuring Numerical Provenance in Neural PDE Solvers",
+    "authors": "Ridham Patel",
+    "year": "2026",
+    "venue": "arXiv:2610.09255",
+    "number": 7,
+    "checked": "paper passages and abstract"
+  },
+  "portwood": {
+    "url": "https://doi.org/10.1017/jfm.2020.861",
+    "title": "Interpreting neural network models of residual scalar flux",
+    "authors": "G. D. Portwood, B. T. Nadiga, J. A. Saenz, D. Livescu",
+    "year": "2021",
+    "venue": "J. Fluid Mech. 907, A23",
+    "number": 8,
+    "checked": "journal metadata and abstract"
+  },
+  "jakhar": {
+    "url": "https://doi.org/10.1029/2023MS003874",
+    "title": "Learning Closed-Form Equations for Subgrid-Scale Closures From High-Fidelity Data: Promises and Challenges",
+    "authors": "Karan Jakhar, Yifei Guan, Rambod Mojgani, Ashesh Chattopadhyay, Pedram Hassanzadeh",
+    "year": "2024",
+    "venue": "J. Adv. Model. Earth Syst. 16, e2023MS003874",
+    "number": 9,
+    "checked": "journal metadata and abstract"
+  },
+  "ugliotti": {
+    "url": "https://doi.org/10.1017/jfm.2026.12342",
+    "title": "Physics-informed data-driven inference of an interpretable equivariant large eddy simulation model of two-dimensional incompressible fluid turbulence",
+    "authors": "Matteo Ugliotti, Brandon Choi, Mateo Reynoso, Daniel R. Gurevich, Roman O. Grigoriev",
+    "year": "2026",
+    "venue": "J. Fluid Mech. 1048, A43",
+    "number": 10,
+    "checked": "journal metadata and abstract"
+  },
+  "multiplicity": {
+    "title": "Predictive Multiplicity in Classification",
+    "authors": "Charles Marx, Flavio Calmon, Berk Ustun",
+    "year": "2020",
+    "url": "https://proceedings.mlr.press/v119/marx20a.html",
+    "venue": "ICML, PMLR 119, 6765–6774",
+    "number": 11,
+    "checked": "publisher page and abstract"
+  },
+  "under": {
+    "title": "Underspecification Presents Challenges for Credibility in Modern Machine Learning",
+    "authors": "Alexander D’Amour et al.",
+    "year": "2022",
+    "url": "https://www.jmlr.org/papers/v23/20-1335.html",
+    "venue": "Journal of Machine Learning Research 23",
+    "number": 12,
+    "checked": "publisher page and abstract"
+  },
+  "temp": {
+    "url": "https://arxiv.org/abs/2610.09994",
+    "title": "Temporal Predictive Multiplicity: Equally Accurate Time Series Models Yield Different Forecast Trajectories",
+    "authors": "Emanuele Albini, Francesca Toni, Saumitra Mishra, Francesco Leofante",
+    "year": "2026",
+    "venue": "arXiv:2610.09994",
+    "number": 13,
+    "checked": "paper passages and abstract"
+  },
+  "pdecheck": {
+    "url": "https://arxiv.org/abs/2606.18200",
+    "title": "PDECheck: A Diagnostic Software Suite for Auditing Learned PDE Simulators",
+    "authors": "Lennon J. Shikhman",
+    "year": "2026",
+    "venue": "arXiv:2606.18200",
+    "number": 14,
+    "checked": "paper passages and abstract"
+  },
+  "murky": {
+    "url": "https://arxiv.org/abs/2606.11657",
+    "title": "Sparse probes and murky physics: a case study of interpretability challenges in a foundation model for continuum dynamics",
+    "authors": "Katherine Rosenfeld, Maike Sonnewald",
+    "year": "2026",
+    "venue": "arXiv:2606.11657",
+    "number": 15,
+    "checked": "paper passages and abstract"
+  },
+  "sae": {
+    "url": "https://arxiv.org/abs/2604.04946",
+    "title": "Sparse Autoencoders as a Steering Basis for Phase Synchronization in Graph-Based CFD Surrogates",
+    "authors": "Yeping Hu, Ruben Glatt, Shusen Liu",
+    "year": "2026",
+    "venue": "arXiv:2604.04946",
+    "number": 16,
+    "checked": "paper passages and abstract"
+  },
+  "pinn": {
+    "url": "https://arxiv.org/abs/2609.07061",
+    "title": "PhysSAE: Mechanistic Interpretability of PINNs with Sparse Autoencoders",
+    "authors": "Nandita N. Patil, Eshwar R. A., Gajanan V. Honnavar",
+    "year": "2026",
+    "venue": "arXiv:2609.07061",
+    "number": 17,
+    "checked": "paper passages and abstract"
+  },
+  "gray": {
+    "url": "https://arxiv.org/abs/2612.34948",
+    "title": "Mechanistic interpretability of a Gray–Scott emulator with sparse autoencoders",
+    "authors": "Simone Ciarella, Federica Riti",
+    "year": "2026",
+    "venue": "arXiv:2612.34948",
+    "number": 18,
+    "checked": "paper passages and abstract"
+  },
+  "wx": {
+    "url": "https://arxiv.org/abs/2612.11187",
+    "title": "Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs",
+    "authors": "Xiang Zheng, Ning Xu",
+    "year": "2026",
+    "venue": "arXiv:2612.11187",
+    "number": 19,
+    "checked": "paper passages and abstract"
+  },
+  "n2p": {
+    "url": "https://arxiv.org/abs/2112.11397",
+    "title": "NN2Poly: A polynomial representation for deep feed-forward artificial neural networks",
+    "authors": "Pablo Morala, Jenny Alexandra Cifuentes, Rosa E. Lillo, Iñaki Ucar",
+    "year": "2021",
+    "venue": "arXiv:2112.11397",
+    "number": 20,
+    "checked": "paper passages and abstract"
+  },
+  "hope": {
+    "url": "https://arxiv.org/abs/2307.08192",
+    "title": "HOPE: High-order Polynomial Expansion of Black-box Neural Networks",
+    "authors": "Tingxiong Xiao, Weihang Zhang, Yuxiao Cheng, Jinli Suo",
+    "year": "2023",
+    "venue": "arXiv:2307.08192",
+    "number": 21,
+    "checked": "paper passages and abstract"
+  },
+  "poly": {
+    "url": "https://arxiv.org/abs/2502.01032",
+    "title": "Converting MLPs into Polynomials in Closed Form",
+    "authors": "Nora Belrose, Alice Rigg",
+    "year": "2025",
+    "venue": "arXiv:2502.01032",
+    "number": 22,
+    "checked": "paper passages and abstract"
+  },
+  "jets": {
+    "url": "https://arxiv.org/abs/2410.06024",
+    "title": "Jet Expansions of Residual Computation",
+    "authors": "Yihong Chen, Xiangxiang Xu, Yao Lu, Pontus Stenetorp, Luca Franceschi",
+    "year": "2024",
+    "venue": "arXiv:2410.06024",
+    "number": 23,
+    "checked": "paper passages and abstract"
+  },
+  "errors": {
+    "url": "https://arxiv.org/abs/2609.35686",
+    "title": "Rethinking Circuit Evaluation: Do Circuits Explain Model Errors?",
+    "authors": "Li Zhang, Chuqin Geng, Mark Zhang, Chen Yang, Luke Zhang, Haolin Ye, Xujie Si",
+    "year": "2026",
+    "venue": "arXiv:2609.35686",
+    "number": 24,
+    "checked": "paper passages and abstract"
+  },
+  "extract": {
+    "url": "https://arxiv.org/abs/1907.00485",
+    "title": "Robust and Resource Efficient Identification of Two Hidden Layer Neural Networks",
+    "authors": "Massimo Fornasier, Timo Klock, Michael Rauchensteiner",
+    "year": "2019",
+    "venue": "arXiv:1907.00485",
+    "number": 25,
+    "checked": "paper passages and abstract"
+  },
+  "ill": {
+    "url": "https://arxiv.org/abs/2311.17030",
+    "title": "Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching",
+    "authors": "Aleksandar Makelov, Georg Lange, Neel Nanda",
+    "year": "2023",
+    "venue": "arXiv:2311.17030",
+    "number": 26,
+    "checked": "paper passages and abstract"
+  },
+  "id": {
+    "url": "https://arxiv.org/abs/2502.20914",
+    "title": "Everything, Everywhere, All at Once: Is Mechanistic Interpretability Identifiable?",
+    "authors": "Maxime Méloux, Silviu Maniu, François Portet, Maxime Peyrard",
+    "year": "2025",
+    "venue": "arXiv:2502.20914",
+    "number": 27,
+    "checked": "paper passages and abstract"
+  },
+  "causal": {
+    "url": "https://arxiv.org/abs/2301.04709",
+    "title": "Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability",
+    "authors": "Atticus Geiger, Duligur Ibeling, Amir Zur, Maheep Chaudhary, Sonakshi Chauhan, Jing Huang, Aryaman Arora, Zhengxuan Wu, Noah Goodman, Christopher Potts, Thomas Icard",
+    "year": "2023",
+    "venue": "arXiv:2301.04709",
+    "number": 28,
+    "checked": "author record and abstract"
+  },
+  "cert": {
+    "url": "https://arxiv.org/abs/2607.08349",
+    "title": "Certified Interventional Fidelity: Anytime-Valid, Adaptive Evaluation of Causal Claims in Mechanistic Interpretability",
+    "authors": "Amir Asiaee",
+    "year": "2026",
+    "venue": "arXiv:2607.08349",
+    "number": 29,
+    "checked": "paper passages and abstract"
+  },
+  "paths": {
+    "url": "https://arxiv.org/abs/2205.00334",
+    "title": "Engineering flexible machine learning systems by traversing functionally-invariant paths",
+    "authors": "Guruprasad Raghavan, Bahey Tharwat, Surya Narayanan Hari, Dhruvil Satani, Matt Thomson",
+    "year": "2022",
+    "venue": "arXiv:2205.00334",
+    "number": 30,
+    "checked": "paper passages and abstract"
+  },
+  "crisp": {
+    "title": "CrispEdit: Low-Curvature Projections for Scalable Non-Destructive LLM Editing",
+    "authors": "Zarif Ikram, Arad Firouzkouhi, Stephen Tu, Mahdi Soltanolkotabi, Paria Rashidinejad",
+    "year": "2026",
+    "url": "https://proceedings.mlr.press/v306/ikram26a.html",
+    "venue": "ICML, PMLR 306, 49502–49525",
+    "number": 31,
+    "checked": "publisher page and abstract"
+  },
+  "guard": {
+    "url": "https://arxiv.org/abs/2606.16602",
+    "title": "PhysGuard: Fisher-Guided Gradient Projection for Sim-to-Real Neural PDE Surrogates",
+    "authors": "Changjian Zhou, Junfeng Fang, Negin Yousefpour, Peng Wu, Bin Yan, Guillermo A. Narsilio",
+    "year": "2026",
+    "venue": "arXiv:2606.16602",
+    "number": 32,
+    "checked": "paper passages and abstract"
+  },
+  "ortho": {
+    "url": "https://arxiv.org/abs/2601.07873",
+    "title": "Multiplicative Orthogonal Sequential Editing for Language Models",
+    "authors": "Hao-Xiang Xu, Jun-Yu Ma, Ziqi Peng, Yuhao Sun, Zhen-Hua Ling, Jia-Chen Gu",
+    "year": "2026",
+    "venue": "arXiv:2601.07873",
+    "number": 33,
+    "checked": "paper passages and abstract"
+  },
+  "adv": {
+    "url": "https://arxiv.org/abs/2611.07378",
+    "title": "Adversarial Multiplicity: Cherry-Picked Models and the Limits of Disclosure",
+    "authors": "Cassandra C. Chou, Benjamin Q. Huynh, Allison Koenecke, Elizabeth T. Chin",
+    "year": "2026",
+    "venue": "arXiv:2611.07378",
+    "number": 34,
+    "checked": "paper passages and abstract"
+  },
+  "gelu": {
+    "url": "https://arxiv.org/abs/1606.08415",
+    "title": "Gaussian Error Linear Units (GELUs)",
+    "authors": "Dan Hendrycks, Kevin Gimpel",
+    "year": "2016",
+    "venue": "arXiv:1606.08415",
+    "number": 35,
+    "checked": "author record and abstract"
+  },
+  "expand": {
+    "url": "https://arxiv.org/abs/2304.12794",
+    "title": "Expand-and-Cluster: Parameter Recovery of Neural Networks",
+    "authors": "Flavio Martinelli, Berfin Simsek, Wulfram Gerstner, Johanni Brea",
+    "year": "2023",
+    "venue": "arXiv:2304.12794",
+    "number": 36,
+    "checked": "arXiv v4, even plus linear activations on PDF pages 4 and 15"
+  },
+  "even": {
+    "url": "https://arxiv.org/abs/2609.39078",
+    "title": "Parameter Symmetries Determine Representational Geometry in Overparameterized Nonlinear Networks",
+    "authors": "Marvin Theiss, Lukas Braun, Andrew M. Saxe, Erin Grant",
+    "year": "2026",
+    "venue": "arXiv:2609.39078",
+    "number": 37,
+    "checked": "arXiv v2, GELU even-linear calculation on PDF page 33"
+  },
+  "project": {
+    "url": "https://arxiv.org/abs/2511.17258",
+    "title": "Enforcing governing equation constraints in neural PDE solvers via training-free projections",
+    "authors": "Omer Rochman, Gilles Louppe",
+    "year": "2025",
+    "venue": "arXiv:2511.17258",
+    "number": 38,
+    "checked": "author record and abstract"
+  },
+  "terms": {
+    "url": "https://arxiv.org/abs/2610.17483",
+    "title": "Structure-preserving fidelity diagnostics for partial differential equations",
+    "authors": "Kyriakos Flouris",
+    "year": "2026",
+    "venue": "arXiv:2610.17483",
+    "number": 39,
+    "checked": "paper passages and abstract"
+  },
+  "adam": {
+    "url": "https://arxiv.org/abs/1412.6980",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "authors": "Diederik P. Kingma, Jimmy Ba",
+    "year": "2014",
+    "venue": "arXiv:1412.6980",
+    "number": 40,
+    "checked": "author record and abstract"
+  },
+  "varpro": {
+    "url": "https://arxiv.org/abs/2007.13171",
+    "title": "Train Like a (Var)Pro: Efficient Training of Neural Networks with Variable Projection",
+    "authors": "Elizabeth Newman, Lars Ruthotto, Joseph Hart, Bart van Bloemen Waanders",
+    "year": "2020",
+    "venue": "arXiv:2007.13171",
+    "number": 41,
+    "checked": "arXiv record and abstract"
+  },
+  "dong": {
+    "url": "https://arxiv.org/abs/2201.09989",
+    "title": "Numerical Approximation of Partial Differential Equations by a Variable Projection Method with Artificial Neural Networks",
+    "authors": "Suchuan Dong, Jielin Yang",
+    "year": "2022",
+    "venue": "arXiv:2201.09989",
+    "number": 42,
+    "checked": "arXiv record and abstract"
+  },
+  "adamw": {
+    "url": "https://arxiv.org/abs/1711.05101",
+    "title": "Decoupled Weight Decay Regularization",
+    "authors": "Ilya Loshchilov, Frank Hutter",
+    "year": "2017",
+    "venue": "arXiv:1711.05101",
+    "number": 43,
+    "checked": "author record and abstract"
+  },
+  "epoi": {
+    "url": "https://arxiv.org/abs/2401.02889",
+    "title": "Energy-Preserving Reduced Operator Inference for Efficient Design and Control",
+    "authors": "Tomoki Koike, Elizabeth Qian",
+    "year": "2024",
+    "venue": "arXiv:2401.02889",
+    "number": 44,
+    "checked": "author record and abstract"
+  },
+  "skew": {
+    "url": "https://arxiv.org/abs/2503.10824",
+    "title": "On the representation of energy-preserving quadratic operators with application to Operator Inference",
+    "authors": "Leonidas Gkimisis, Igor Pontes Duff, Pawan Goyal, Peter Benner",
+    "year": "2025",
+    "venue": "arXiv:2503.10824",
+    "number": 45,
+    "checked": "author record and abstract"
+  },
+  "joint": {
+    "url": "https://arxiv.org/abs/2606.27510",
+    "title": "The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching",
+    "authors": "Sankaran Vaidyanathan, David Arbour, Aaron Mueller, Scott Niekum, David Jensen",
+    "year": "2026",
+    "venue": "arXiv:2606.27510",
+    "number": 46,
+    "checked": "author record, abstract and full-text passages on component interactions"
+  },
+  "cum": {
+    "url": "https://arxiv.org/abs/1804.06679",
+    "title": "Understanding Neural Networks and Individual Neuron Importance via Information-Ordered Cumulative Ablation",
+    "authors": "Rana Ali Amjad, Kairen Liu, Bernhard C. Geiger",
+    "year": "2018",
+    "venue": "arXiv:1804.06679",
+    "number": 47,
+    "checked": "author record and abstract"
+  },
+  "codec": {
+    "url": "https://arxiv.org/abs/2603.06557",
+    "title": "Causal Interpretation of Neural Network Computations with Contribution Decomposition",
+    "authors": "Joshua Brendan Melander, Zaki Alaoui, Shenghua Liu, Surya Ganguli, Stephen A. Baccus",
+    "year": "2026",
+    "venue": "arXiv:2603.06557",
+    "number": 48,
+    "checked": "author record and abstract"
+  }
+}

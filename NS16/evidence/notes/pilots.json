@@ -1,0 +1,306 @@
+{
+ "modules": {
+  "port_frozen": {
+   "verification_log": "bundle_frozen",
+   "completed": true,
+   "raw": {
+    "core": {
+     "files": 3,
+     "matched_bytes": 3,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "detail": {
+     "files": 27,
+     "matched_bytes": 15,
+     "matched_except_times_or_time_dependent_signatures": [
+      "S04/lock_N1GCP.json",
+      "S04/lock_N1LC.json",
+      "S04/lock_N1LE.json",
+      "S04/lock_N1L6.json",
+      "S03/lock_N1GCP.json",
+      "S03/lock_N1LC.json",
+      "S03/lock_N1LE.json",
+      "S03/lock_N1L6.json",
+      "S02/lock_N1GCP.json",
+      "S02/lock_N1LC.json",
+      "S02/lock_N1LE.json",
+      "S02/lock_N1L6.json"
+     ]
+    },
+    "dose": {
+     "files": 297,
+     "matched_bytes": 297,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "margins": {
+     "files": 6,
+     "matched_bytes": 6,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "other": {
+     "files": 3,
+     "matched_bytes": 3,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "radial": {
+     "files": 9,
+     "matched_bytes": 9,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "replication": {
+     "files": 195,
+     "matched_bytes": 195,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "stress": {
+     "files": 1548,
+     "matched_bytes": 1548,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "waves": {
+     "files": 3,
+     "matched_bytes": 3,
+     "matched_except_times_or_time_dependent_signatures": []
+    }
+   },
+   "exact_reports": [
+    "field_examples.json",
+    "pair_filter.csv",
+    "paired.csv",
+    "parents.csv",
+    "precision.json",
+    "replication.csv",
+    "severity.csv",
+    "thresholds.csv",
+    "waves.csv"
+   ],
+   "partial_reports": [
+    "audit.json (separate rotation audit, GPU differences for port_frozen only)",
+    "polynomial.csv (GPU preparation, see devices.json)",
+    "severity.json (no stream bit count)",
+    "values.json (GPU preparation, see devices.json)"
+   ]
+  },
+  "port_edits": {
+   "verification_log": "bundle_edits",
+   "completed": true,
+   "raw": {
+    "collateral": {
+     "files": 15,
+     "matched_bytes": 15,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "heads": {
+     "files": 4,
+     "matched_bytes": 4,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "regenerated": {
+     "files": 66,
+     "matched_bytes": 66,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "screen": {
+     "files": 3,
+     "matched_bytes": 3,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "surgery": {
+     "files": 66,
+     "matched_bytes": 66,
+     "matched_except_times_or_time_dependent_signatures": []
+    }
+   },
+   "exact_reports": [
+    "collateral.csv",
+    "edits.json",
+    "heads.csv",
+    "heads.json",
+    "regenerated.csv",
+    "swaps.csv"
+   ],
+   "partial_reports": []
+  },
+  "port_secondary": {
+   "verification_log": "bundle_secondary",
+   "completed": true,
+   "raw": {
+    "inverse": {
+     "files": 5,
+     "matched_bytes": 5,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "prior": {
+     "files": 46,
+     "matched_bytes": 46,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "scale": {
+     "files": 105,
+     "matched_bytes": 105,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "signs": {
+     "files": 2,
+     "matched_bytes": 2,
+     "matched_except_times_or_time_dependent_signatures": []
+    }
+   },
+   "exact_reports": [
+    "earlier.csv",
+    "earlier.json",
+    "inverse.csv",
+    "inverse.json",
+    "scale.csv",
+    "scale.json"
+   ],
+   "partial_reports": []
+  },
+  "port_access": {
+   "verification_log": "bundle_access2",
+   "completed": true,
+   "raw": {
+    "endpoint": {
+     "files": 24,
+     "matched_bytes": 24,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "history": {
+     "files": 3,
+     "matched_bytes": 3,
+     "matched_except_times_or_time_dependent_signatures": []
+    }
+   },
+   "exact_reports": [
+    "access.json",
+    "example_outputs.json"
+   ],
+   "partial_reports": []
+  },
+  "repeat5": {
+   "verification_log": "repeat5check",
+   "completed": true,
+   "raw": {
+    "decay": {
+     "files": 3,
+     "matched_bytes": 3,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "orders": {
+     "files": 3,
+     "matched_bytes": 3,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "polynomial": {
+     "files": 24,
+     "matched_bytes": 0,
+     "matched_except_times_or_time_dependent_signatures": [
+      "S04_N1GCP/score.json",
+      "S04_N1GCP/commit.json",
+      "S04_N1LC/score.json",
+      "S04_N1LC/commit.json",
+      "S04_N1LE/score.json",
+      "S04_N1LE/commit.json",
+      "S04_N1L6/score.json",
+      "S04_N1L6/commit.json",
+      "S03_N1GCP/score.json",
+      "S03_N1GCP/commit.json",
+      "S03_N1LC/score.json",
+      "S03_N1LC/commit.json",
+      "S03_N1LE/score.json",
+      "S03_N1LE/commit.json",
+      "S03_N1L6/score.json",
+      "S03_N1L6/commit.json",
+      "S02_N1GCP/score.json",
+      "S02_N1GCP/commit.json",
+      "S02_N1LC/score.json",
+      "S02_N1LC/commit.json",
+      "S02_N1LE/score.json",
+      "S02_N1LE/commit.json",
+      "S02_N1L6/score.json",
+      "S02_N1L6/commit.json"
+     ]
+    },
+    "subsets": {
+     "files": 3,
+     "matched_bytes": 3,
+     "matched_except_times_or_time_dependent_signatures": []
+    },
+    "subsets_verify": {
+     "files": 6,
+     "matched_bytes": 6,
+     "matched_except_times_or_time_dependent_signatures": []
+    }
+   },
+   "exact_reports": [
+    "decay.csv",
+    "decay.json",
+    "interaction.csv",
+    "orders.csv",
+    "orders.json",
+    "pair_filter.csv",
+    "paired.csv",
+    "parents.csv",
+    "polynomial.csv",
+    "precision.json",
+    "replication.csv",
+    "severity.csv",
+    "subset_flags.csv",
+    "subset_flags.json",
+    "subsets.csv",
+    "subsets.json",
+    "thresholds.csv",
+    "values.json",
+    "waves.csv"
+   ],
+   "partial_reports": [
+    "audit.json (separate rotation audit, GPU differences for port_frozen only)",
+    "severity.json (no stream bit count)"
+   ]
+  }
+ },
+ "cpu_checked": {
+  "proofTail/tail": {
+   "verified_summaries": {
+    "tail_test.csv": "04db74bf0fac56afb513847839d7bee0f8ee422dad1ed3fdb0e91fe10bdf0b89",
+    "tail_test.json": "795dba503b97e79da78bd841a084a3ec8f3ce2e4a7fd0469d86801358c87aec1"
+   },
+   "records": 12,
+   "except_timestamps_or_their_digests": 12
+  },
+  "proofTail/tail64": {
+   "verified_summaries": {
+    "tail_precision.json": "5e7fcfd9da05fb7ccc03c8b3672611c60d9161ce327461e304be9664c410b58e"
+   },
+   "records": 6,
+   "except_timestamps_or_their_digests": 0
+  },
+  "proofPhysical/draws": {
+   "verified_summaries": {
+    "draws.csv": "a69e9a7e1c14a518e7abbfd4b08a2a9e44d6c95e3b620d9c5a2fc42a8ebe7e75",
+    "samplecheck.json": "434fb101de71a32d2aa5a4155f82e87c29113425c5a9c98b61bf5a07a877aaa4"
+   }
+  },
+  "proofPhysical/extended": {
+   "verified_summaries": {
+    "extended.json": "edb8dfd120d0adf68fe62fce77fb300a616413c9d871f9a3d33d29d2c0f87518"
+   },
+   "records": 12,
+   "except_timestamps_or_their_digests": 0
+  },
+  "quick5": {
+   "verified_summaries": {
+    "field_examples.json": "89d21daadffed12a6be949d0663e8324a164394344311bbd74db043656117061"
+   },
+   "core_max_abs_P": 4.063416270128073e-14,
+   "cpu/core_max_abs_P": 1.7503359872605984e-14
+  }
+ },
+ "devices": {
+  "y2": 6.327827151153542e-12,
+  "y3": 8.534386738978661e-12,
+  "y5": 6.016736724493712e-12,
+  "y7": 1.4320317024762824e-10,
+  "gate_I": 5.1440683092345686e-11
+ }
+}

@@ -1,0 +1,53 @@
+Running read_decay /dev/shm/ns16_manuscript_1231_f471_return/repeat5/results /dev/shm/ns16_manuscript_1231_f471_return/recheck5
+Floor 49.99875002083308 ppm {'S02': [-81.60674030877058, -256.87152180586816], 'S03': [-89.10992306010445, -245.9919484595341], 'S04': [-88.60574550173527, -269.38495535955286]} drift 5.805356195764944e-13 gap 2.1690949036923257e-10
+A [147, 349] [151, 358] [168, 365] {'positive': [29, 648], 'decay': [466, 1072]}
+J [769, 1406] [759, 1572] [544, 1143] {'positive': [202, 2707], 'decay': [2072, 4121]}
+B [397, 921] [400, 1006] [432, 949] {'positive': [85, 1824], 'decay': [1229, 2876]}
+G [826, 1771] [728, 1676] [739, 1498] {'positive': [185, 3234], 'decay': [2293, 4945]}
+A0 [56523, 5209] [53851, 4906] [57645, 5485] {'positive': [88097, 10959], 'decay': [168019, 15600]}
+J0 [3158, 2016] [4161, 2409] [3168, 1817] {'positive': [1553, 4214], 'decay': [10487, 6242]}
+A2 [0, 9] [0, 15] [0, 19] {'positive': [0, 23], 'decay': [0, 43]}
+J2 [151, 988] [93, 987] [75, 714] {'positive': [28, 1684], 'decay': [319, 2689]}
+Running read_orders /dev/shm/ns16_manuscript_1231_f471_return/repeat5/results /dev/shm/ns16_manuscript_1231_f471_return/recheck5
+A {'P': {'P': 0.025277465464116144, 'C': 0.0262368400596302, 'T': 0.02527751818544517, 'CT': 0.026236593025927128}, 'counts': {'P': [29, 648], 'C': [88125, 10960], 'T': [29, 648], 'CT': [88097, 10959]}, 'discordant': {'C_CT': [28, 1], 'T_P': [0, 0], 'CT_P': [88068, 10311], 'C_P': [88096, 10312], 'T_CT': [88068, 10311]}, 'maximum': {'C': 1.0001318275341897, 'T': 0.00018798469598566435, 'mix': 9.714002932120595e-08, 'Tnear': 0.00018804938224247715, 'D': 1.0000473013406643, 'I_C': 0.02242311355868945, 'I_CT': 0.02242381694570503, 'I_T': 1.0}}
+J {'P': {'P': 0.02524839464368689, 'C': 0.025381837355409154, 'T': 0.025248391581533455, 'CT': 0.0253818199660891}, 'counts': {'P': [202, 2707], 'C': [1553, 4214], 'T': [202, 2707], 'CT': [1553, 4214]}, 'discordant': {'C_CT': [0, 0], 'T_P': [0, 0], 'CT_P': [1351, 1509], 'C_P': [1351, 1509], 'T_CT': [1351, 1509]}, 'maximum': {'C': 1.0000740510637833, 'T': 0.000105345075059391, 'mix': 2.8462410945663755e-08, 'Tnear': 0.00010534783452035605, 'D': 0.9999534963262261, 'I_C': 0.020452537901919737, 'I_CT': 0.020452669297806977, 'I_T': 1.0}}
+Novel single deletions double-checked 768 flag differences 0 peak diagnostic drift 5.611067166455541e-13
+Running read_subsets /dev/shm/ns16_manuscript_1231_f471_return/repeat5/results /dev/shm/ns16_manuscript_1231_f471_return/recheck5
+none [29, 648] [202, 2707] [0, 0] 0.0 0.0
+1 [1393, 2150] [693, 3661] [3, 0] 2.796 1.922
+2 [264, 1264] [304, 2960] [1, 0] 2.491 2.237
+3 [364, 1311] [257, 2836] [3, 0] 2.388 1.792
+4 [391, 1347] [243, 2718] [3, 0] 1.774 2.13
+12 [8716, 3756] [1026, 4005] [3, 1] 2.592 2.005
+13 [10624, 3879] [853, 3858] [3, 1] 2.572 1.921
+14 [10581, 4044] [842, 3682] [3, 2] 2.251 2.029
+23 [3053, 2450] [381, 3113] [3, 1] 2.427 2.095
+24 [3178, 2531] [365, 2971] [3, 1] 2.045 2.168
+34 [4066, 2641] [307, 2858] [3, 1] 1.9 2.071
+123 [36706, 6578] [1287, 4197] [3, 3] 2.502 1.979
+124 [36586, 6764] [1254, 4014] [3, 3] 2.262 2.078
+134 [41080, 6933] [1067, 3901] [3, 3] 2.21 2.018
+234 [18476, 4572] [452, 3129] [3, 3] 2.09 2.106
+1234 [88125, 10960] [1553, 4214] [3, 3] 2.242 2.045
+Comparison 2.124993126794447e-15 Max add 0.00019010887972166035 Counter({'pass': 180})
+Running read_subset_flags /dev/shm/ns16_manuscript_1231_f471_return/repeat5/results /dev/shm/ns16_manuscript_1231_f471_return/recheck5
+A [[1375, 1588], [11498, 2412], [31853, 3228], [43370, 3084]] new [88096, 10312] add misses [0, 0] [46, 3]
+J [[490, 929], [371, 377], [296, 144], [194, 58]] new [1351, 1508] add misses [0, 0] [0, 0]
+6144 pairs of masks 100663296 individual signs 0 non-identical pairs of masks
+Running interactions /dev/shm/ns16_manuscript_1231_f471_return/repeat5/results /dev/shm/ns16_manuscript_1231_f471_return/recheck5
+S02 K 132 97 168 55475 54852 56095 55607 54983 56229
+S03 K 124 92 158 51003 50407 51600 51126 50531 51725
+S04 K 74 46 105 58592 57953 59229 58666 58023 59303
+S02 Z 1362 1255 1471 4309 4108 4511 5671 5457 5888
+S03 Z 1579 1467 1694 3428 3231 3626 5007 4797 5219
+S04 Z 986 889 1085 5129 4919 5341 6115 5894 6338
+Running read_margins /dev/shm/ns16_manuscript_1231_f471_return/repeat5/results /dev/shm/ns16_manuscript_1231_f471_return/recheck5 --no-stream
+All blocks 1536 count differences 0 CPU bitmaps 0 different bitmaps 0
+Running reportdata /dev/shm/ns16_manuscript_1231_f471_return/repeat5/results /dev/shm/ns16_manuscript_1231_f471_return/recheck5
+paired rows 42 fits 12 columns ['replication', 'pair_filter', 'parents', 'polynomial', 'paired']
+Running pairdata /dev/shm/ns16_manuscript_1231_f471_return/repeat5/results /dev/shm/ns16_manuscript_1231_f471_return/recheck5
+pairs in common 310 silent 307
+Running finalcheck /dev/shm/ns16_manuscript_1231_f471_return/repeat5/results /dev/shm/ns16_manuscript_1231_f471_return/recheck5 --only precision
+precision 2.8682289854829734e-10 tail {'y3': {'worst': 0.01813070941011391, 'positives': [2, 43], 'mistakes': [0, 0]}, 'y7': {'worst': 8.291513003003965e-09, 'positives': [2, 43], 'mistakes': [0, 0]}}
+Verified all 21 pilot reports against complete reference. Stream bitmaps and rotations checked separately.
+Thu Dec 31 08:45:50 UTC 2026

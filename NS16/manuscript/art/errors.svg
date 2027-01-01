@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="351" viewBox="0 0 940 351">
+<text x="0.000" y="18.000" fill="#102D42" font-size="17" font-weight="700" font-family="DejaVu Sans" text-anchor="start">a    Fraction of model error left unexplained</text>
+<text x="510.000" y="18.000" fill="#102D42" font-size="17" font-weight="700" font-family="DejaVu Sans" text-anchor="start">b    Two contributions at degree three</text>
+<text x="61.000" y="74.650" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">10</text>
+<line x1="70.000" y1="68.650" x2="442.000" y2="68.650" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="61.000" y="112.050" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">0.1</text>
+<line x1="70.000" y1="106.050" x2="442.000" y2="106.050" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="61.000" y="149.450" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">0.001</text>
+<line x1="70.000" y1="143.450" x2="442.000" y2="143.450" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="61.000" y="186.850" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">10⁻⁵</text>
+<line x1="70.000" y1="180.850" x2="442.000" y2="180.850" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="61.000" y="224.250" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">10⁻⁷</text>
+<line x1="70.000" y1="218.250" x2="442.000" y2="218.250" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="61.000" y="261.650" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">10⁻⁹</text>
+<line x1="70.000" y1="255.650" x2="442.000" y2="255.650" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="78.000" y="289.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<text x="137.000" y="289.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="196.000" y="289.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">3</text>
+<text x="314.000" y="289.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">5</text>
+<text x="432.000" y="289.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">7</text>
+<text x="253.000" y="315.000" fill="#395369" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">Polynomial degree</text>
+<polyline points="78.000,57.462 137.000,90.809 196.000,122.485 314.000,183.901 432.000,242.887" fill="none" stroke="#00786A" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="78.000" cy="57.462" r="5.4" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="137.000" cy="90.809" r="5.4" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="196.000" cy="122.485" r="5.4" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="314.000" cy="183.901" r="5.4" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="432.000" cy="242.887" r="5.4" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<polyline points="78.000,57.480 137.000,92.103 196.000,127.026 314.000,193.127 432.000,253.589" fill="none" stroke="#B44821" stroke-width="2.5" stroke-dasharray="5,3"/>
+<path d="M72.600 52.080 h10.8 v10.8 h-10.8Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M131.600 86.703 h10.8 v10.8 h-10.8Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M190.600 121.626 h10.8 v10.8 h-10.8Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M308.600 187.727 h10.8 v10.8 h-10.8Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M426.600 248.189 h10.8 v10.8 h-10.8Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<circle cx="102.000" cy="342.000" r="6" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="120.000" y="348.000" fill="#00786A" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Alternating</text>
+<path d="M270.000 336.000 h12 v12 h-12Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<text x="294.000" y="348.000" fill="#B44821" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Joint</text>
+<text x="510.000" y="66.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Local cubic</text>
+<text x="511.000" y="97.000" fill="#00786A" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">A</text>
+<rect x="540.000" y="81.000" width="174.883" height="20.000" rx="1" fill="#00786A"/>
+<text x="728.883" y="97.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">0.307</text>
+<text x="511.000" y="135.000" fill="#B44821" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">J</text>
+<rect x="540.000" y="119.000" width="50.774" height="20.000" rx="1" fill="#B44821"/>
+<text x="604.774" y="135.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">0.089</text>
+<text x="510.000" y="200.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">From earlier quadratics</text>
+<text x="511.000" y="231.000" fill="#00786A" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">A</text>
+<rect x="540.000" y="215.000" width="306.550" height="20.000" rx="1" fill="#00786A"/>
+<text x="860.550" y="231.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">0.538</text>
+<text x="511.000" y="269.000" fill="#B44821" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">J</text>
+<rect x="540.000" y="253.000" width="301.249" height="20.000" rx="1" fill="#B44821"/>
+<text x="855.249" y="269.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">0.529</text>
+<text x="510.000" y="317.000" fill="#395369" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Norm divided by the network’s error</text>
+</svg>

@@ -1,0 +1,11 @@
+# Keep exact bytes on Windows and Unix, including archived evidence and CSVs.
+* -text
+*.npz binary
+*.npy binary
+*.png binary
+*.pdf binary
+*.ttf binary
+*.svg -diff
+NS16/evidence/** linguist-generated
+NS16/manuscript/numbers/** linguist-generated
+NS16/portability/** linguist-generated

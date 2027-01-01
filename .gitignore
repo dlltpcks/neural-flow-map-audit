@@ -1,0 +1,23 @@
+# Local environments, credentials and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+# Optional release attachments and local replicas
+/*.zip
+/NS16/*.zip
+/release-assets/
+/my-*/
+/rebuilt.pdf
+/NS16/my-*/
+/NS16/rebuilt.pdf

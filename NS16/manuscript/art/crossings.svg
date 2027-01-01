@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="289" viewBox="0 0 936 289">
+<text x="0.000" y="20.000" fill="#102D42" font-size="17" font-weight="700" font-family="DejaVu Sans" text-anchor="start">New increases</text>
+<text x="224.000" y="20.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="end">Total</text>
+<text x="335.000" y="20.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="middle">One layer</text>
+<text x="503.000" y="20.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="middle">Two layers</text>
+<text x="671.000" y="20.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="middle">Three layers</text>
+<text x="839.000" y="20.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="middle">Four layers</text>
+<line x1="0.000" y1="33.000" x2="936.000" y2="33.000" stroke-width="1.6" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="1.000" y="68.000" fill="#00786A" font-size="17" font-weight="700" font-family="DejaVu Sans" text-anchor="start">A</text>
+<text x="24.000" y="68.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Energy</text>
+<text x="224.000" y="68.000" fill="#102D42" font-size="16.2" font-weight="700" font-family="DejaVu Sans" text-anchor="end">88,096</text>
+<text x="263.000" y="60.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">1,375</text>
+<text x="407.000" y="60.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">1.6%</text>
+<rect x="263.000" y="72.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="263.000" y="72.000" width="2.248" height="9.000" rx="0" fill="#00786A"/>
+<text x="431.000" y="60.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">11,498</text>
+<text x="575.000" y="60.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">13.1%</text>
+<rect x="431.000" y="72.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="431.000" y="72.000" width="18.794" height="9.000" rx="0" fill="#00786A"/>
+<text x="599.000" y="60.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">31,853</text>
+<text x="743.000" y="60.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">36.2%</text>
+<rect x="599.000" y="72.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="599.000" y="72.000" width="52.066" height="9.000" rx="0" fill="#00786A"/>
+<text x="767.000" y="60.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">43,370</text>
+<text x="911.000" y="60.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">49.2%</text>
+<rect x="767.000" y="72.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="767.000" y="72.000" width="70.892" height="9.000" rx="0" fill="#00786A"/>
+<text x="1.000" y="126.000" fill="#B44821" font-size="17" font-weight="700" font-family="DejaVu Sans" text-anchor="start">J</text>
+<text x="24.000" y="126.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Energy</text>
+<text x="224.000" y="126.000" fill="#102D42" font-size="16.2" font-weight="700" font-family="DejaVu Sans" text-anchor="end">1,351</text>
+<text x="263.000" y="118.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">490</text>
+<text x="407.000" y="118.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">36.3%</text>
+<rect x="263.000" y="130.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="263.000" y="130.000" width="52.228" height="9.000" rx="0" fill="#B44821"/>
+<text x="431.000" y="118.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">371</text>
+<text x="575.000" y="118.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">27.5%</text>
+<rect x="431.000" y="130.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="431.000" y="130.000" width="39.544" height="9.000" rx="0" fill="#B44821"/>
+<text x="599.000" y="118.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">296</text>
+<text x="743.000" y="118.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">21.9%</text>
+<rect x="599.000" y="130.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="599.000" y="130.000" width="31.550" height="9.000" rx="0" fill="#B44821"/>
+<text x="767.000" y="118.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">194</text>
+<text x="911.000" y="118.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">14.4%</text>
+<rect x="767.000" y="130.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="767.000" y="130.000" width="20.678" height="9.000" rx="0" fill="#B44821"/>
+<line x1="0.000" y1="149.000" x2="936.000" y2="149.000" stroke-width="1.6" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="1.000" y="184.000" fill="#00786A" font-size="17" font-weight="700" font-family="DejaVu Sans" text-anchor="start">A</text>
+<text x="24.000" y="184.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Enstrophy</text>
+<text x="224.000" y="184.000" fill="#102D42" font-size="16.2" font-weight="700" font-family="DejaVu Sans" text-anchor="end">10,312</text>
+<text x="263.000" y="176.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">1,588</text>
+<text x="407.000" y="176.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">15.4%</text>
+<rect x="263.000" y="188.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="263.000" y="188.000" width="22.175" height="9.000" rx="0" fill="#00786A"/>
+<text x="431.000" y="176.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">2,412</text>
+<text x="575.000" y="176.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">23.4%</text>
+<rect x="431.000" y="188.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="431.000" y="188.000" width="33.682" height="9.000" rx="0" fill="#00786A"/>
+<text x="599.000" y="176.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">3,228</text>
+<text x="743.000" y="176.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">31.3%</text>
+<rect x="599.000" y="188.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="599.000" y="188.000" width="45.077" height="9.000" rx="0" fill="#00786A"/>
+<text x="767.000" y="176.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">3,084</text>
+<text x="911.000" y="176.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">29.9%</text>
+<rect x="767.000" y="188.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="767.000" y="188.000" width="43.066" height="9.000" rx="0" fill="#00786A"/>
+<text x="1.000" y="242.000" fill="#B44821" font-size="17" font-weight="700" font-family="DejaVu Sans" text-anchor="start">J</text>
+<text x="24.000" y="242.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Enstrophy</text>
+<text x="224.000" y="242.000" fill="#102D42" font-size="16.2" font-weight="700" font-family="DejaVu Sans" text-anchor="end">1,508</text>
+<text x="263.000" y="234.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">929</text>
+<text x="407.000" y="234.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">61.6%</text>
+<rect x="263.000" y="246.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="263.000" y="246.000" width="88.711" height="9.000" rx="0" fill="#B44821"/>
+<text x="431.000" y="234.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">377</text>
+<text x="575.000" y="234.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">25.0%</text>
+<rect x="431.000" y="246.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="431.000" y="246.000" width="36.000" height="9.000" rx="0" fill="#B44821"/>
+<text x="599.000" y="234.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">144</text>
+<text x="743.000" y="234.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">9.5%</text>
+<rect x="599.000" y="246.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="599.000" y="246.000" width="13.751" height="9.000" rx="0" fill="#B44821"/>
+<text x="767.000" y="234.000" fill="#102D42" font-size="15.7" font-weight="700" font-family="DejaVu Sans" text-anchor="start">58</text>
+<text x="911.000" y="234.000" fill="#395369" font-size="15.3" font-weight="400" font-family="DejaVu Sans" text-anchor="end">3.8%</text>
+<rect x="767.000" y="246.000" width="144.000" height="9.000" rx="0" fill="#EEF4F7"/>
+<rect x="767.000" y="246.000" width="5.538" height="9.000" rx="0" fill="#B44821"/>
+<line x1="0.000" y1="269.000" x2="936.000" y2="269.000" stroke-width="1.6" stroke="#D3DFE6" stroke-dasharray="none"/>
+</svg>

@@ -1,0 +1,26 @@
+S02 train 0.0 s
+S02 val 0.69 s
+S02 test 0.83 s
+S02 isolated 0.96 s
+S02 new 0.98 s
+S02 stress_draws 11.71 s
+S02 dose_draws 22.14 s
+S02 external_bank 25.06 s
+S03 train 47.72 s
+S03 val 48.35 s
+S03 test 48.48 s
+S03 isolated 48.63 s
+S03 new 48.66 s
+S03 stress_draws 59.13 s
+S03 dose_draws 69.34 s
+S03 external_bank 72.35 s
+S04 train 94.78 s
+S04 val 95.44 s
+S04 test 95.57 s
+S04 isolated 95.71 s
+S04 new 95.74 s
+S04 stress_draws 105.87 s
+S04 dose_draws 117.89 s
+S04 external_bank 120.56 s
+{'N': 11922624, 'panels': {'train': 84000, 'val': 18000, 'test': 18000, 'isolated': 6144, 'new': 1572864, 'stress_draws': 3145728, 'dose_draws': 786432, 'external_bank': 6291456}, 'blocks': 1068, 'distinct_seeds': 1068, 'confirmed_draw_digests': 201, 'even_key_collisions': 0, 'normalization': {'S02': {'spec': 0.711278871565973, 'parseval': 0.7112788715659729, 'absolute': 1.1102230246251565e-16}, 'S03': {'spec': 0.7109733181684842, 'parseval': 0.7109733181684842, 'absolute': 0.0}, 'S04': {'spec': 0.7099279213901469, 'parseval': 0.7099279213901469, 'absolute': 0.0}}} elapsed 148.31049795995932
+Thu Dec 31 06:45:10 UTC 2026

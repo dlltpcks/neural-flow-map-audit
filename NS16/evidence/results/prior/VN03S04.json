@@ -1,0 +1,50 @@
+{
+ "run": "VN03S04",
+ "tag": "S04",
+ "kind": "VN03",
+ "test_same": [
+  true,
+  true
+ ],
+ "train_same": null,
+ "score": {
+  "P": 0.7278123507800084,
+  "counts": [
+   2640,
+   2112
+  ],
+  "C2": 0.1484035118655809,
+  "E2": 0.19609490172625113,
+  "bad2": [
+   2597,
+   1940
+  ],
+  "C3": 0.006187086433466087,
+  "E3": 0.008175386760666972,
+  "bad3": [
+   12,
+   7
+  ],
+  "C7": 3.427893852607945e-07,
+  "E7": 4.5294919217546925e-07,
+  "bad7": [
+   0,
+   0
+  ]
+ },
+ "errors": {
+  "P": 0.0
+ },
+ "stamp": {
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "python": "3.12.12",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.4.0",
+  "kernel": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "driver": "2ef5741e78c6d8f1472f5fdea0bf5721ce7fc5c099c33cc75a6edaea55ec102b",
+  "design": "bd1f2a71460e92d471c10dcbd62ffcb14f5d87f9b94e05a95d361e5c7f75d9e6"
+ },
+ "source": "6f4cece096fe7726b291c1c9880d46615b8044e9e663c64c37a9b76b501fc4a6",
+ "arrays": "875d892170ed0de994ade1fad0f84b86bbd8cfa6859374a851785746623683e9"
+}

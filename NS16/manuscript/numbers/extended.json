@@ -1,0 +1,108 @@
+{
+ "rows": 9377,
+ "positive": 8914,
+ "miss": 0,
+ "unexpected": 0,
+ "controls": 768,
+ "max_abs_ppm": 3.794118583755335e-07,
+ "min_ppm": 0.004552439547092832,
+ "max_preactivation": 1.4524757731310558,
+ "details": {
+  "S02_A": {
+   "evaluations": 276,
+   "observed": 217,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 2.2390173626263277e-07,
+   "bits": 64
+  },
+  "S02_J": {
+   "evaluations": 1016,
+   "observed": 1000,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 2.5934335923238905e-07,
+   "bits": 64
+  },
+  "S02_B": {
+   "evaluations": 656,
+   "observed": 608,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 2.7218618825486374e-07,
+   "bits": 64
+  },
+  "S02_G": {
+   "evaluations": 1248,
+   "observed": 1240,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 2.7704289440322327e-07,
+   "bits": 64
+  },
+  "S03_A": {
+   "evaluations": 281,
+   "observed": 221,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 2.383445589781985e-07,
+   "bits": 64
+  },
+  "S03_J": {
+   "evaluations": 1137,
+   "observed": 1114,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 3.4244229141222604e-07,
+   "bits": 64
+  },
+  "S03_B": {
+   "evaluations": 723,
+   "observed": 669,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 2.9770026799269544e-07,
+   "bits": 64
+  },
+  "S03_G": {
+   "evaluations": 1175,
+   "observed": 1147,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 2.429023595595936e-07,
+   "bits": 64
+  },
+  "S04_A": {
+   "evaluations": 299,
+   "observed": 239,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 1.9211850599276659e-07,
+   "bits": 64
+  },
+  "S04_J": {
+   "evaluations": 831,
+   "observed": 795,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 2.8257290907163224e-07,
+   "bits": 64
+  },
+  "S04_B": {
+   "evaluations": 678,
+   "observed": 632,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 2.9694581371586537e-07,
+   "bits": 64
+  },
+  "S04_G": {
+   "evaluations": 1057,
+   "observed": 1032,
+   "missed": 0,
+   "unexpected": 0,
+   "delta": 3.794118583755335e-07,
+   "bits": 64
+  }
+ }
+}

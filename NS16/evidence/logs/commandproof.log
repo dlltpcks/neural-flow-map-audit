@@ -1,0 +1,242 @@
+audit1 4467 entries 301296441 bytes
+Computed seventh-degree velocity digests before verification {'A': 'f792c113eb0cd48ffb74176e15a325426748789a509c57bf76f45d93b75170a2', 'J': '117bfd0e8949917bb513b551dc03062640ac0a8f8077ab8c4516420dde4e7e1e'}
+
+S02 field 642 | solver K and Z changes (ppm):  -231.839  -798.638
+           degree 2     + local D     + cross H      degree 3      degree 7       original
+A K      +358.865      +111.720      +271.856       +24.707       +25.630       +25.630
+A Z     +1178.744      +856.517      +578.050      +255.839      +254.878      +254.878
+J K      +252.140      +205.592       -73.453      -119.990      -120.787      -120.787
+J Z     +1118.005     +1065.529      +433.260      +380.799      +379.389      +379.389
+
+S02 field 751 | solver K and Z changes (ppm):  -311.975  -1338.105
+           degree 2     + local D     + cross H      degree 3      degree 7       original
+A K      +126.186      -149.010        +6.405      -268.779      -268.611      -268.611
+A Z      +933.568      +630.017      +241.873       -61.587       -64.663       -64.663
+J K      +203.032      +172.288       -63.708       -94.449       -93.867       -93.867
+J Z      +781.379      +744.748      +178.671      +142.047      +141.139      +141.139
+
+S02 field 6367 | solver K and Z changes (ppm):  -225.485  -988.975
+           degree 2     + local D     + cross H      degree 3      degree 7       original
+A K      +225.959       +28.124      +162.924       -34.917       -35.517       -35.517
+A Z      +664.923      +388.371      +320.801       +44.211       +42.966       +42.966
+J K      +244.891      +214.222       +39.078        +8.409        +8.300        +8.300
+J Z      +531.330      +513.301      -129.832      -147.870      -147.469      -147.469
+
+Maximum discrepancy from tabulated polynomial results (ppm): 1.11e-09
+Verified 30 pairs of margins. Both single-component columns start from degree 2.
+Package SHA256 checks passed for 4467 files.
+Verified additional archive NS16_rotations.zip
+Verified additional archive NS16_earlier.zip
+Verified additional archive NS16_scale.zip
+Verified additional archive NS16_inverse.zip
+Running validate /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results --rotations
+Running reportdata /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers --rotations
+paired rows 42 fits 12 columns ['replication', 'pair_filter', 'parents', 'polynomial', 'paired', 'rotations']
+Running pairdata /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+pairs in common 310 silent 307
+Running read_effects /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+None 264 I 1 0.017096 2.2948e-07 miss 6 0 1 0 protected 4 P% 0.01553 loss% 0.07281
+chain 60 I 1 0.017006 2.2948e-07 miss 0 0 0 0 protected 3 P% 0.003093 loss% 0.07031
+abs 60 I 1 0.017096 6.1709e-08 miss 1 0 0 0 protected 1 P% 0.01553 loss% 0.25943
+near 48 I 1 0.016828 2.1706e-07 miss 2 0 1 0 protected 3 P% 0.002508 loss% 0.07209
+far 48 I 1 0.016698 2.1761e-07 miss 0 0 0 0 protected 4 P% 0.002656 loss% 0.0729
+common 48 I 1 0.016831 2.251e-07 miss 3 0 0 0 protected 4 P% 0.003586 loss% 0.07304
+Running read_heads /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+{"cross": {"J": 0.025161143118269055, "J64head": 0.024857874088781796, "J64hidden": 0.025122097525453753, "J64": 0.02484776499545487, "hidden": 1.971089541677003e-10, "head": 0.006091785538781865, "before": 0.00021266074338830435, "after": 1.3659240440805502e-09, "residual_readout": 0.1984360125287965}, "head": {"A": {"n": 60, "within": 60, "sufficient": 60, "max_q": 4.8320022530902134e-11, "max_on": 2.6530265841238665e-15, "max_off": 4.8320022642886615e-11, "min_off": 1.1687883409035653e-11, "mean_head": 7.093656986250255e-10}, "B": {"n": 24, "within": 0, "sufficient": 0, "max_q": 5.520912361010019e-06, "max_on": 2.6387972483218884e-15, "max_off": 5.520912361010024e-06, "min_off": 1.1850580627069303e-06, "mean_head": 0.00010103885198209543}, "G": {"n": 60, "within": 0, "sufficient": 0, "max_q": 1.1889842829229035e-05, "max_on": 2.738253098938383e-15, "max_off": 1.1889842829228958e-05, "min_off": 2.6249934978242243e-06, "mean_head": 0.00014845316290746567}, "J": {"n": 60, "within": 0, "sufficient": 0, "max_q": 2.189791339367685e-05, "max_on": 2.6298505358475717e-15, "max_off": 2.189791339367713e-05, "min_off": 3.3991554960817322e-06, "mean_head": 0.00021266074338830565}, "J64": {"n": 60, "within": 60, "sufficient": 60, "max_q": 6.672763639095736e-11, "max_on": 2.6203735020388838e-15, "max_off": 6.672763644738667e-11, "min_off": 1.0210397679004623e-11, "mean_head": 1.3659240427643292e-09}}}
+Running read_margins /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+All blocks 1536 count differences 0 CPU bitmaps 768 different bitmaps 0
+Running interactions /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+S02 K 132 97 168 55475 54852 56095 55607 54983 56229
+S03 K 124 92 158 51003 50407 51600 51126 50531 51725
+S04 K 74 46 105 58592 57953 59229 58666 58023 59303
+S02 Z 1362 1255 1471 4309 4108 4511 5671 5457 5888
+S03 Z 1579 1467 1694 3428 3231 3626 5007 4797 5219
+S04 Z 986 889 1085 5129 4919 5341 6115 5894 6338
+Running read_access /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+S02 signed union 52359 four endpoint comparisons verified
+S03 signed union 55173 four endpoint comparisons verified
+S04 signed union 58237 four endpoint comparisons verified
+Running read_decay /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+Floor 49.99875002083308 ppm {'S02': [-81.60674030877058, -256.87152180586816], 'S03': [-89.10992306010445, -245.9919484595341], 'S04': [-88.60574550173527, -269.38495535955286]} drift 5.805356195764944e-13 gap 2.1690949036923257e-10
+A [147, 349] [151, 358] [168, 365] {'positive': [29, 648], 'decay': [466, 1072]}
+J [769, 1406] [759, 1572] [544, 1143] {'positive': [202, 2707], 'decay': [2072, 4121]}
+B [397, 921] [400, 1006] [432, 949] {'positive': [85, 1824], 'decay': [1229, 2876]}
+G [826, 1771] [728, 1676] [739, 1498] {'positive': [185, 3234], 'decay': [2293, 4945]}
+A0 [56523, 5209] [53851, 4906] [57645, 5485] {'positive': [88097, 10959], 'decay': [168019, 15600]}
+J0 [3158, 2016] [4161, 2409] [3168, 1817] {'positive': [1553, 4214], 'decay': [10487, 6242]}
+A2 [0, 9] [0, 15] [0, 19] {'positive': [0, 23], 'decay': [0, 43]}
+J2 [151, 988] [93, 987] [75, 714] {'positive': [28, 1684], 'decay': [319, 2689]}
+Running read_extended /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+{'rows': 9377, 'positive': 8914, 'miss': 0, 'unexpected': 0, 'controls': 768, 'max_abs_ppm': 3.794118583755335e-07, 'min_ppm': 0.004552439547092832, 'max_preactivation': 1.4524757731310558}
+Running read_orders /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+A {'P': {'P': 0.025277465464116144, 'C': 0.0262368400596302, 'T': 0.02527751818544517, 'CT': 0.026236593025927128}, 'counts': {'P': [29, 648], 'C': [88125, 10960], 'T': [29, 648], 'CT': [88097, 10959]}, 'discordant': {'C_CT': [28, 1], 'T_P': [0, 0], 'CT_P': [88068, 10311], 'C_P': [88096, 10312], 'T_CT': [88068, 10311]}, 'maximum': {'C': 1.0001318275341897, 'T': 0.00018798469598566435, 'mix': 9.714002932120595e-08, 'Tnear': 0.00018804938224247715, 'D': 1.0000473013406643, 'I_C': 0.02242311355868945, 'I_CT': 0.02242381694570503, 'I_T': 1.0}}
+J {'P': {'P': 0.02524839464368689, 'C': 0.025381837355409154, 'T': 0.025248391581533455, 'CT': 0.0253818199660891}, 'counts': {'P': [202, 2707], 'C': [1553, 4214], 'T': [202, 2707], 'CT': [1553, 4214]}, 'discordant': {'C_CT': [0, 0], 'T_P': [0, 0], 'CT_P': [1351, 1509], 'C_P': [1351, 1509], 'T_CT': [1351, 1509]}, 'maximum': {'C': 1.0000740510637833, 'T': 0.000105345075059391, 'mix': 2.8462410945663755e-08, 'Tnear': 0.00010534783452035605, 'D': 0.9999534963262261, 'I_C': 0.020452537901919737, 'I_CT': 0.020452669297806977, 'I_T': 1.0}}
+Novel single deletions double-checked 768 flag differences 0 peak diagnostic drift 5.611067166455541e-13
+Running read_subsets /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+none [29, 648] [202, 2707] [0, 0] 0.0 0.0
+1 [1393, 2150] [693, 3661] [3, 0] 2.796 1.922
+2 [264, 1264] [304, 2960] [1, 0] 2.491 2.237
+3 [364, 1311] [257, 2836] [3, 0] 2.388 1.792
+4 [391, 1347] [243, 2718] [3, 0] 1.774 2.13
+12 [8716, 3756] [1026, 4005] [3, 1] 2.592 2.005
+13 [10624, 3879] [853, 3858] [3, 1] 2.572 1.921
+14 [10581, 4044] [842, 3682] [3, 2] 2.251 2.029
+23 [3053, 2450] [381, 3113] [3, 1] 2.427 2.095
+24 [3178, 2531] [365, 2971] [3, 1] 2.045 2.168
+34 [4066, 2641] [307, 2858] [3, 1] 1.9 2.071
+123 [36706, 6578] [1287, 4197] [3, 3] 2.502 1.979
+124 [36586, 6764] [1254, 4014] [3, 3] 2.262 2.078
+134 [41080, 6933] [1067, 3901] [3, 3] 2.21 2.018
+234 [18476, 4572] [452, 3129] [3, 3] 2.09 2.106
+1234 [88125, 10960] [1553, 4214] [3, 3] 2.242 2.045
+Comparison 2.124993126794447e-15 Max add 0.00019010887972166035 Counter({'pass': 180})
+Running read_subset_flags /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+A [[1375, 1588], [11498, 2412], [31853, 3228], [43370, 3084]] new [88096, 10312] add misses [0, 0] [46, 3]
+J [[490, 929], [371, 377], [296, 144], [194, 58]] new [1351, 1508] add misses [0, 0] [0, 0]
+6144 pairs of masks 100663296 individual signs 0 non-identical pairs of masks
+Running read_tail /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+C {'relative_drift': 9.946048795553242e-09, 'I3': 0.02276321261422561, 'I5': 1.0427687393495225e-05, 'I7': 1.249182183477178e-08, 'I_alt3': 0.02276321261534346, 'I_alt5': 1.0427695578245915e-05, 'I_alt7': 1.2499204147030683e-08}
+T {'relative_drift': 0.00010024996549601782, 'I3': 1.0, 'I5': 0.02885786111008238, 'I7': 0.0001199027091306127, 'I_alt3': 1.0, 'I_alt5': 0.028857878866871516, 'I_alt7': 0.00011911312677885244}
+CT {'relative_drift': 1.0194994259191362e-08, 'I3': 0.022767288525793794, 'I5': 1.4522740441062146e-05, 'I7': 1.2588405764432091e-08, 'I_alt3': 0.022767288532737344, 'I_alt5': 1.4522746388822382e-05, 'I_alt7': 1.2635153366945258e-08}
+Running read_tail_precision /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+Maximum ratios using the extended forward path {'I3': 1.0, 'I5': 0.028857901796351927, 'I7': 2.8268595059370395e-05, 'drift': 0.00011940790093838401, 'drift_alternate': 0.00011861739326435579, 'peak': 1.4527897135544927}
+Running read_devices /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results/polynomial /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/notes/cpu_repeat /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/notes/gpu_check /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers
+{'models': 12, 'same': 12, 'matched': 96, 'max_abs': {'y2': 6.327827151153542e-12, 'y3': 8.534386738978661e-12, 'y5': 6.016736724493712e-12, 'y7': 1.4320317024762824e-10, 'gate_I': 5.1440683092345686e-11}}
+Running finalcheck /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmp8r895i44/numbers --rotations /dev/shm/ns16_manuscript_1231_f471_return/review_verified/NS16_rotations.zip
+training {'datasets': 9, 'validation_points': 1293, 'arrays': 90, 'test_max_abs': 3.8163916471489756e-17}
+gradient {'datasets': 6, 'validation_points': 1221, 'arrays': 30}
+continuation {'datasets': 6, 'validation_points': 24, 'arrays': 30}
+precision 2.8682289854829734e-10 tail {'y3': {'worst': 0.01813070941011391, 'positives': [2, 43], 'mistakes': [0, 0]}, 'y7': {'worst': 8.291513003003965e-09, 'positives': [2, 43], 'mistakes': [0, 0]}}
+edit comparison {'n': 264, 'sums': {'word_hit': 123, 'full_hit': 47, 'basic': 264, 'individual_sign_changes': 0, 'miss3': 6, 'miss7': 0, 'anchored3': 1, 'anchored7': 0}, 'max': {'max_loss': 6.022528475924105e-09, 'max_Q': 2.7988851973311996e-15, 'max_full': 2.189791341147863e-05, 'I3': 0.017721232163472368, 'weight_diff': 1.6081618089990325e-07, 'margin_diff': 8.815170815523743e-12, 'Pshift': 0.00015529680855475014, 'worst': 0.08178393327289857, 'kept': 4, 'held_I2': 1.0000000008414227, 'held_I3': 0.017096043514716327, 'held_I7': 2.294785354978294e-07}, 'avg_loss_median': 0.0007281001269491595, 'minI2': 0.9993908847249988}
+stream blocks 768 verdicts {'fresh_cubic': {'scarce': 3, 'pass': 21}, 'fresh_seventh': {'scarce': 3, 'pass': 21}, 'fresh_r0': {'pass': 18}, 'fresh_r2': {'scarce': 12, 'pass': 6}, 'stress_cubic': {'pass': 24}, 'stress_seventh': {'pass': 24}}
+Running audit_extras /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /dev/shm/ns16_manuscript_1231_f471_return/audit1/manuscript/numbers
+Earlier checkpoints 130 complete target replay 256 inverse cases x settings 100
+Readout checks and 96/96 recorded layer comparisons verified.
+Running check_tables /dev/shm/ns16_manuscript_1231_f471_return/audit1/code
+{"comparisons": 855, "unique_cells": 807, "by_table": {"1": 20, "2": 18, "3": 40, "4": 20, "5": 18, "6": 72, "7": 24, "8": 5, "9": 28, "10": 30, "11": 40, "12": 30, "13": 8, "14": 24, "15": 24, "16": 30, "17": 35, "18": 30, "19": 4, "20": 20, "21": 70, "22": 40, "23": 12, "24": 16, "25": 20, "26": 12, "27": 15, "28": 24, "29": 126}, "issues": []}
+Running check_findings
+Checked paired signs and contrasts, severity subsets, readout, event panels, errors, protected edits and selected controls.
+Archived metrics and internal checks reproduced. No training or numerical simulation here.
+Package SHA256 checks passed for 4467 files.
+Running validate /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results --rotations
+Running reportdata /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers --rotations
+paired rows 42 fits 12 columns ['replication', 'pair_filter', 'parents', 'polynomial', 'paired', 'rotations']
+Running pairdata /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+pairs in common 310 silent 307
+Running read_effects /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+None 264 I 1 0.017096 2.2948e-07 miss 6 0 1 0 protected 4 P% 0.01553 loss% 0.07281
+chain 60 I 1 0.017006 2.2948e-07 miss 0 0 0 0 protected 3 P% 0.003093 loss% 0.07031
+abs 60 I 1 0.017096 6.1709e-08 miss 1 0 0 0 protected 1 P% 0.01553 loss% 0.25943
+near 48 I 1 0.016828 2.1706e-07 miss 2 0 1 0 protected 3 P% 0.002508 loss% 0.07209
+far 48 I 1 0.016698 2.1761e-07 miss 0 0 0 0 protected 4 P% 0.002656 loss% 0.0729
+common 48 I 1 0.016831 2.251e-07 miss 3 0 0 0 protected 4 P% 0.003586 loss% 0.07304
+Running read_heads /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+{"cross": {"J": 0.025161143118269055, "J64head": 0.024857874088781796, "J64hidden": 0.025122097525453753, "J64": 0.02484776499545487, "hidden": 1.971089541677003e-10, "head": 0.006091785538781865, "before": 0.00021266074338830435, "after": 1.3659240440805502e-09, "residual_readout": 0.1984360125287965}, "head": {"A": {"n": 60, "within": 60, "sufficient": 60, "max_q": 4.8320022530902134e-11, "max_on": 2.6530265841238665e-15, "max_off": 4.8320022642886615e-11, "min_off": 1.1687883409035653e-11, "mean_head": 7.093656986250255e-10}, "B": {"n": 24, "within": 0, "sufficient": 0, "max_q": 5.520912361010019e-06, "max_on": 2.6387972483218884e-15, "max_off": 5.520912361010024e-06, "min_off": 1.1850580627069303e-06, "mean_head": 0.00010103885198209543}, "G": {"n": 60, "within": 0, "sufficient": 0, "max_q": 1.1889842829229035e-05, "max_on": 2.738253098938383e-15, "max_off": 1.1889842829228958e-05, "min_off": 2.6249934978242243e-06, "mean_head": 0.00014845316290746567}, "J": {"n": 60, "within": 0, "sufficient": 0, "max_q": 2.189791339367685e-05, "max_on": 2.6298505358475717e-15, "max_off": 2.189791339367713e-05, "min_off": 3.3991554960817322e-06, "mean_head": 0.00021266074338830565}, "J64": {"n": 60, "within": 60, "sufficient": 60, "max_q": 6.672763639095736e-11, "max_on": 2.6203735020388838e-15, "max_off": 6.672763644738667e-11, "min_off": 1.0210397679004623e-11, "mean_head": 1.3659240427643292e-09}}}
+Running read_margins /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+All blocks 1536 count differences 0 CPU bitmaps 768 different bitmaps 0
+Running interactions /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+S02 K 132 97 168 55475 54852 56095 55607 54983 56229
+S03 K 124 92 158 51003 50407 51600 51126 50531 51725
+S04 K 74 46 105 58592 57953 59229 58666 58023 59303
+S02 Z 1362 1255 1471 4309 4108 4511 5671 5457 5888
+S03 Z 1579 1467 1694 3428 3231 3626 5007 4797 5219
+S04 Z 986 889 1085 5129 4919 5341 6115 5894 6338
+Running read_access /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+S02 signed union 52359 four endpoint comparisons verified
+S03 signed union 55173 four endpoint comparisons verified
+S04 signed union 58237 four endpoint comparisons verified
+Running read_decay /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+Floor 49.99875002083308 ppm {'S02': [-81.60674030877058, -256.87152180586816], 'S03': [-89.10992306010445, -245.9919484595341], 'S04': [-88.60574550173527, -269.38495535955286]} drift 5.805356195764944e-13 gap 2.1690949036923257e-10
+A [147, 349] [151, 358] [168, 365] {'positive': [29, 648], 'decay': [466, 1072]}
+J [769, 1406] [759, 1572] [544, 1143] {'positive': [202, 2707], 'decay': [2072, 4121]}
+B [397, 921] [400, 1006] [432, 949] {'positive': [85, 1824], 'decay': [1229, 2876]}
+G [826, 1771] [728, 1676] [739, 1498] {'positive': [185, 3234], 'decay': [2293, 4945]}
+A0 [56523, 5209] [53851, 4906] [57645, 5485] {'positive': [88097, 10959], 'decay': [168019, 15600]}
+J0 [3158, 2016] [4161, 2409] [3168, 1817] {'positive': [1553, 4214], 'decay': [10487, 6242]}
+A2 [0, 9] [0, 15] [0, 19] {'positive': [0, 23], 'decay': [0, 43]}
+J2 [151, 988] [93, 987] [75, 714] {'positive': [28, 1684], 'decay': [319, 2689]}
+Running read_extended /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+{'rows': 9377, 'positive': 8914, 'miss': 0, 'unexpected': 0, 'controls': 768, 'max_abs_ppm': 3.794118583755335e-07, 'min_ppm': 0.004552439547092832, 'max_preactivation': 1.4524757731310558}
+Running read_orders /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+A {'P': {'P': 0.025277465464116144, 'C': 0.0262368400596302, 'T': 0.02527751818544517, 'CT': 0.026236593025927128}, 'counts': {'P': [29, 648], 'C': [88125, 10960], 'T': [29, 648], 'CT': [88097, 10959]}, 'discordant': {'C_CT': [28, 1], 'T_P': [0, 0], 'CT_P': [88068, 10311], 'C_P': [88096, 10312], 'T_CT': [88068, 10311]}, 'maximum': {'C': 1.0001318275341897, 'T': 0.00018798469598566435, 'mix': 9.714002932120595e-08, 'Tnear': 0.00018804938224247715, 'D': 1.0000473013406643, 'I_C': 0.02242311355868945, 'I_CT': 0.02242381694570503, 'I_T': 1.0}}
+J {'P': {'P': 0.02524839464368689, 'C': 0.025381837355409154, 'T': 0.025248391581533455, 'CT': 0.0253818199660891}, 'counts': {'P': [202, 2707], 'C': [1553, 4214], 'T': [202, 2707], 'CT': [1553, 4214]}, 'discordant': {'C_CT': [0, 0], 'T_P': [0, 0], 'CT_P': [1351, 1509], 'C_P': [1351, 1509], 'T_CT': [1351, 1509]}, 'maximum': {'C': 1.0000740510637833, 'T': 0.000105345075059391, 'mix': 2.8462410945663755e-08, 'Tnear': 0.00010534783452035605, 'D': 0.9999534963262261, 'I_C': 0.020452537901919737, 'I_CT': 0.020452669297806977, 'I_T': 1.0}}
+Novel single deletions double-checked 768 flag differences 0 peak diagnostic drift 5.611067166455541e-13
+Running read_subsets /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+none [29, 648] [202, 2707] [0, 0] 0.0 0.0
+1 [1393, 2150] [693, 3661] [3, 0] 2.796 1.922
+2 [264, 1264] [304, 2960] [1, 0] 2.491 2.237
+3 [364, 1311] [257, 2836] [3, 0] 2.388 1.792
+4 [391, 1347] [243, 2718] [3, 0] 1.774 2.13
+12 [8716, 3756] [1026, 4005] [3, 1] 2.592 2.005
+13 [10624, 3879] [853, 3858] [3, 1] 2.572 1.921
+14 [10581, 4044] [842, 3682] [3, 2] 2.251 2.029
+23 [3053, 2450] [381, 3113] [3, 1] 2.427 2.095
+24 [3178, 2531] [365, 2971] [3, 1] 2.045 2.168
+34 [4066, 2641] [307, 2858] [3, 1] 1.9 2.071
+123 [36706, 6578] [1287, 4197] [3, 3] 2.502 1.979
+124 [36586, 6764] [1254, 4014] [3, 3] 2.262 2.078
+134 [41080, 6933] [1067, 3901] [3, 3] 2.21 2.018
+234 [18476, 4572] [452, 3129] [3, 3] 2.09 2.106
+1234 [88125, 10960] [1553, 4214] [3, 3] 2.242 2.045
+Comparison 2.124993126794447e-15 Max add 0.00019010887972166035 Counter({'pass': 180})
+Running read_subset_flags /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+A [[1375, 1588], [11498, 2412], [31853, 3228], [43370, 3084]] new [88096, 10312] add misses [0, 0] [46, 3]
+J [[490, 929], [371, 377], [296, 144], [194, 58]] new [1351, 1508] add misses [0, 0] [0, 0]
+6144 pairs of masks 100663296 individual signs 0 non-identical pairs of masks
+Running read_tail /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+C {'relative_drift': 9.946048795553242e-09, 'I3': 0.02276321261422561, 'I5': 1.0427687393495225e-05, 'I7': 1.249182183477178e-08, 'I_alt3': 0.02276321261534346, 'I_alt5': 1.0427695578245915e-05, 'I_alt7': 1.2499204147030683e-08}
+T {'relative_drift': 0.00010024996549601782, 'I3': 1.0, 'I5': 0.02885786111008238, 'I7': 0.0001199027091306127, 'I_alt3': 1.0, 'I_alt5': 0.028857878866871516, 'I_alt7': 0.00011911312677885244}
+CT {'relative_drift': 1.0194994259191362e-08, 'I3': 0.022767288525793794, 'I5': 1.4522740441062146e-05, 'I7': 1.2588405764432091e-08, 'I_alt3': 0.022767288532737344, 'I_alt5': 1.4522746388822382e-05, 'I_alt7': 1.2635153366945258e-08}
+Running read_tail_precision /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+Maximum ratios using the extended forward path {'I3': 1.0, 'I5': 0.028857901796351927, 'I7': 2.8268595059370395e-05, 'drift': 0.00011940790093838401, 'drift_alternate': 0.00011861739326435579, 'peak': 1.4527897135544927}
+Running read_devices /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results/polynomial /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/notes/cpu_repeat /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/notes/gpu_check /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers
+{'models': 12, 'same': 12, 'matched': 96, 'max_abs': {'y2': 6.327827151153542e-12, 'y3': 8.534386738978661e-12, 'y5': 6.016736724493712e-12, 'y7': 1.4320317024762824e-10, 'gate_I': 5.1440683092345686e-11}}
+Running finalcheck /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /workspace/ns16_manuscript_1231_f471/tmp/tmpd2__8n5i/numbers --only training gradient precision edits stream
+training {'datasets': 9, 'validation_points': 1293, 'arrays': 90, 'test_max_abs': 3.8163916471489756e-17}
+gradient {'datasets': 6, 'validation_points': 1221, 'arrays': 30}
+precision 2.8682289854829734e-10 tail {'y3': {'worst': 0.01813070941011391, 'positives': [2, 43], 'mistakes': [0, 0]}, 'y7': {'worst': 8.291513003003965e-09, 'positives': [2, 43], 'mistakes': [0, 0]}}
+edit comparison {'n': 264, 'sums': {'word_hit': 123, 'full_hit': 47, 'basic': 264, 'individual_sign_changes': 0, 'miss3': 6, 'miss7': 0, 'anchored3': 1, 'anchored7': 0}, 'max': {'max_loss': 6.022528475924105e-09, 'max_Q': 2.7988851973311996e-15, 'max_full': 2.189791341147863e-05, 'I3': 0.017721232163472368, 'weight_diff': 1.6081618089990325e-07, 'margin_diff': 8.815170815523743e-12, 'Pshift': 0.00015529680855475014, 'worst': 0.08178393327289857, 'kept': 4, 'held_I2': 1.0000000008414227, 'held_I3': 0.017096043514716327, 'held_I7': 2.294785354978294e-07}, 'avg_loss_median': 0.0007281001269491595, 'minI2': 0.9993908847249988}
+stream blocks 768 verdicts {'fresh_cubic': {'scarce': 3, 'pass': 21}, 'fresh_seventh': {'scarce': 3, 'pass': 21}, 'fresh_r0': {'pass': 18}, 'fresh_r2': {'scarce': 12, 'pass': 6}, 'stress_cubic': {'pass': 24}, 'stress_seventh': {'pass': 24}}
+External J64 checkpoint file omitted. Skipped its byte comparison.
+Running audit_extras /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /dev/shm/ns16_manuscript_1231_f471_return/audit1/manuscript/numbers
+Earlier checkpoints 130 complete target replay 256 inverse cases x settings 100
+Readout checks and 96/96 recorded layer comparisons verified.
+Running check_tables /dev/shm/ns16_manuscript_1231_f471_return/audit1/code
+{"comparisons": 855, "unique_cells": 807, "by_table": {"1": 20, "2": 18, "3": 40, "4": 20, "5": 18, "6": 72, "7": 24, "8": 5, "9": 28, "10": 30, "11": 40, "12": 30, "13": 8, "14": 24, "15": 24, "16": 30, "17": 35, "18": 30, "19": 4, "20": 20, "21": 70, "22": 40, "23": 12, "24": 16, "25": 20, "26": 12, "27": 15, "28": 24, "29": 126}, "issues": []}
+Running check_findings
+Checked paired signs and contrasts, severity subsets, readout, event panels, errors, protected edits and selected controls.
+Archived metrics and internal checks reproduced. No training or numerical simulation here.
+Package SHA256 checks passed for 4467 files.
+Running core /dev/shm/ns16_manuscript_1231_f471_return/quick5/results S02
+S02 direct vs FFT / step 3.410272225331744e-11
+S02 N1L6 P 0.02521698456530402 E3 0.013107069111491452 I3 0.00021108849856642424
+S02 N1LE P 0.02505392742010035 E3 0.007191600480762691 I3 0.00018281383894384946
+S02 N1LC P 0.023607667831861207 E3 0.008174943476479546 I3 0.0001986547018994027
+S02 N1GCP P 0.023329375478876372 E3 0.007929045157993104 I3 0.00018869407542885155
+S02 absolute discrepancies {'P': 2.8792940254263044e-14, 'V': 2.0893009544664665e-14, 'K': 0.0, 'Z': 0.0, 'C3': 2.251676492828758e-13, 'C7': 3.1947024739225766e-12, 'E3': 9.633332326286492e-12, 'E7': 1.2647975410686043e-10, 'I3': 4.50603712225203e-11, 'I7': 4.506041263663158e-11}
+Running validate /dev/shm/ns16_manuscript_1231_f471_return/quick5/results --quick
+[
+ {
+  "tag": "S02",
+  "errors": {
+   "P": 2.8792940254263044e-14,
+   "V": 2.0893009544664665e-14,
+   "K": 0.0,
+   "Z": 0.0,
+   "C3": 2.251676492828758e-13,
+   "C7": 3.1947024739225766e-12,
+   "E3": 9.633332326286492e-12,
+   "E7": 1.2647975410686043e-10,
+   "I3": 4.50603712225203e-11,
+   "I7": 4.506041263663158e-11
+  },
+  "solver": 3.410272225331744e-11
+ }
+]
+Running inspect_fields /dev/shm/ns16_manuscript_1231_f471_return/quick5/numbers
+K_A 0 642 -231.839 [[25.63, 358.865, 24.707, 25.63, 271.776, -220.371, -12.348], [-120.787, 252.14, -119.99, -120.787, -74.178, -167.391, -82.8]]
+K_J 0 6367 -225.485 [[-35.517, 225.959, -34.917, -35.517, 162.694, -233.621, -11.121], [8.3, 244.891, 8.409, 8.3, 39.042, -22.439, -16.082]]
+Z_A 0 6367 -988.975 [[42.966, 664.923, 44.211, 42.966, 319.157, -232.939, -15.532], [-147.469, 531.33, -147.87, -147.469, -129.493, -165.438, -88.937]]
+Z_J 0 751 -1338.105 [[-64.663, 933.568, -61.587, -64.663, 239.572, -368.664, 291.084], [141.139, 781.379, 142.047, 141.139, 177.846, 104.442, -214.536]]
+One complete S02 test split, all four maps, plus individual worked examples.
+Thu Dec 31 08:33:10 UTC 2026

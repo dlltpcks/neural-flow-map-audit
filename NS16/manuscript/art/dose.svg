@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="402" viewBox="0 0 940 402">
+<text x="0.000" y="18.000" fill="#102D42" font-size="18" font-weight="700" font-family="DejaVu Sans" text-anchor="start">a    Energy gains</text>
+<text x="493.000" y="18.000" fill="#102D42" font-size="18" font-weight="700" font-family="DejaVu Sans" text-anchor="start">b    Enstrophy gains</text>
+<circle cx="7.000" cy="390.000" r="6" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="23.000" y="396.000" fill="#00786A" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Alternating</text>
+<path d="M223.000 384.000 h12 v12 h-12Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<text x="245.000" y="396.000" fill="#B44821" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Joint, matched</text>
+<circle cx="477.000" cy="390.000" r="6" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="493.000" y="396.000" fill="#235A9E" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Gradient frame</text>
+<line x1="73.000" y1="296.000" x2="423.000" y2="296.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="62.000" y="301.000" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">0</text>
+<line x1="73.000" y1="247.055" x2="423.000" y2="247.055" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="62.000" y="252.055" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">10</text>
+<line x1="73.000" y1="201.797" x2="423.000" y2="201.797" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="62.000" y="206.797" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">100</text>
+<line x1="73.000" y1="154.980" x2="423.000" y2="154.980" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="62.000" y="159.980" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">1,000</text>
+<line x1="73.000" y1="107.998" x2="423.000" y2="107.998" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="62.000" y="112.998" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">10,000</text>
+<line x1="73.000" y1="61.000" x2="423.000" y2="61.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="62.000" y="66.000" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">100,000</text>
+<line x1="73.000" y1="56.000" x2="73.000" y2="297.000" stroke-width="0.8" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="73.000" y="323.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<line x1="160.500" y1="56.000" x2="160.500" y2="297.000" stroke-width="0.8" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="160.500" y="323.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">0.5</text>
+<line x1="248.000" y1="56.000" x2="248.000" y2="297.000" stroke-width="1.4" stroke="#677F92" stroke-dasharray="5,4"/>
+<text x="248.000" y="323.000" fill="#102D42" font-size="15" font-weight="700" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<line x1="335.500" y1="56.000" x2="335.500" y2="297.000" stroke-width="0.8" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="335.500" y="323.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">1.5</text>
+<line x1="423.000" y1="56.000" x2="423.000" y2="297.000" stroke-width="0.8" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="423.000" y="323.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="248.000" y="348.000" fill="#102D42" font-size="15" font-weight="700" font-family="DejaVu Sans" text-anchor="middle">Original</text>
+<text x="73.000" y="348.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">Removed</text>
+<text x="445.000" y="348.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="end">Doubled</text>
+<polyline points="73.000,118.805 160.500,149.118 230.500,177.020 248.000,185.721 265.500,193.054 335.500,221.750 423.000,249.000" fill="none" stroke="#235A9E" stroke-width="3.0" stroke-dasharray="7,4"/>
+<circle cx="73.000" cy="118.805" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="160.500" cy="149.118" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="230.500" cy="177.020" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="248.000" cy="185.721" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="265.500" cy="193.054" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="335.500" cy="221.750" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="423.000" cy="249.000" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<polyline points="73.000,147.192 160.500,168.153 230.500,185.538 248.000,189.554 265.500,193.187 335.500,212.089 423.000,226.575" fill="none" stroke="#B44821" stroke-width="3.0" stroke-dasharray="none"/>
+<path d="M67.800 141.992 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M155.300 162.953 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M225.300 180.338 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M242.800 184.354 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M260.300 187.987 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M330.300 206.889 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M417.800 221.375 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<polyline points="73.000,63.584 160.500,119.762 230.500,203.481 248.000,228.726 265.500,247.055 335.500,296.000 423.000,296.000" fill="none" stroke="#00786A" stroke-width="3.0" stroke-dasharray="none"/>
+<circle cx="73.000" cy="63.584" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="160.500" cy="119.762" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="230.500" cy="203.481" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="248.000" cy="228.726" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="265.500" cy="247.055" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="335.500" cy="296.000" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="423.000" cy="296.000" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="258.000" y="67.000" fill="#677F92" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="start">r = 1</text>
+<line x1="566.000" y1="296.000" x2="916.000" y2="296.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="555.000" y="301.000" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">0</text>
+<line x1="566.000" y1="247.055" x2="916.000" y2="247.055" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="555.000" y="252.055" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">10</text>
+<line x1="566.000" y1="201.797" x2="916.000" y2="201.797" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="555.000" y="206.797" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">100</text>
+<line x1="566.000" y1="154.980" x2="916.000" y2="154.980" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="555.000" y="159.980" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">1,000</text>
+<line x1="566.000" y1="107.998" x2="916.000" y2="107.998" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="555.000" y="112.998" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">10,000</text>
+<line x1="566.000" y1="61.000" x2="916.000" y2="61.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="555.000" y="66.000" fill="#395369" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="end">100,000</text>
+<line x1="566.000" y1="56.000" x2="566.000" y2="297.000" stroke-width="0.8" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="566.000" y="323.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<line x1="653.500" y1="56.000" x2="653.500" y2="297.000" stroke-width="0.8" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="653.500" y="323.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">0.5</text>
+<line x1="741.000" y1="56.000" x2="741.000" y2="297.000" stroke-width="1.4" stroke="#677F92" stroke-dasharray="5,4"/>
+<text x="741.000" y="323.000" fill="#102D42" font-size="15" font-weight="700" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<line x1="828.500" y1="56.000" x2="828.500" y2="297.000" stroke-width="0.8" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="828.500" y="323.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">1.5</text>
+<line x1="916.000" y1="56.000" x2="916.000" y2="297.000" stroke-width="0.8" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="916.000" y="323.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="741.000" y="348.000" fill="#102D42" font-size="15" font-weight="700" font-family="DejaVu Sans" text-anchor="middle">Original</text>
+<text x="566.000" y="348.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">Removed</text>
+<text x="938.000" y="348.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="end">Doubled</text>
+<polyline points="566.000,116.126 653.500,123.170 723.500,129.359 741.000,130.810 758.500,132.480 828.500,138.557 916.000,146.970" fill="none" stroke="#235A9E" stroke-width="3.0" stroke-dasharray="7,4"/>
+<circle cx="566.000" cy="116.126" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="653.500" cy="123.170" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="723.500" cy="129.359" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="741.000" cy="130.810" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="758.500" cy="132.480" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="828.500" cy="138.557" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="916.000" cy="146.970" r="5.2" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<polyline points="566.000,126.309 653.500,130.717 723.500,134.463 741.000,135.410 758.500,136.167 828.500,139.375 916.000,144.253" fill="none" stroke="#B44821" stroke-width="3.0" stroke-dasharray="none"/>
+<path d="M560.800 121.109 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M648.300 125.517 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M718.300 129.263 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M735.800 130.210 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M753.300 130.967 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M823.300 134.175 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<path d="M910.800 139.053 h10.4 v10.4 h-10.4Z" fill="#B44821" stroke="white" stroke-width="1.2"/>
+<polyline points="566.000,106.286 653.500,131.899 723.500,157.196 741.000,164.528 758.500,170.939 828.500,198.622 916.000,239.406" fill="none" stroke="#00786A" stroke-width="3.0" stroke-dasharray="none"/>
+<circle cx="566.000" cy="106.286" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="653.500" cy="131.899" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="723.500" cy="157.196" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="741.000" cy="164.528" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="758.500" cy="170.939" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="828.500" cy="198.622" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="916.000" cy="239.406" r="5.2" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="751.000" y="67.000" fill="#677F92" font-size="14" font-weight="400" font-family="DejaVu Sans" text-anchor="start">r = 1</text>
+</svg>

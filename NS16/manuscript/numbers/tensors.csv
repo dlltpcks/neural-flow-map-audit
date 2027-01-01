@@ -1,0 +1,16 @@
+tag,fit,source,local_step,exact_tensors
+S02,A,training,6300,10
+S02,J,training,4760,10
+S02,B,training,8280,10
+S03,A,training,6300,10
+S03,J,training,4800,10
+S03,B,training,8120,10
+S04,A,training,6300,10
+S04,J,training,6000,10
+S04,B,training,8040,10
+S02,G,gradient,19500,10
+S03,G,gradient,19500,10
+S04,G,gradient,19500,10
+S02,J64,continuation,64,10
+S03,J64,continuation,64,10
+S04,J64,continuation,64,10

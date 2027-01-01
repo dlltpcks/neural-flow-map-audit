@@ -1,0 +1,17 @@
+data S02 train exact True
+data S02 val exact True
+Traceback (most recent call last):
+  File "/workspace/ns16_manuscript_1231_f471/bundle/auxfit.py", line 238, in <module>
+    dif=(train_aux if solo else continuation)(tag,row,tab,x/unit,y/unit,v/unit,w/unit)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/ns16_manuscript_1231_f471/bundle/auxfit.py", line 157, in train_aux
+    solver=Optim(m,g0,*[cfg[k]for k in ('p','sig','ctr','lr','lb','la')])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/ns16_manuscript_1231_f471/bundle/auxfit.py", line 40, in __init__
+    self.S,self.span=derive(grad0,sig,p)
+                     ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/ns16_manuscript_1231_f471/bundle/auxfit.py", line 20, in derive
+    return mat,dict(n=r,cut=cut,received=idhash(g0.double()),sv=host(v).tolist(),frame=idhash(mat))
+                                                                ^^^^
+NameError: name 'host' is not defined
+Thu Dec 31 05:06:08 UTC 2026

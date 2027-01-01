@@ -1,0 +1,50 @@
+{
+ "run": "TS10",
+ "tag": "S10",
+ "kind": "T",
+ "test_same": [
+  true,
+  true
+ ],
+ "train_same": null,
+ "score": {
+  "P": 0.08978114706333305,
+  "counts": [
+   368,
+   155
+  ],
+  "C2": 0.0165434186420947,
+  "E2": 0.18333517043332845,
+  "bad2": [
+   102,
+   99
+  ],
+  "C3": 0.00021786772014770807,
+  "E3": 0.002414423310522188,
+  "bad3": [
+   1,
+   0
+  ],
+  "C7": 8.211179300339933e-11,
+  "E7": 9.099678784987994e-10,
+  "bad7": [
+   0,
+   0
+  ]
+ },
+ "errors": {
+  "P": 1.0688672169578695e-13
+ },
+ "stamp": {
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "python": "3.12.12",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.4.0",
+  "kernel": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "driver": "2ef5741e78c6d8f1472f5fdea0bf5721ce7fc5c099c33cc75a6edaea55ec102b",
+  "design": "bd1f2a71460e92d471c10dcbd62ffcb14f5d87f9b94e05a95d361e5c7f75d9e6"
+ },
+ "source": "7f680275173c31b4ceee8054ce131f615e5d11420d6e74d2fbdcf41475750a1c",
+ "arrays": "05b6ea923601ebabedd1353c9f1d5a71fd849953f4fafaa1e8e94773ed4031df"
+}

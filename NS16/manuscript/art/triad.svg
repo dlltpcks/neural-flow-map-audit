@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="398" viewBox="0 0 940 398">
+<text x="0.000" y="19.000" fill="#102D42" font-size="18" font-weight="700" font-family="DejaVu Sans" text-anchor="start">a    Cancellation in one output mode</text>
+<text x="543.000" y="19.000" fill="#102D42" font-size="18" font-weight="700" font-family="DejaVu Sans" text-anchor="start">b    Movement on other pairs</text>
+<text x="0.000" y="49.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">J, S02   ·   rate of the real (3, 0) coefficient</text>
+<text x="543.000" y="49.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Largest ratio across 116 other pairs</text>
+<line x1="214.400" y1="75.000" x2="214.400" y2="350.000" stroke-width="1.4" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="214.400" y="373.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">−0.2</text>
+<line x1="321.000" y1="75.000" x2="321.000" y2="350.000" stroke-width="1.4" stroke="#677F92" stroke-dasharray="none"/>
+<text x="321.000" y="373.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<line x1="427.600" y1="75.000" x2="427.600" y2="350.000" stroke-width="1.4" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="427.600" y="373.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">+0.2</text>
+<text x="0.000" y="106.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">p alone</text>
+<line x1="321.000" y1="101.000" x2="441.293" y2="101.000" stroke-width="3" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="441.293" cy="101.000" r="6" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="431.293" y="91.000" fill="#102D42" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="end">+0.2257</text>
+<text x="0.000" y="161.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">q alone</text>
+<line x1="321.000" y1="156.000" x2="200.772" y2="156.000" stroke-width="3" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="200.772" cy="156.000" r="6" fill="#B44821" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="210.772" y="146.000" fill="#102D42" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">−0.2256</text>
+<text x="0.000" y="216.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">p + q</text>
+<line x1="321.000" y1="211.000" x2="320.043" y2="211.000" stroke-width="3" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="320.043" cy="211.000" r="6" fill="#B44821" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="330.043" y="201.000" fill="#102D42" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">−0.0018</text>
+<text x="0.000" y="271.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Cut p in p + q</text>
+<line x1="321.000" y1="266.000" x2="199.850" y2="266.000" stroke-width="3" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="199.850" cy="266.000" r="6" fill="#B44821" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="209.850" y="256.000" fill="#102D42" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">−0.2273</text>
+<text x="0.000" y="326.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Cut q in p + q</text>
+<line x1="321.000" y1="321.000" x2="440.047" y2="321.000" stroke-width="3" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="440.047" cy="321.000" r="6" fill="#00786A" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="430.047" y="311.000" fill="#102D42" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="end">+0.2234</text>
+<text x="543.000" y="91.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Target p</text>
+<text x="543.000" y="133.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">After</text>
+<rect x="635.000" y="116.000" width="184.259" height="21.000" rx="0" fill="#677F92"/>
+<text x="829.259" y="133.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">72.26%</text>
+<text x="543.000" y="171.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Before</text>
+<rect x="635.000" y="154.000" width="0.763" height="21.000" rx="0" fill="#00786A"/>
+<text x="645.763" y="171.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">0.30%</text>
+<text x="543.000" y="239.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Target q</text>
+<text x="543.000" y="281.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">After</text>
+<rect x="635.000" y="264.000" width="212.919" height="21.000" rx="0" fill="#677F92"/>
+<text x="857.919" y="281.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">83.50%</text>
+<text x="543.000" y="319.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Before</text>
+<rect x="635.000" y="302.000" width="0.459" height="21.000" rx="0" fill="#00786A"/>
+<text x="645.459" y="319.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="start">0.18%</text>
+<text x="543.000" y="373.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="start">After or before product mixing</text>
+</svg>

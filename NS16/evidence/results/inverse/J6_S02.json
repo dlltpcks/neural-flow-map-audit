@@ -1,0 +1,245 @@
+{
+ "scores": [
+  {
+   "key": "J6_S02",
+   "word": 0,
+   "lab": "c384",
+   "weight": 7.921214037092282e-06,
+   "change": 1.0744056261352106e-05,
+   "projection": 7.1180660948679425e-06,
+   "signs": 1,
+   "drift": 1.0894562467065553e-12,
+   "margin_difference": 1.1102230246251565e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 1,
+   "lab": "c384",
+   "weight": 7.986407542471044e-06,
+   "change": 1.0686393849036845e-05,
+   "projection": 7.066023271846281e-06,
+   "signs": 1,
+   "drift": 4.212112395798797e-14,
+   "margin_difference": 1.1102230246251565e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 2,
+   "lab": "c384",
+   "weight": 7.819790043337794e-06,
+   "change": 1.0433152901716086e-05,
+   "projection": 6.96320655891807e-06,
+   "signs": 1,
+   "drift": 5.845047617572194e-13,
+   "margin_difference": 2.220446049250313e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 3,
+   "lab": "c384",
+   "weight": 7.85359642851463e-06,
+   "change": 1.0545455572182409e-05,
+   "projection": 7.061752710053984e-06,
+   "signs": 1,
+   "drift": 9.861903367503963e-13,
+   "margin_difference": 2.220446049250313e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 0,
+   "lab": "v384",
+   "weight": 0.030869986672365925,
+   "change": 0.040857177506925316,
+   "projection": 0.026679504132029692,
+   "signs": 1,
+   "drift": 1.3778561624988583e-13,
+   "margin_difference": 1.1102230246251565e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 1,
+   "lab": "v384",
+   "weight": 0.030717202590513817,
+   "change": 0.04053997991528396,
+   "projection": 0.026180571634672384,
+   "signs": 1,
+   "drift": 5.529084134980877e-13,
+   "margin_difference": 1.1102230246251565e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 2,
+   "lab": "v384",
+   "weight": 0.031192949696228583,
+   "change": 0.04055388707650323,
+   "projection": 0.026766677138904064,
+   "signs": 1,
+   "drift": 3.0342742207700724e-13,
+   "margin_difference": 2.220446049250313e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 3,
+   "lab": "v384",
+   "weight": 0.030869610803396834,
+   "change": 0.040766559348760445,
+   "projection": 0.026694227793564673,
+   "signs": 1,
+   "drift": 1.3761457251515452e-12,
+   "margin_difference": 2.220446049250313e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 0,
+   "lab": "c768",
+   "weight": 2.699196829809603e-06,
+   "change": 3.6922436311920897e-06,
+   "projection": 2.6359213908390195e-06,
+   "signs": 1,
+   "drift": 1.2650218024522816e-12,
+   "margin_difference": 3.3306690738754696e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 1,
+   "lab": "c768",
+   "weight": 2.6752901033009858e-06,
+   "change": 3.6080495222547865e-06,
+   "projection": 2.5572639822787823e-06,
+   "signs": 1,
+   "drift": 1.3664952708368884e-12,
+   "margin_difference": 2.220446049250313e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 2,
+   "lab": "c768",
+   "weight": 2.6849575173033683e-06,
+   "change": 3.6166347005542597e-06,
+   "projection": 2.590544488118012e-06,
+   "signs": 1,
+   "drift": 5.049245077969988e-13,
+   "margin_difference": 2.220446049250313e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 3,
+   "lab": "c768",
+   "weight": 2.6909503515082525e-06,
+   "change": 3.63466330814962e-06,
+   "projection": 2.5888487074800113e-06,
+   "signs": 1,
+   "drift": 5.331299116942119e-13,
+   "margin_difference": 2.220446049250313e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 0,
+   "lab": "v768",
+   "weight": 0.010506120300313952,
+   "change": 0.013631707620767092,
+   "projection": 0.00901439439232985,
+   "signs": 1,
+   "drift": 2.3392572601199646e-13,
+   "margin_difference": 1.1102230246251565e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 1,
+   "lab": "v768",
+   "weight": 0.010677469908772694,
+   "change": 0.013708306609015227,
+   "projection": 0.0090637659778054,
+   "signs": 1,
+   "drift": 2.44805911653323e-13,
+   "margin_difference": 2.220446049250313e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 2,
+   "lab": "v768",
+   "weight": 0.010509494670823953,
+   "change": 0.013456891300645769,
+   "projection": 0.009062523785355017,
+   "signs": 1,
+   "drift": 6.039179573091857e-13,
+   "margin_difference": 2.220446049250313e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 3,
+   "lab": "v768",
+   "weight": 0.010518017043569413,
+   "change": 0.013637437000541248,
+   "projection": 0.009218907801682637,
+   "signs": 1,
+   "drift": 5.901598654212137e-13,
+   "margin_difference": 2.220446049250313e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 0,
+   "lab": "free1024",
+   "weight": 4.396254577123929e-06,
+   "change": 5.549755717280965e-06,
+   "projection": 3.6210045720372112e-06,
+   "signs": 1,
+   "drift": 3.459222230900059e-13,
+   "margin_difference": 2.220446049250313e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 1,
+   "lab": "free1024",
+   "weight": 4.413398769310342e-06,
+   "change": 5.475415915528234e-06,
+   "projection": 3.571075298872926e-06,
+   "signs": 1,
+   "drift": 4.0892225052947145e-13,
+   "margin_difference": 1.1102230246251565e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 2,
+   "lab": "free1024",
+   "weight": 4.367168185686572e-06,
+   "change": 5.427792877134983e-06,
+   "projection": 3.645949854578616e-06,
+   "signs": 1,
+   "drift": 8.362877663827884e-13,
+   "margin_difference": 4.440892098500626e-16
+  },
+  {
+   "key": "J6_S02",
+   "word": 3,
+   "lab": "free1024",
+   "weight": 4.416661264758183e-06,
+   "change": 5.4768233423823625e-06,
+   "projection": 3.6585990021260516e-06,
+   "signs": 1,
+   "drift": 1.4483320527558464e-12,
+   "margin_difference": 2.220446049250313e-16
+  }
+ ],
+ "payload": {
+  "c384": "509ecde8a3d1dedaad002ec73c001f717ff6099b2b3beabe4b54cfa67eea9a0d",
+  "v384": "43de6fb7882cddb1b23de0ffe06e2c6a8db9ec03498c944a78526b2cc2e251db",
+  "c768": "4387e76a2931a04bab2074871fabfd9dedabdda82edc567f6010f673a45f0409",
+  "v768": "a2a404edf23a58424f7264cb9bdd93899c24d3e0de7f3f4fbabebe65a69185a7",
+  "free1024": "6d06faf8bda081f9b95d648a1d45640824055894618ce4bd77bf3373c02a55fd"
+ },
+ "cubic_discrepancy": 2.5277956032745052e-08,
+ "output_discrepancy": 2.5073911305332943e-08,
+ "probe_hash": "e8c0372ffc0d8b74d3355707a331cb8431fc92fb5d5f1161727f5a0a349ae441",
+ "holdout_hash": "71d497e68599166f3341016de1dbfe1d786d39caf9607d1f790984519cd59901",
+ "stamp": {
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "python": "3.12.12",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.4.0",
+  "kernel": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "driver": "abb4debb0378075ba5050b2ba53cc24428c4af6d0fa2360fa63ad4bff4431042",
+  "design": "bd1f2a71460e92d471c10dcbd62ffcb14f5d87f9b94e05a95d361e5c7f75d9e6"
+ }
+}

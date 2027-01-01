@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/workspace/ns16_manuscript_1231_f471/bundle/extended.py", line 107, in <module>
+    for name in ('S02','S03','S04'):evaluate(Path(sys.argv[1]),name)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/ns16_manuscript_1231_f471/bundle/extended.py", line 96, in evaluate
+    v=synth(sampled[piece],perm);out,top=h(v);tops.append(top)
+                                         ^^^^
+  File "/workspace/ns16_manuscript_1231_f471/bundle/extended.py", line 56, in run
+    high=max(high,np.max(np.abs(t)));h=activate(t)
+                                       ^^^^^^^^^^^
+  File "/workspace/ns16_manuscript_1231_f471/bundle/extended.py", line 37, in activate
+    assert x.dtype==Q and np.max(np.abs(x))<Q(1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Thu Dec 31 07:30:11 UTC 2026

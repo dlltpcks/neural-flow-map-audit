@@ -1,0 +1,245 @@
+{
+ "scores": [
+  {
+   "key": "TS02",
+   "word": 0,
+   "lab": "c384",
+   "weight": 3.5806097550871457e-06,
+   "change": 3.035328382056057e-06,
+   "projection": 3.0346751973818052e-06,
+   "signs": 1,
+   "drift": 1.3928811612844002e-09,
+   "margin_difference": 7.87148124459236e-14
+  },
+  {
+   "key": "TS02",
+   "word": 1,
+   "lab": "c384",
+   "weight": 3.536106255532401e-06,
+   "change": 3.0039579752145006e-06,
+   "projection": 3.0033135691817187e-06,
+   "signs": 1,
+   "drift": 1.0286556562035658e-09,
+   "margin_difference": 5.084821452783217e-14
+  },
+  {
+   "key": "TS02",
+   "word": 2,
+   "lab": "c384",
+   "weight": 3.601143149537133e-06,
+   "change": 3.071044217346201e-06,
+   "projection": 3.0704109350759927e-06,
+   "signs": 1,
+   "drift": 9.897627247065611e-10,
+   "margin_difference": 1.4099832412739488e-13
+  },
+  {
+   "key": "TS02",
+   "word": 3,
+   "lab": "c384",
+   "weight": 3.3945772513293826e-06,
+   "change": 2.9376102434814125e-06,
+   "projection": 2.9369429901603307e-06,
+   "signs": 1,
+   "drift": 7.195745475342855e-10,
+   "margin_difference": 1.7053025658242404e-13
+  },
+  {
+   "key": "TS02",
+   "word": 0,
+   "lab": "v384",
+   "weight": 0.04903347836695655,
+   "change": 0.04071061649772036,
+   "projection": 0.04071061649767155,
+   "signs": 1,
+   "drift": 1.4424146599356646e-10,
+   "margin_difference": 7.116529587847253e-14
+  },
+  {
+   "key": "TS02",
+   "word": 1,
+   "lab": "v384",
+   "weight": 0.04827173844523725,
+   "change": 0.03943026194437416,
+   "projection": 0.03943026194432554,
+   "signs": 1,
+   "drift": 1.572035696062457e-10,
+   "margin_difference": 5.084821452783217e-14
+  },
+  {
+   "key": "TS02",
+   "word": 2,
+   "lab": "v384",
+   "weight": 0.049808126033384185,
+   "change": 0.04106637176916512,
+   "projection": 0.04106637176911757,
+   "signs": 1,
+   "drift": 2.373062024663142e-10,
+   "margin_difference": 1.4099832412739488e-13
+  },
+  {
+   "key": "TS02",
+   "word": 3,
+   "lab": "v384",
+   "weight": 0.049092750681671314,
+   "change": 0.0406159770237357,
+   "projection": 0.0406159770236876,
+   "signs": 1,
+   "drift": 2.137537438717807e-10,
+   "margin_difference": 7.194245199571014e-14
+  },
+  {
+   "key": "TS02",
+   "word": 0,
+   "lab": "c768",
+   "weight": 1.1450515643609272e-06,
+   "change": 9.639577931568067e-07,
+   "projection": 9.619035107838096e-07,
+   "signs": 1,
+   "drift": 3.007310177890956e-09,
+   "margin_difference": 2.0161650127192843e-13
+  },
+  {
+   "key": "TS02",
+   "word": 1,
+   "lab": "c768",
+   "weight": 1.112718400293772e-06,
+   "change": 9.470189025469213e-07,
+   "projection": 9.449761817148304e-07,
+   "signs": 1,
+   "drift": 3.678351816016286e-09,
+   "margin_difference": 1.2811973704174306e-13
+  },
+  {
+   "key": "TS02",
+   "word": 2,
+   "lab": "c768",
+   "weight": 1.126786875580769e-06,
+   "change": 9.423780999938964e-07,
+   "projection": 9.403042532906818e-07,
+   "signs": 1,
+   "drift": 2.9482770010982907e-09,
+   "margin_difference": 1.4099832412739488e-13
+  },
+  {
+   "key": "TS02",
+   "word": 3,
+   "lab": "c768",
+   "weight": 1.1350840122632678e-06,
+   "change": 9.572842308506088e-07,
+   "projection": 9.55237168333945e-07,
+   "signs": 1,
+   "drift": 3.5231311017705817e-09,
+   "margin_difference": 7.194245199571014e-14
+  },
+  {
+   "key": "TS02",
+   "word": 0,
+   "lab": "v768",
+   "weight": 0.013890495876230622,
+   "change": 0.010756618936039594,
+   "projection": 0.010756618935855155,
+   "signs": 1,
+   "drift": 6.754260276076174e-10,
+   "margin_difference": 4.8960835385969403e-14
+  },
+  {
+   "key": "TS02",
+   "word": 1,
+   "lab": "v768",
+   "weight": 0.013581907232400624,
+   "change": 0.010545807327793684,
+   "projection": 0.010545807327611045,
+   "signs": 1,
+   "drift": 7.051232774751837e-10,
+   "margin_difference": 5.084821452783217e-14
+  },
+  {
+   "key": "TS02",
+   "word": 2,
+   "lab": "v768",
+   "weight": 0.01388855305731389,
+   "change": 0.01066234374838219,
+   "projection": 0.010662343748199618,
+   "signs": 1,
+   "drift": 2.2901011295650697e-10,
+   "margin_difference": 1.4099832412739488e-13
+  },
+  {
+   "key": "TS02",
+   "word": 3,
+   "lab": "v768",
+   "weight": 0.01369185752988934,
+   "change": 0.010595464359337762,
+   "projection": 0.010595464359152661,
+   "signs": 1,
+   "drift": 2.18029044471435e-10,
+   "margin_difference": 7.194245199571014e-14
+  },
+  {
+   "key": "TS02",
+   "word": 0,
+   "lab": "free1024",
+   "weight": 3.6614745980135402e-06,
+   "change": 2.0246002180137853e-06,
+   "projection": 2.0236161764638808e-06,
+   "signs": 1,
+   "drift": 2.1159123950498823e-09,
+   "margin_difference": 1.1035616864774056e-13
+  },
+  {
+   "key": "TS02",
+   "word": 1,
+   "lab": "free1024",
+   "weight": 3.4591537135927003e-06,
+   "change": 1.9276346621387416e-06,
+   "projection": 1.926631746151287e-06,
+   "signs": 1,
+   "drift": 1.913208309286443e-09,
+   "margin_difference": 5.084821452783217e-14
+  },
+  {
+   "key": "TS02",
+   "word": 2,
+   "lab": "free1024",
+   "weight": 3.5405543512447503e-06,
+   "change": 1.926356569003895e-06,
+   "projection": 1.925348023674111e-06,
+   "signs": 1,
+   "drift": 1.7625089797287873e-09,
+   "margin_difference": 1.9040324872321435e-13
+  },
+  {
+   "key": "TS02",
+   "word": 3,
+   "lab": "free1024",
+   "weight": 3.600878918625164e-06,
+   "change": 1.9930614478045725e-06,
+   "projection": 1.9920790862027065e-06,
+   "signs": 1,
+   "drift": 2.401993953958679e-09,
+   "margin_difference": 8.326672684688674e-14
+  }
+ ],
+ "payload": {
+  "c384": "083ad5355d81a3d5204acdf02ed8afdcf57265f346806b8088e7845218ef7a3d",
+  "v384": "e6126ee1426e2e4e7f2d4fb6082f72020622993c542842d1a76d20552670b14a",
+  "c768": "2be25d522589650d081d3ae9b511562f0da0b02c83c0f0d0082f7b808d70b193",
+  "v768": "c3405a53ae9f751fd526436f35e88e5a53cee66f1abd5c8abcad5b92778e8d23",
+  "free1024": "48e2271efb2fe88a7e7bd95c2ef5d68140b5ca2ae04280bdfe2b0a4c6304db42"
+ },
+ "cubic_discrepancy": 2.5498675830405626e-08,
+ "output_discrepancy": 2.5272488728202582e-08,
+ "probe_hash": "ab070cdb986502e5fdd5f1150d077eece12b4c630c94c728ec19d99aaa98f9f7",
+ "holdout_hash": "71d497e68599166f3341016de1dbfe1d786d39caf9607d1f790984519cd59901",
+ "stamp": {
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "python": "3.12.12",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.4.0",
+  "kernel": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "driver": "abb4debb0378075ba5050b2ba53cc24428c4af6d0fa2360fa63ad4bff4431042",
+  "design": "bd1f2a71460e92d471c10dcbd62ffcb14f5d87f9b94e05a95d361e5c7f75d9e6"
+ }
+}

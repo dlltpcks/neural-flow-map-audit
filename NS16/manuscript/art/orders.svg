@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="934" height="239" viewBox="0 0 934 239">
+<text x="1.000" y="18.000" fill="#102D42" font-size="18" font-weight="700" font-family="DejaVu Sans" text-anchor="start">a    Energy</text>
+<text x="147.000" y="18.000" fill="#00786A" font-size="15" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Fewer in A</text>
+<text x="436.600" y="18.000" fill="#B44821" font-size="15" font-weight="700" font-family="DejaVu Sans" text-anchor="end">Fewer in J</text>
+<line x1="143.000" y1="34.000" x2="143.000" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="143.000" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">1/16</text>
+<line x1="192.600" y1="34.000" x2="192.600" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="192.600" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">1/4</text>
+<line x1="242.200" y1="34.000" x2="242.200" y2="198.000" stroke-width="1.65" stroke="#102D42" stroke-dasharray="none"/>
+<text x="242.200" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<line x1="291.800" y1="34.000" x2="291.800" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="291.800" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">4</text>
+<line x1="341.400" y1="34.000" x2="341.400" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="341.400" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">16</text>
+<line x1="391.000" y1="34.000" x2="391.000" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="391.000" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">64</text>
+<line x1="440.600" y1="34.000" x2="440.600" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="440.600" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">256</text>
+<text x="1.000" y="60.000" fill="#102D42" font-size="15.4" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Original</text>
+<line x1="242.200" y1="46.000" x2="168.250" y2="46.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="168.250" cy="46.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="242.200" y1="55.000" x2="163.092" y2="55.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="163.092" cy="55.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="242.200" y1="64.000" x2="188.026" y2="64.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="188.026" cy="64.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<text x="1.000" y="100.000" fill="#102D42" font-size="15.4" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Higher odd only</text>
+<line x1="242.200" y1="86.000" x2="168.250" y2="86.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="168.250" cy="86.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="242.200" y1="95.000" x2="163.092" y2="95.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="163.092" cy="95.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="242.200" y1="104.000" x2="188.026" y2="104.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="188.026" cy="104.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<text x="1.000" y="140.000" fill="#102D42" font-size="15.4" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Cubic only</text>
+<line x1="242.200" y1="126.000" x2="389.936" y2="126.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="389.936" cy="126.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="242.200" y1="135.000" x2="374.484" y2="135.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="374.484" cy="135.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="242.200" y1="144.000" x2="398.261" y2="144.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="398.261" cy="144.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+<text x="1.000" y="180.000" fill="#102D42" font-size="15.4" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Both</text>
+<line x1="242.200" y1="166.000" x2="389.923" y2="166.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="389.923" cy="166.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="242.200" y1="175.000" x2="374.472" y2="175.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="374.472" cy="175.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="242.200" y1="184.000" x2="398.251" y2="184.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="398.251" cy="184.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+<text x="474.000" y="18.000" fill="#102D42" font-size="18" font-weight="700" font-family="DejaVu Sans" text-anchor="start">b    Enstrophy</text>
+<text x="620.000" y="18.000" fill="#00786A" font-size="15" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Fewer in A</text>
+<text x="909.600" y="18.000" fill="#B44821" font-size="15" font-weight="700" font-family="DejaVu Sans" text-anchor="end">Fewer in J</text>
+<line x1="616.000" y1="34.000" x2="616.000" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="616.000" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">1/16</text>
+<line x1="665.600" y1="34.000" x2="665.600" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="665.600" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">1/4</text>
+<line x1="715.200" y1="34.000" x2="715.200" y2="198.000" stroke-width="1.65" stroke="#102D42" stroke-dasharray="none"/>
+<text x="715.200" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<line x1="764.800" y1="34.000" x2="764.800" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="764.800" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">4</text>
+<line x1="814.400" y1="34.000" x2="814.400" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="814.400" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">16</text>
+<line x1="864.000" y1="34.000" x2="864.000" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="864.000" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">64</text>
+<line x1="913.600" y1="34.000" x2="913.600" y2="198.000" stroke-width="1.1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="913.600" y="220.000" fill="#395369" font-size="14.4" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">256</text>
+<text x="474.000" y="60.000" fill="#102D42" font-size="15.4" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Original</text>
+<line x1="715.200" y1="46.000" x2="661.791" y2="46.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="661.791" cy="46.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="715.200" y1="55.000" x2="658.432" y2="55.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="658.432" cy="55.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="715.200" y1="64.000" x2="672.836" y2="64.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="672.836" cy="64.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<text x="474.000" y="100.000" fill="#102D42" font-size="15.4" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Higher odd only</text>
+<line x1="715.200" y1="86.000" x2="661.791" y2="86.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="661.791" cy="86.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="715.200" y1="95.000" x2="658.432" y2="95.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="658.432" cy="95.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="715.200" y1="104.000" x2="672.836" y2="104.000" stroke-width="1.85" stroke="#00786A" stroke-dasharray="none"/>
+<circle cx="672.836" cy="104.000" r="4.65" fill="#00786A" stroke="#FFFFFF" stroke-width="1.0"/>
+<text x="474.000" y="140.000" fill="#102D42" font-size="15.4" font-weight="700" font-family="DejaVu Sans" text-anchor="start">Cubic only</text>
+<line x1="715.200" y1="126.000" x2="749.999" y2="126.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="749.999" cy="126.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="715.200" y1="135.000" x2="741.605" y2="135.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="741.605" cy="135.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="715.200" y1="144.000" x2="757.394" y2="144.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="757.394" cy="144.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+<text x="474.000" y="180.000" fill="#102D42" font-size="15.4" font-weight="400" font-family="DejaVu Sans" text-anchor="start">Both</text>
+<line x1="715.200" y1="166.000" x2="749.989" y2="166.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="749.989" cy="166.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="715.200" y1="175.000" x2="741.605" y2="175.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="741.605" cy="175.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+<line x1="715.200" y1="184.000" x2="757.394" y2="184.000" stroke-width="1.85" stroke="#B44821" stroke-dasharray="none"/>
+<circle cx="757.394" cy="184.000" r="4.65" fill="#B44821" stroke="#FFFFFF" stroke-width="1.0"/>
+</svg>

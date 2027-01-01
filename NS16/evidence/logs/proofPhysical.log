@@ -1,0 +1,46 @@
+Package SHA256 checks passed for 4467 files.
+Running samplecheck /dev/shm/ns16_manuscript_1231_f471_return/audit1/evidence/results /dev/shm/ns16_manuscript_1231_f471_return/proofPhysical/draws/numbers
+S02 train 0.0 s
+S02 val 0.89 s
+S02 test 1.06 s
+S02 isolated 1.2 s
+S02 new 1.23 s
+S02 stress_draws 12.02 s
+S02 dose_draws 20.22 s
+S02 external_bank 22.38 s
+S03 train 42.95 s
+S03 val 43.37 s
+S03 test 43.46 s
+S03 isolated 43.55 s
+S03 new 43.56 s
+S03 stress_draws 51.37 s
+S03 dose_draws 60.11 s
+S03 external_bank 62.13 s
+S04 train 79.51 s
+S04 val 79.97 s
+S04 test 80.06 s
+S04 isolated 80.15 s
+S04 new 80.17 s
+S04 stress_draws 88.26 s
+S04 dose_draws 96.74 s
+S04 external_bank 98.77 s
+{'N': 11922624, 'panels': {'train': 84000, 'val': 18000, 'test': 18000, 'isolated': 6144, 'new': 1572864, 'stress_draws': 3145728, 'dose_draws': 786432, 'external_bank': 6291456}, 'blocks': 1068, 'distinct_seeds': 1068, 'confirmed_draw_digests': 201, 'even_key_collisions': 0, 'normalization': {'S02': {'spec': 0.711278871565973, 'parseval': 0.7112788715659729, 'absolute': 1.1102230246251565e-16}, 'S03': {'spec': 0.7109733181684842, 'parseval': 0.7109733181684842, 'absolute': 0.0}, 'S04': {'spec': 0.7099279213901469, 'parseval': 0.7099279213901469, 'absolute': 0.0}}} elapsed 117.69844431406818
+Completed draws with comparison records in /dev/shm/ns16_manuscript_1231_f471_return/proofPhysical/draws
+Package SHA256 checks passed for 4467 files.
+Running extended /dev/shm/ns16_manuscript_1231_f471_return/proofPhysical/extended/results
+S02 A 276 top 1.4348107561238848 s 5.4
+S02 J 1016 top 1.3630727561179432 s 11.4
+S02 B 656 top 1.3850156758358163 s 16.1
+S02 G 1248 top 1.4488778936996471 s 21.7
+S03 A 281 top 1.4481203672648488 s 4.6
+S03 J 1137 top 1.4207483912193337 s 9.8
+S03 B 723 top 1.4353901563049185 s 13.8
+S03 G 1175 top 1.4517169923956859 s 20.7
+S04 A 299 top 1.44807783179848 s 4.9
+S04 J 831 top 1.3507330954854464 s 8.7
+S04 B 678 top 1.3595117042775844 s 11.7
+S04 G 1057 top 1.4524757731310558 s 16.6
+Running read_extended /dev/shm/ns16_manuscript_1231_f471_return/proofPhysical/extended/results /dev/shm/ns16_manuscript_1231_f471_return/proofPhysical/extended/numbers
+{'rows': 9377, 'positive': 8914, 'miss': 0, 'unexpected': 0, 'controls': 768, 'max_abs_ppm': 3.794118583755335e-07, 'min_ppm': 0.004552439547092832, 'max_preactivation': 1.4524757731310558}
+Completed extended with comparison records in /dev/shm/ns16_manuscript_1231_f471_return/proofPhysical/extended
+Thu Dec 31 08:36:00 UTC 2026

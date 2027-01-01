@@ -1,0 +1,13 @@
+data S02 train exact True
+data S02 val exact True
+frame S02 GC1 ok, rank 120 max pullback error 0.0
+S02 GC1 0 val 74.05556152308148 seconds 4.9
+Traceback (most recent call last):
+  File "/workspace/ns16_manuscript_1231_f471/bundle/auxfit.py", line 239, in <module>
+    dif=(train_aux if solo else continuation)(tag,row,tab,x/unit,y/unit,v/unit,w/unit)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/ns16_manuscript_1231_f471/bundle/auxfit.py", line 174, in train_aux
+    if strict and len(readings)<6:assert readings[-1]==entry['curve'][len(readings)-1],(i,a,entry['curve'][len(readings)-1])
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (1, 73.85693741975338, [1, 62.73088070683585])
+Thu Dec 31 05:07:04 UTC 2026

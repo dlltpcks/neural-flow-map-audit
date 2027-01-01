@@ -1,0 +1,37 @@
+{
+ "identity": {
+  "x.npy": true,
+  "compiled.npz": true,
+  "shift.npy": true
+ },
+ "files": {
+  "x.npy": "a4dadb2a4d54755783fe445b8bb2361c246ef493ec1d7c08e2575d6a30fa160f",
+  "compiled.npz": "5d4666cce4c53fb9e5566e5603b7e46ecb5ca4cd9c0dc2ed1dd81054bdd99b96",
+  "shift.npy": "0dfcd930ee8117586cda5dc9d2e38ab296538d2243111af22d9f83d3713cc7d8"
+ },
+ "commit": "2912f4d0f57b09301c430a8fac90d7b9edfd3b6793a9b6541b6826672e213413",
+ "stamp": {
+  "device": "cpu",
+  "gpu": null,
+  "python": "3.12.12",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.4.0",
+  "kernel": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "driver": "5dde377cd0df06e3498cb0758f2212d99f1c8d2caad5ec689e580666fce15281",
+  "design": "bd1f2a71460e92d471c10dcbd62ffcb14f5d87f9b94e05a95d361e5c7f75d9e6"
+ },
+ "precision": "11d54d459e18f6130015235cb2bbc1ced15767a5c374c6385b9d450753aa0392",
+ "bits": 64,
+ "peak": 1.350902593047226,
+ "n": 2048,
+ "I": [
+  1.0,
+  0.02319144380411921,
+  1.0904052363613558e-05
+ ],
+ "drift": [
+  9.972859919762011e-05,
+  9.916888100579806e-05
+ ],
+ "norm": 2.4328675029847322e-06
+}

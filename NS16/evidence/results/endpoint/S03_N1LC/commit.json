@@ -1,0 +1,31 @@
+{
+ "info": {
+  "axes": 120,
+  "probes": 590721,
+  "h": 0.5,
+  "frame": "9f334b184050100ad2850fea1a561dd1b24cfc47dd49f389242406aa18b8015f",
+  "leak": 1.9894755839210487e-15,
+  "stream": "6d95ef0b8b909442e36e43a6b2b8dcedefa3ac87ab827300353ddf1d20fd53d4",
+  "predictions": {
+   "affine": "8b084e43179f517fb788fec6a7ab2ca9307b34c2801a688b5baf3ec82b6bbfdf",
+   "quadratic": "bf0b09c01e4977adb912dd88493e1569d06cc572293cb685074a25acea4d2b34",
+   "repeated": "0a2cae16cb77e9438bbdf6df55538638177d7ea7635f2fbefa482a8b61b67d73",
+   "triple": "8bd90a714608256d2891dfb1c23f91906266673340205647af93db98bc4a3cb4"
+  }
+ },
+ "tag": "S03",
+ "model": "N1LC",
+ "module": "3d4e8436f0f0122a483c42871ff6138fb4c3960d02b87d60018057544f0edf27",
+ "stamp": {
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "python": "3.12.12",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.4.0",
+  "kernel": "ccc73327f60a8216373e8498f187635631fb5d3db78aa2b864a1b32c1e76f8e3",
+  "driver": "438cec2f576b2a297f004f0981f91390523414e49b294cabc4608c0a73163657",
+  "design": "bd1f2a71460e92d471c10dcbd62ffcb14f5d87f9b94e05a95d361e5c7f75d9e6"
+ },
+ "rows": "ac18b55aec98cc621c8d96997046a37a57b47078c745ed4014034be8d9ebfd74",
+ "parent": "a8e73ba922622d3bc42876e1f5107b728b15c81241a657744a2fa2be0a8a6fc4"
+}

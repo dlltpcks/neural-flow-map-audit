@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="177" viewBox="0 0 940 177">
+<text x="0.000" y="19.000" fill="#102D42" font-size="18" font-weight="700" font-family="DejaVu Sans" text-anchor="start">a    Energy</text>
+<line x1="58.000" y1="35.000" x2="58.000" y2="141.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="58.000" y="165.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">50,000</text>
+<line x1="158.667" y1="35.000" x2="158.667" y2="141.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="158.667" y="165.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">53,000</text>
+<line x1="259.333" y1="35.000" x2="259.333" y2="141.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="259.333" y="165.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">56,000</text>
+<line x1="360.000" y1="35.000" x2="360.000" y2="141.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="360.000" y="165.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">59,000</text>
+<text x="0.000" y="57.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">S02</text>
+<line x1="225.212" y1="52.000" x2="267.005" y2="52.000" stroke-width="2.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="225.212" y1="46.000" x2="225.212" y2="58.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="267.005" y1="46.000" x2="267.005" y2="58.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<circle cx="246.141" cy="52.000" r="6.4" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="451.000" y="58.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="end">55,607</text>
+<text x="0.000" y="94.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">S03</text>
+<line x1="75.831" y1="89.000" x2="115.896" y2="89.000" stroke-width="2.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="75.831" y1="83.000" x2="75.831" y2="95.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="115.896" y1="83.000" x2="115.896" y2="95.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<circle cx="95.800" cy="89.000" r="6.4" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="451.000" y="95.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="end">51,126</text>
+<text x="0.000" y="131.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">S04</text>
+<line x1="327.231" y1="126.000" x2="370.177" y2="126.000" stroke-width="2.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="327.231" y1="120.000" x2="327.231" y2="132.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="370.177" y1="120.000" x2="370.177" y2="132.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<circle cx="348.800" cy="126.000" r="6.4" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="451.000" y="132.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="end">58,666</text>
+<text x="481.000" y="19.000" fill="#102D42" font-size="18" font-weight="700" font-family="DejaVu Sans" text-anchor="start">b    Enstrophy</text>
+<line x1="539.000" y1="35.000" x2="539.000" y2="141.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="539.000" y="165.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">4,500</text>
+<line x1="614.500" y1="35.000" x2="614.500" y2="141.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="614.500" y="165.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">5,000</text>
+<line x1="690.000" y1="35.000" x2="690.000" y2="141.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="690.000" y="165.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">5,500</text>
+<line x1="765.500" y1="35.000" x2="765.500" y2="141.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="765.500" y="165.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">6,000</text>
+<line x1="841.000" y1="35.000" x2="841.000" y2="141.000" stroke-width="1" stroke="#D3DFE6" stroke-dasharray="none"/>
+<text x="841.000" y="165.000" fill="#395369" font-size="15" font-weight="400" font-family="DejaVu Sans" text-anchor="middle">6,500</text>
+<text x="481.000" y="57.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">S02</text>
+<line x1="683.496" y1="52.000" x2="748.586" y2="52.000" stroke-width="2.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="683.496" y1="46.000" x2="683.496" y2="58.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="748.586" y1="46.000" x2="748.586" y2="58.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<circle cx="715.753" cy="52.000" r="6.4" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="932.000" y="58.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="end">5,671</text>
+<text x="481.000" y="94.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">S03</text>
+<line x1="583.844" y1="89.000" x2="647.494" y2="89.000" stroke-width="2.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="583.844" y1="83.000" x2="583.844" y2="95.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="647.494" y1="83.000" x2="647.494" y2="95.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<circle cx="615.525" cy="89.000" r="6.4" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="932.000" y="95.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="end">5,007</text>
+<text x="481.000" y="131.000" fill="#102D42" font-size="16" font-weight="400" font-family="DejaVu Sans" text-anchor="start">S04</text>
+<line x1="749.450" y1="126.000" x2="816.556" y2="126.000" stroke-width="2.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="749.450" y1="120.000" x2="749.450" y2="132.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<line x1="816.556" y1="120.000" x2="816.556" y2="132.000" stroke-width="1.8" stroke="#235A9E" stroke-dasharray="none"/>
+<circle cx="782.859" cy="126.000" r="6.4" fill="#235A9E" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="932.000" y="132.000" fill="#102D42" font-size="16" font-weight="700" font-family="DejaVu Sans" text-anchor="end">6,115</text>
+</svg>

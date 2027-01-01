@@ -1,0 +1,10 @@
+S02 N1L6 delta 1.2616159908662716e-05 overlap 309 P reduction 0.06440385746298172 pair error {'F': 0.01288171424176735, 'Y': 0.031067557946401102, 'I2': 0.01429821166435012, 'I3': 0.00035111738416616244, 'signal': 1.0}
+S02 N1LE delta 9.08578229774637e-06 overlap 313 P reduction 0.06469002208302088 pair error {'F': 0.011282876777297978, 'Y': 0.030871859373860513, 'I2': 0.010746635039632415, 'I3': 0.00018073253099945842, 'signal': 1.0}
+S02 N1LC delta 8.523668803328555e-06 overlap 316 P reduction 0.06567157684100855 pair error {'F': 0.011815596640308344, 'Y': 0.029752317242740436, 'I2': 0.011359268245359159, 'I3': 0.00019300200644167982, 'signal': 1.0}
+S02 N1GCP delta 7.75432646821228e-06 overlap 319 P reduction 0.06352089887868628 pair error {'F': 0.0112564393775788, 'Y': 0.029606902936158724, 'I2': 0.01086461911974069, 'I3': 0.0001895935224414371, 'signal': 1.0}
+Traceback (most recent call last):
+  File "/workspace/ns16_manuscript_1231_f471/bundle/waves.py", line 187, in <module>
+    assert max(r['diff']for r in v['rows'].values())<1e-8
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Thu Dec 31 04:28:24 UTC 2026

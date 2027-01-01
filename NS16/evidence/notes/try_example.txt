@@ -1,0 +1,25 @@
+Computed seventh-degree velocity digests before verification {'A': 'f792c113eb0cd48ffb74176e15a325426748789a509c57bf76f45d93b75170a2', 'J': '117bfd0e8949917bb513b551dc03062640ac0a8f8077ab8c4516420dde4e7e1e'}
+
+S02 field 642 | solver K and Z changes (ppm):  -231.839  -798.638
+           degree 2     + local D     + cross H      degree 3      degree 7       original
+A K      +358.865      +111.720      +271.856       +24.707       +25.630       +25.630
+A Z     +1178.744      +856.517      +578.050      +255.839      +254.878      +254.878
+J K      +252.140      +205.592       -73.453      -119.990      -120.787      -120.787
+J Z     +1118.005     +1065.529      +433.260      +380.799      +379.389      +379.389
+
+S02 field 751 | solver K and Z changes (ppm):  -311.975  -1338.105
+           degree 2     + local D     + cross H      degree 3      degree 7       original
+A K      +126.186      -149.010        +6.405      -268.779      -268.611      -268.611
+A Z      +933.568      +630.017      +241.873       -61.587       -64.663       -64.663
+J K      +203.032      +172.288       -63.708       -94.449       -93.867       -93.867
+J Z      +781.379      +744.748      +178.671      +142.047      +141.139      +141.139
+
+S02 field 6367 | solver K and Z changes (ppm):  -225.485  -988.975
+           degree 2     + local D     + cross H      degree 3      degree 7       original
+A K      +225.959       +28.124      +162.924       -34.917       -35.517       -35.517
+A Z      +664.923      +388.371      +320.801       +44.211       +42.966       +42.966
+J K      +244.891      +214.222       +39.078        +8.409        +8.300        +8.300
+J Z      +531.330      +513.301      -129.832      -147.870      -147.469      -147.469
+
+Maximum discrepancy from tabulated polynomial results (ppm): 1.11e-09
+Verified 30 pairs of margins. Both single-component columns start from degree 2.

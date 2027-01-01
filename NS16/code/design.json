@@ -1,0 +1,176 @@
+{
+ "S02": {
+  "design": {
+   "tag": "S02",
+   "grp": "S02",
+   "seed": {
+    "train": 2023370220,
+    "val": 1187438172,
+    "test": 1138332749,
+    "init": 1488221388,
+    "pool": 1063004493,
+    "random": 619652100,
+    "probes": 37389796,
+    "bootstrap": 718685768
+   },
+   "nu": 0.0025,
+   "width": 512,
+   "pop": "S",
+   "omit4": false,
+   "order": 908111019,
+   "split": {
+    "train": 28000,
+    "val": 6000,
+    "test": 6000,
+    "pool": 65536
+   }
+  },
+  "idx": 1,
+  "models": {
+   "N1L6": {
+    "file": "frozen/S02_N1L6.npz",
+    "sha256": "16f6414f58a67e6c0c9a160ac0728e5c7a3d31965b1ed3fea010343193c8fb3c",
+    "source_sha256": "f46b1c6c9c07e9a89d75884512e137da5d370211a7589a07dbc366e48347798d",
+    "unit": 118.54647859432883,
+    "step": 6300
+   },
+   "N1LE": {
+    "file": "frozen/S02_N1LE.npz",
+    "sha256": "b4bb6a4b078fbad8b5d6e71e2f9c056e1ebab61bc1329dd28221101814e8647c",
+    "source_sha256": "1f82d53b2e15732a9dde8c643f9002135d73dda0c2fdec2166237880b5fa8b13",
+    "unit": 118.54647859432883,
+    "step": 23540
+   },
+   "N1LC": {
+    "file": "frozen/S02_N1LC.npz",
+    "sha256": "931a7919c1e5439b6e614d57bfc2e6a7630f11388a78f4e59e38b46856186303",
+    "source_sha256": "9386994f916ec3aad29069f16db2220dab72dcb5d245983901ab7341f3949a16",
+    "unit": 118.54647859432883,
+    "step": 8280
+   },
+   "N1GCP": {
+    "file": "frozen/S02_N1GCP.npz",
+    "sha256": "bbd6bbf6b931dddb37524c61d157a3bef64febac7004a54bfe92e805648fc0d0",
+    "source_sha256": "4a45f5b557e76ce45477c0c924f012c132cf353272eb46e9972a3a446eed6896",
+    "unit": 118.54647859432883,
+    "step": 19500
+   }
+  }
+ },
+ "S03": {
+  "design": {
+   "tag": "S03",
+   "grp": "S03",
+   "seed": {
+    "train": 1954438918,
+    "val": 1877392735,
+    "test": 1055032209,
+    "init": 2041043173,
+    "pool": 661115389,
+    "random": 1874653261,
+    "probes": 820995684,
+    "bootstrap": 480410834
+   },
+   "nu": 0.0025,
+   "width": 512,
+   "pop": "S",
+   "omit4": false,
+   "order": 682671192,
+   "split": {
+    "train": 28000,
+    "val": 6000,
+    "test": 6000,
+    "pool": 65536
+   }
+  },
+  "idx": 2,
+  "models": {
+   "N1L6": {
+    "file": "frozen/S03_N1L6.npz",
+    "sha256": "865ccabd312ac989cd146c8a2ea32338da39fb0efa2263ce31541c4cb6fd1614",
+    "source_sha256": "cd321921f380005059fdbea49997e7d4652ec12dbaf985d0c7e81b2794177e8a",
+    "unit": 118.49555302808069,
+    "step": 6300
+   },
+   "N1LE": {
+    "file": "frozen/S03_N1LE.npz",
+    "sha256": "1d4c0e5405b1fc01665a58ca86e772fcf926270cf4a74e562d308c76839e0f8d",
+    "source_sha256": "87ec1c2a491b861aafae2c69f03420e6be5307ca98fa7d028c7d5a3fd67992ba",
+    "unit": 118.49555302808069,
+    "step": 23700
+   },
+   "N1LC": {
+    "file": "frozen/S03_N1LC.npz",
+    "sha256": "a8e73ba922622d3bc42876e1f5107b728b15c81241a657744a2fa2be0a8a6fc4",
+    "source_sha256": "bb788d7f6bc84d85201941fb2fb264cad6e730fac84364c02a920669146cfd8e",
+    "unit": 118.49555302808069,
+    "step": 8120
+   },
+   "N1GCP": {
+    "file": "frozen/S03_N1GCP.npz",
+    "sha256": "3fcb459b5bae6f17b2b4d4682260cb4a7a2833c8257de1eb7cd1c3e74eca9996",
+    "source_sha256": "48c3edfdbccb897ee8dfc23122f3b27272c84bea4af7225ad9f985b70f599c37",
+    "unit": 118.49555302808069,
+    "step": 19500
+   }
+  }
+ },
+ "S04": {
+  "design": {
+   "tag": "S04",
+   "grp": "S04",
+   "seed": {
+    "train": 261665556,
+    "val": 217937792,
+    "test": 1362450833,
+    "init": 1004963935,
+    "pool": 435836944,
+    "random": 411194662,
+    "probes": 825238633,
+    "bootstrap": 1853779178
+   },
+   "nu": 0.0025,
+   "width": 512,
+   "pop": "S",
+   "omit4": false,
+   "order": 908111019,
+   "split": {
+    "train": 28000,
+    "val": 6000,
+    "test": 6000,
+    "pool": 65536
+   }
+  },
+  "idx": 4,
+  "models": {
+   "N1L6": {
+    "file": "frozen/S04_N1L6.npz",
+    "sha256": "6d5ff84aa148940cb619fb578b1a3f5ebce48b5dfb6eaeb6c2142791fcaabd5c",
+    "source_sha256": "af2c86103727c186c337eb01209910a61c544f6dc2839f46012b1b9e4005391e",
+    "unit": 118.32132023169115,
+    "step": 6300
+   },
+   "N1LE": {
+    "file": "frozen/S04_N1LE.npz",
+    "sha256": "44d4d989f574314edce935b72e31ba521ca92acc56af6b794ccc54a083b09513",
+    "source_sha256": "01e2effb971bce6e6872e49b3164956fab35be2fa609117205e66009fa9cbb4a",
+    "unit": 118.32132023169115,
+    "step": 24780
+   },
+   "N1LC": {
+    "file": "frozen/S04_N1LC.npz",
+    "sha256": "f3cd8bf75af1043fbf0d035d3c654c42fdcf187b611e8f5a5b9a165127ee072f",
+    "source_sha256": "bdf56d1d4b08c0e86adfeace89e65a5bf6c4be83c382d6ddc1d8f0f49d37fe27",
+    "unit": 118.32132023169115,
+    "step": 8040
+   },
+   "N1GCP": {
+    "file": "frozen/S04_N1GCP.npz",
+    "sha256": "6e5a75f5ab3430095e35d8fb50cb47e375dc2e0aef0dc611218e740c6f62ce0a",
+    "source_sha256": "16aa6f36ae48d69c2fed54747905e6d667ca4ad7c1a6cc826b0bc9cd7491852f",
+    "unit": 118.32132023169115,
+    "step": 19500
+   }
+  }
+ }
+}
